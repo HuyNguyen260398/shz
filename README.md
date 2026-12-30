@@ -1,6 +1,6 @@
 # Luyện HSK 1
 
-Tài liệu tự học tiếng Trung HSK 1 cho người Việt: thẻ từ vựng có hình, hội thoại để luyện nói và các bảng từ theo chủ đề.
+Tài liệu tự học tiếng Trung HSK 1 cho người Việt: thẻ từ vựng có hình, hội thoại để luyện nói, phần luyện đọc pinyin và các bảng từ theo chủ đề.
 
 **Mở trang luyện:** https://hsk.nghuy.link/
 
@@ -8,16 +8,18 @@ Tài liệu tự học tiếng Trung HSK 1 cho người Việt: thẻ từ vựn
 
 - **Từ vựng:** 587 thẻ, chia thành 32 chủ đề. Mỗi thẻ có hình, pinyin, từ loại, nghĩa và câu ví dụ. Bạn có thể lọc theo chủ đề, tìm kiếm và chọn xem 1, 2 hoặc 3 thẻ một lần.
 - **Hội thoại:** 29 đoạn trong bài học và 15 kịch bản tự tạo. Bạn chọn một vai, trang đọc vai còn lại, và đánh dấu những đoạn đã luyện. Nút "Tự đọc" bật hoặc tắt việc đọc tự động; khi tắt, bạn vẫn nghe từng câu bằng nút loa.
+- **Pinyin:** 21 thanh mẫu, 36 vận mẫu, 4 thanh điệu và thanh nhẹ, bảng ghép âm, quy tắc đọc và viết, và phần luyện nghe 10 câu mỗi lượt.
 
 Trang chạy ngay trên trình duyệt của máy tính hoặc điện thoại, không cần đăng nhập. Tiến độ luyện chỉ được lưu trên máy của bạn.
 
-Phần đọc dùng giọng tiếng Trung có sẵn trên thiết bị. Nếu không nghe thấy tiếng, hãy cài thêm giọng tiếng Trung (zh-CN) trong phần cài đặt của máy.
+Âm tiết trong phần Pinyin dùng giọng ghi âm người thật. Câu và từ ở các phần khác dùng giọng tiếng Trung có sẵn trên thiết bị. Nếu không nghe thấy tiếng, hãy cài thêm giọng tiếng Trung (zh-CN) trong phần cài đặt của máy.
 
 ## Các thư mục và file
 
 | Đường dẫn | Nội dung |
 | --- | --- |
-| `hsk1/tu-vung-hoi-thoai.html` | Trang luyện từ vựng và hội thoại, mở được cả khi không có mạng |
+| `hsk1/tu-vung-hoi-thoai.html` | Trang luyện từ vựng, hội thoại và pinyin, mở được cả khi không có mạng (giữ cùng chỗ với thư mục `am/`) |
+| `hsk1/am/` | File âm thanh cho phần Pinyin |
 | `hsk1/tu-vung.pdf` | Bộ thẻ từ vựng để in |
 | `hsk1/tu-vung.txt` | Danh sách 587 mục: chữ Hán, pinyin, từ loại, nghĩa |
 | `hsk1/hoi-thoai.txt` | 29 đoạn hội thoại trong bài học |
@@ -37,3 +39,7 @@ Repo này là bản chính. Trong thư mục `shz` trên máy:
 - Đưa file bạn vừa sửa lên: `git add -A`, `git commit -m "Nội dung vừa sửa"`, rồi `git push`
 
 Repo công khai, nên đừng thêm tên thật, số điện thoại hay thông tin riêng vào file.
+
+## Nguồn âm thanh
+
+Giọng đọc trong `hsk1/am/` lấy từ [Audio-CMN](https://github.com/hugolpz/audio-cmn) của Chen Wang, Yue Tan và Hugo Pierre Lopez, giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.vi).
