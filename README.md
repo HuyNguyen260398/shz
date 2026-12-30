@@ -1,0 +1,29 @@
+# Luyện HSK 1
+
+Tài liệu tự học tiếng Trung HSK 1 cho người Việt: thẻ từ vựng có hình, hội thoại để luyện nói và các bảng từ theo chủ đề.
+
+**Mở trang luyện:** https://huynguyen260398.github.io/shz/
+
+## Trang luyện có gì
+
+- **Từ vựng:** 587 thẻ, chia thành 32 chủ đề. Mỗi thẻ có hình, pinyin, từ loại, nghĩa và câu ví dụ. Bạn có thể lọc theo chủ đề, tìm kiếm và chọn xem 1, 2 hoặc 3 thẻ một lần.
+- **Hội thoại:** 29 đoạn trong bài học và 15 kịch bản tự tạo. Bạn chọn một vai, trang đọc vai còn lại, và đánh dấu những đoạn đã luyện.
+
+Trang chạy ngay trên trình duyệt của máy tính hoặc điện thoại, không cần đăng nhập. Tiến độ luyện chỉ được lưu trên máy của bạn.
+
+Phần đọc dùng giọng tiếng Trung có sẵn trên thiết bị. Nếu không nghe thấy tiếng, hãy cài thêm giọng tiếng Trung (zh-CN) trong phần cài đặt của máy.
+
+## Các thư mục và file
+
+| Đường dẫn | Nội dung |
+| --- | --- |
+| `hsk1/tu-vung-hoi-thoai.html` | Trang luyện từ vựng và hội thoại, mở được cả khi không có mạng |
+| `hsk1/tu-vung.pdf` | Bộ thẻ từ vựng để in |
+| `hsk1/tu-vung.txt` | Danh sách 587 mục: chữ Hán, pinyin, từ loại, nghĩa |
+| `hsk1/hoi-thoai.txt` | 29 đoạn hội thoại trong bài học |
+| `hội thoại/` | Các kịch bản hội thoại tự tạo để luyện nói |
+| `notes-by-topic/` | Từ vựng theo 12 chủ đề đầu, dạng CSV |
+| `hanzii-dict/` | Từ vựng theo chủ đề, lưu từ từ điển Hanzii, dạng CSV |
+| `hanzii-shz-note.csv` | Danh sách từ ghi chú chung |
+
+Mỗi câu trong các file hội thoại có ba dòng: chữ Hán, pinyin và nghĩa tiếng Việt.
