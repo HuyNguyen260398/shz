@@ -22,15 +22,15 @@ Wǒ xǐhuan zōngsè de. Qǐngwèn, zhè jiàn dàyī duōshao qián?
 Mình thích chiếc màu nâu. Cho hỏi chiếc áo khoác này bao nhiêu tiền ạ?
 
 Cô Mỹ Linh: 棕色的两百块，灰色的一百五十块。
-Zōngsè de liǎng bǎi kuài, huīsè de yì bǎi wǔshí kuài.
+Zōngsè de liǎngbǎi kuài, huīsè de yìbǎi wǔshí kuài.
 Chiếc màu nâu 200 tệ, chiếc màu xám 150 tệ.
 
 Mark: 棕色的有点儿贵。一百五十块行吗？
-Zōngsè de yǒudiǎnr guì. Yì bǎi wǔshí kuài xíng ma?
+Zōngsè de yǒudiǎnr guì. Yìbǎi wǔshí kuài xíng ma?
 Chiếc màu nâu hơi đắt. 150 tệ được không ạ?
 
 Cô Mỹ Linh: 这件不贵。别的地方都卖两百五十块。
-Zhè jiàn bú guì. Biéde dìfang dōu mài liǎng bǎi wǔshí kuài.
+Zhè jiàn bú guì. Biéde dìfang dōu mài liǎngbǎi wǔshí kuài.
 Chiếc này không đắt đâu. Những chỗ khác đều bán 250 tệ.
 
 2. Chọn thêm áo len và quần jean
@@ -52,11 +52,11 @@ Yǒu, zhè tiáo lánsè de jiǔshí kuài.
 Có, chiếc màu xanh dương này 90 tệ.
 
 Lan: 棕色的大衣、白色的毛衣和蓝色的牛仔裤，一共三百七十块！
-Zōngsè de dàyī, báisè de máoyī hé lánsè de niúzǎikù, yígòng sān bǎi qīshí kuài!
+Zōngsè de dàyī, báisè de máoyī hé lánsè de niúzǎikù, yígòng sānbǎi qīshí kuài!
 Áo khoác nâu, áo len trắng và quần jean xanh, tổng cộng 370 tệ!
 
 Mark: 我有三百块。那我不要毛衣了。
-Wǒ yǒu sān bǎi kuài. Nà wǒ bú yào máoyī le.
+Wǒ yǒu sānbǎi kuài. Nà wǒ bú yào máoyī le.
 Mình có 300 tệ. Vậy mình không lấy áo len nữa.
 
 3. Lan có cách khác
@@ -70,15 +70,15 @@ Hǎo! Huīsè de dàyī, báisè de máoyī hé zhè tiáo niúzǎikù, yígòng
 Được đấy! Áo khoác xám, áo len trắng và chiếc quần jean này tổng cộng bao nhiêu tiền ạ?
 
 Cô Mỹ Linh: 一共三百二十块。
-Yígòng sān bǎi èrshí kuài.
+Yígòng sānbǎi èrshí kuài.
 Tổng cộng 320 tệ.
 
 Mark: 便宜一点儿吧！三百块，好吗？
-Piányi yìdiǎnr ba! Sān bǎi kuài, hǎo ma?
+Piányi yìdiǎnr ba! Sānbǎi kuài, hǎo ma?
 Bớt cho tôi một chút nhé! 300 tệ được không ạ?
 
 Cô Mỹ Linh: 好吧，三百块。你想刷卡还是扫码？
-Hǎo ba, sān bǎi kuài. Nǐ xiǎng shuākǎ háishi sǎomǎ?
+Hǎo ba, sānbǎi kuài. Nǐ xiǎng shuākǎ háishi sǎomǎ?
 Thôi được, 300 tệ. Bạn muốn quẹt thẻ hay quét mã?
 
 Mark: 我扫码。谢谢您！

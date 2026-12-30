@@ -14,11 +14,11 @@ Wǒ xiǎng mǎi yì tái diànnǎo. Zhè tái duōshao qián?
 Mình muốn mua một chiếc máy tính. Chiếc này bao nhiêu tiền?
 
 Martin: 这台六百五十块。
-Zhè tái liù bǎi wǔshí kuài.
+Zhè tái liùbǎi wǔshí kuài.
 Chiếc này 650 tệ.
 
 Tuấn: Lan，你看！那台三百块！
-Lan, nǐ kàn! Nà tái sān bǎi kuài!
+Lan, nǐ kàn! Nà tái sānbǎi kuài!
 Lan, bạn nhìn kìa! Chiếc kia 300 tệ!
 
 Martin: 那台不是电脑，是电视！
@@ -32,19 +32,19 @@ Nhà mình có ti vi rồi. Mình muốn mua máy tính để buổi tối lên 
 2. Để dành tiền mua sách
 
 Lan: 马丁，六百五十块有点儿贵。便宜一点儿，行吗？
-Mǎdīng, liù bǎi wǔshí kuài yǒudiǎnr guì. Piányi yìdiǎnr, xíng ma?
+Mǎdīng, liùbǎi wǔshí kuài yǒudiǎnr guì. Piányi yìdiǎnr, xíng ma?
 Martin, 650 tệ hơi đắt. Bớt một chút được không?
 
 Martin: 六百块，怎么样？
-Liù bǎi kuài, zěnmeyàng?
+Liùbǎi kuài, zěnmeyàng?
 600 tệ thì sao?
 
 Lan: 我有六百块，还想买书和笔。五百五十块行吗？
-Wǒ yǒu liù bǎi kuài, hái xiǎng mǎi shū hé bǐ. Wǔ bǎi wǔshí kuài xíng ma?
+Wǒ yǒu liùbǎi kuài, hái xiǎng mǎi shū hé bǐ. Wǔbǎi wǔshí kuài xíng ma?
 Mình có 600 tệ, còn muốn mua sách và bút nữa. 550 tệ được không?
 
 Martin: 好吧，五百五十块。你想买什么书？
-Hǎo ba, wǔ bǎi wǔshí kuài. Nǐ xiǎng mǎi shénme shū?
+Hǎo ba, wǔbǎi wǔshí kuài. Nǐ xiǎng mǎi shénme shū?
 Thôi được, 550 tệ. Bạn muốn mua sách gì?
 
 Lan: 这本汉语书多少钱？
@@ -70,7 +70,7 @@ Wǒ yào zhè běn shū, zài mǎi liǎng zhī bǐ hé yí gè běnzi.
 Mình lấy cuốn sách này, mua thêm hai cây bút và một quyển vở.
 
 Tuấn: 电脑五百五十块，书三十块，两支笔十块，本子十块。一共六百块！
-Diànnǎo wǔ bǎi wǔshí kuài, shū sānshí kuài, liǎng zhī bǐ shí kuài, běnzi shí kuài. Yígòng liù bǎi kuài!
+Diànnǎo wǔbǎi wǔshí kuài, shū sānshí kuài, liǎng zhī bǐ shí kuài, běnzi shí kuài. Yígòng liùbǎi kuài!
 Máy tính 550 tệ, sách 30 tệ, hai cây bút 10 tệ, vở 10 tệ. Tổng cộng 600 tệ!
 
 Lan: 我想刷卡，行吗？

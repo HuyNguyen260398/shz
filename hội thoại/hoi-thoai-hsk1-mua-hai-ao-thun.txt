@@ -10,7 +10,7 @@ Nǐ hǎo! Nǐ xiǎng mǎi shénme yīfu?
 Chào bạn! Bạn muốn mua quần áo gì?
 
 Tuấn: 我想买两件T恤，一件给我弟弟，一件我穿。
-Wǒ xiǎng mǎi liǎng jiàn Tīxù, yí jiàn gěi wǒ dìdi, yí jiàn wǒ chuān.
+Wǒ xiǎng mǎi liǎng jiàn T-xù, yí jiàn gěi wǒ dìdi, yí jiàn wǒ chuān.
 Tôi muốn mua hai chiếc áo thun, một chiếc cho em trai và một chiếc để tôi mặc.
 
 Người bán: 你弟弟喜欢什么颜色？
@@ -18,7 +18,7 @@ Nǐ dìdi xǐhuan shénme yánsè?
 Em trai bạn thích màu gì?
 
 Tuấn: 他喜欢绿色。你们有绿色的T恤吗？
-Tā xǐhuan lǜsè. Nǐmen yǒu lǜsè de Tīxù ma?
+Tā xǐhuan lǜsè. Nǐmen yǒu lǜsè de T-xù ma?
 Em tôi thích màu xanh lá. Ở đây có áo thun màu xanh lá không?
 
 Người bán: 有。你看，这件怎么样？
@@ -26,7 +26,7 @@ Yǒu. Nǐ kàn, zhè jiàn zěnmeyàng?
 Có. Bạn xem, chiếc này thế nào?
 
 Tuấn: 很好！我弟弟喜欢穿大一点儿的T恤。这件给他。
-Hěn hǎo! Wǒ dìdi xǐhuan chuān dà yìdiǎnr de Tīxù. Zhè jiàn gěi tā.
+Hěn hǎo! Wǒ dìdi xǐhuan chuān dà yìdiǎnr de T-xù. Zhè jiàn gěi tā.
 Đẹp lắm! Em tôi thích mặc áo thun rộng một chút. Tôi lấy chiếc này cho em ấy.
 
 Người bán: 你呢？你喜欢黄色的还是橙色的？
@@ -34,7 +34,7 @@ Nǐ ne? Nǐ xǐhuan huángsè de háishi chéngsè de?
 Còn bạn? Bạn thích chiếc màu vàng hay màu cam?
 
 Tuấn: 我喜欢橙色的。这件T恤怎么卖？
-Wǒ xǐhuan chéngsè de. Zhè jiàn Tīxù zěnme mài?
+Wǒ xǐhuan chéngsè de. Zhè jiàn T-xù zěnme mài?
 Tôi thích chiếc màu cam. Áo thun này bán bao nhiêu tiền?
 
 2. Trả giá cho cả hai chiếc
@@ -52,7 +52,7 @@ Qīshí kuài tài piányi le! Liǎng jiàn bāshí kuài ba.
 70 tệ thì rẻ quá! Hai chiếc 80 tệ nhé.
 
 Tuấn: 好，我要这两件。我付现金，给你一百块。
-Hǎo, wǒ yào zhè liǎng jiàn. Wǒ fù xiànjīn, gěi nǐ yì bǎi kuài.
+Hǎo, wǒ yào zhè liǎng jiàn. Wǒ fù xiànjīn, gěi nǐ yìbǎi kuài.
 Được, tôi lấy hai chiếc này. Tôi trả tiền mặt, gửi bạn 100 tệ.
 
 Người bán: 找你二十块。你还要别的吗？

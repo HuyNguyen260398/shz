@@ -120,7 +120,7 @@ Zhōngwǔ ba! Wǎnshang wǒ yào gěi jiārén dǎ diànhuà.
 Buổi trưa nhé! Buổi tối mình sẽ gọi điện cho gia đình.
 
 Tuấn: 你们都穿橙色的T恤。你喜欢橙色吗？
-Nǐmen dōu chuān chéngsè de Tīxù. Nǐ xǐhuan chéngsè ma?
+Nǐmen dōu chuān chéngsè de T-xù. Nǐ xǐhuan chéngsè ma?
 Cả nhà bạn đều mặc áo thun màu cam. Bạn thích màu cam à?
 
 Emma: 很喜欢！我妈妈一般穿黑色的衣服。我过生日的时候，她也穿橙色的！
@@ -128,7 +128,7 @@ Hěn xǐhuan! Wǒ māma yìbān chuān hēisè de yīfu. Wǒ guò shēngrì de s
 Mình thích lắm! Mẹ mình thường mặc đồ đen. Đến sinh nhật mình, mẹ cũng mặc màu cam!
 
 Lan: 你那件橙色的T恤呢？
-Nǐ nà jiàn chéngsè de Tīxù ne?
+Nǐ nà jiàn chéngsè de T-xù ne?
 Còn chiếc áo thun cam đó của bạn đâu?
 
 Emma: 在法国。我在这里有白色的、蓝色的，没有橙色的。
@@ -141,7 +141,7 @@ Zài Fǎguó. Wǒ zài zhèlǐ yǒu báisè de, lánsè de, méiyǒu chéngsè d
 (Emma vào lớp. Lan nảy ra ý định chụp một bức ảnh giống ảnh gia đình Emma. Hai bạn có 600.000 đồng để mua quần áo, trái cây và đồ uống. Cô Mỹ Linh sẽ mang bánh kem.)
 
 Lan: 我们也穿橙色的T恤，怎么样？
-Wǒmen yě chuān chéngsè de Tīxù, zěnmeyàng?
+Wǒmen yě chuān chéngsè de T-xù, zěnmeyàng?
 Hay là bọn mình cũng mặc áo thun màu cam?
 
 Tuấn: 好！我们买三件吧！一件给你，一件给我，一件给 Emma。
@@ -194,7 +194,7 @@ Nǐmen hǎo! Xiǎng mǎi shénme yīfu?
 Chào hai em! Hai em muốn mua quần áo gì?
 
 Lan: 您好！我们想买T恤。请问，您贵姓？
-Nín hǎo! Wǒmen xiǎng mǎi Tīxù. Qǐngwèn, nín guìxìng?
+Nín hǎo! Wǒmen xiǎng mǎi T-xù. Qǐngwèn, nín guìxìng?
 Em chào chị! Bọn em muốn mua áo thun. Cho em hỏi chị họ gì ạ?
 
 Người bán: 我姓王。你们喜欢什么颜色？
@@ -202,15 +202,15 @@ Wǒ xìng Wáng. Nǐmen xǐhuan shénme yánsè?
 Chị họ Vương. Hai em thích màu gì?
 
 Tuấn: 我们想买橙色的。那件是T恤还是衬衫？
-Wǒmen xiǎng mǎi chéngsè de. Nà jiàn shì Tīxù háishi chènshān?
+Wǒmen xiǎng mǎi chéngsè de. Nà jiàn shì T-xù háishi chènshān?
 Bọn em muốn mua áo màu cam. Chiếc kia là áo thun hay áo sơ mi ạ?
 
 Chị Vương: 那件是衬衫。这件是T恤。
-Nà jiàn shì chènshān. Zhè jiàn shì Tīxù.
+Nà jiàn shì chènshān. Zhè jiàn shì T-xù.
 Chiếc kia là áo sơ mi. Chiếc này là áo thun.
 
 Lan: 这件橙色的T恤怎么卖？
-Zhè jiàn chéngsè de Tīxù zěnme mài?
+Zhè jiàn chéngsè de T-xù zěnme mài?
 Chiếc áo thun màu cam này giá bao nhiêu ạ?
 
 Chị Vương: 十二万越南盾一件。你们买几件？
@@ -275,11 +275,11 @@ Bú guì, biéde dìfang dōu mài èrshíwǔ wàn.
 Không đắt đâu em, chỗ khác đều bán 250.000 đồng đấy.
 
 Tuấn: 三件T恤和一条裙子，一共五十三万。我们还要买水果和饮料。
-Sān jiàn Tīxù hé yì tiáo qúnzi, yígòng wǔshísān wàn. Wǒmen hái yào mǎi shuǐguǒ hé yǐnliào.
+Sān jiàn T-xù hé yì tiáo qúnzi, yígòng wǔshísān wàn. Wǒmen hái yào mǎi shuǐguǒ hé yǐnliào.
 Ba chiếc áo thun và một chiếc chân váy là 530.000 đồng. Bọn mình còn phải mua trái cây và đồ uống nữa.
 
 Lan: 我们买三件橙色的T恤，再买这条黑色的裙子。一共五十万，行吗？
-Wǒmen mǎi sān jiàn chéngsè de Tīxù, zài mǎi zhè tiáo hēisè de qúnzi. Yígòng wǔshí wàn, xíng ma?
+Wǒmen mǎi sān jiàn chéngsè de T-xù, zài mǎi zhè tiáo hēisè de qúnzi. Yígòng wǔshí wàn, xíng ma?
 Bọn em lấy ba chiếc áo thun cam, mua thêm chiếc chân váy đen này. Tất cả 500.000 đồng được không chị?
 
 Chị Vương: 好吧！你们还要别的吗？
@@ -308,7 +308,7 @@ Duì, xièxie nǐmen!
 (Hai bạn còn 100.000 đồng. Tuấn nhìn thấy một loại trái cây rất hợp với màu áo vừa mua.)
 
 Tuấn: 我们穿橙色的T恤，吃橙子，怎么样？
-Wǒmen chuān chéngsè de Tīxù, chī chéngzi, zěnmeyàng?
+Wǒmen chuān chéngsè de T-xù, chī chéngzi, zěnmeyàng?
 Bọn mình mặc áo màu cam rồi ăn cam luôn, bạn thấy sao?
 
 Lan: 好！老板，橙子多少钱一公斤？
@@ -357,13 +357,13 @@ Emma, nǐ zài nǎr? Nǐ jīntiān chuān shénme yīfu?
 Emma, bạn đang ở đâu? Hôm nay bạn mặc gì thế?
 
 Emma: 我在学校。我穿一件白色的T恤和一条蓝色的牛仔裤。你呢？
-Wǒ zài xuéxiào. Wǒ chuān yí jiàn báisè de Tīxù hé yì tiáo lánsè de niúzǎikù. Nǐ ne?
+Wǒ zài xuéxiào. Wǒ chuān yí jiàn báisè de T-xù hé yì tiáo lánsè de niúzǎikù. Nǐ ne?
 Mình ở trường rồi. Mình mặc áo thun trắng và quần jean xanh. Còn bạn?
 
 (Emma vừa bước vào lớp thì nhìn thấy hai người bạn.)
 
 Emma: 你们都穿橙色的T恤！
-Nǐmen dōu chuān chéngsè de Tīxù!
+Nǐmen dōu chuān chéngsè de T-xù!
 Hai bạn đều mặc áo thun cam này!
 
 Lan và Tuấn: Emma，祝你生日快乐！
@@ -371,7 +371,7 @@ Emma, zhù nǐ shēngrì kuàilè!
 Emma, chúc bạn sinh nhật vui vẻ!
 
 Tuấn: 这件橙色的T恤给你！
-Zhè jiàn chéngsè de Tīxù gěi nǐ!
+Zhè jiàn chéngsè de T-xù gěi nǐ!
 Chiếc áo thun màu cam này tặng bạn!
 
 Emma: 那这条黑色的裙子呢？也是给我的吗？
@@ -383,7 +383,7 @@ Duì! Nǐ xǐhuan ma?
 Đúng rồi! Bạn thích không?
 
 Emma: 太喜欢了！去年我过生日的时候，穿的也是橙色的T恤和黑色的裙子！
-Tài xǐhuan le! Qùnián wǒ guò shēngrì de shíhou, chuān de yě shì chéngsè de Tīxù hé hēisè de qúnzi!
+Tài xǐhuan le! Qùnián wǒ guò shēngrì de shíhou, chuān de yě shì chéngsè de T-xù hé hēisè de qúnzi!
 Mình thích lắm! Sinh nhật năm ngoái mình cũng mặc áo thun cam và chân váy đen!
 
 (Emma thay đồ. Cô Mỹ Linh mang bánh sô-cô-la vào rồi chụp cho ba bạn một bức ảnh. Tối đó, Emma gửi ảnh cho mẹ và gọi video về Pháp.)

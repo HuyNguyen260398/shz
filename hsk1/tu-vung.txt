@@ -244,9 +244,9 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 十一 - shíyī - số từ - mười một (11)
 二十 - èrshí - số từ - hai mươi (20)
 二十一 - èrshíyī - số từ - hai mươi mốt (21)
-一百 - yì bǎi - số từ - một trăm (100)
-一百零一 - yì bǎi líng yī - số từ - một trăm linh một (101)
-两百一十八 - liǎng bǎi yī shí bā - số từ - hai trăm mười tám (218)
+一百 - yìbǎi - số từ - một trăm (100)
+一百零一 - yìbǎi líng yī - số từ - một trăm linh một (101)
+两百一十八 - liǎngbǎi yīshíbā - số từ - hai trăm mười tám (218)
 一千 - yì qiān - số từ - một nghìn (1.000)
 一千零一 - yì qiān líng yī - số từ - một nghìn lẻ một (1.001)
 一万 - yí wàn - số từ - một vạn (10.000)
@@ -496,7 +496,7 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 六块五 - liù kuài wǔ - cụm số tiền - sáu tệ rưỡi (6,50 tệ)
 八块六毛七分 - bā kuài liù máo qī fēn - cụm số tiền - tám tệ sáu hào bảy xu (8,67 tệ)
 十五块五 - shíwǔ kuài wǔ - cụm số tiền - mười lăm tệ rưỡi (15,50 tệ)
-两百块零五分 - liǎng bǎi kuài líng wǔ fēn - cụm số tiền - hai trăm tệ lẻ năm xu (200,05 tệ)
+两百块零五分 - liǎngbǎi kuài líng wǔ fēn - cụm số tiền - hai trăm tệ lẻ năm xu (200,05 tệ)
 支付 - zhīfù - động từ - thanh toán
 付 - fù - động từ - trả tiền, chi trả
 现金 - xiànjīn - danh từ - tiền mặt
@@ -618,7 +618,7 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 衣服 - yīfu - danh từ - quần áo, trang phục
 穿 - chuān - động từ - mặc (quần áo)
 毛衣 - máoyī - danh từ - áo len
-T恤 - Tīxù - danh từ - áo thun, áo phông
+T恤 - T-xù - danh từ - áo thun, áo phông
 衬衫 - chènshān - danh từ - áo sơ mi
 大衣 - dàyī - danh từ - áo khoác dài, áo măng tô
 裙子 - qúnzi - danh từ - váy, chân váy

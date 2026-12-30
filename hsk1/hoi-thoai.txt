@@ -627,7 +627,7 @@ Nǐ xiǎng zěnme zhīfù?
 Bạn muốn thanh toán bằng cách nào?
 
 B: 我要付现金。我没有零钱，给你100块，零钱不用找，是小费。
-Wǒ yào fù xiànjīn. Wǒ méiyǒu língqián, gěi nǐ yì bǎi kuài, língqián bú yòng zhǎo, shì xiǎofèi.
+Wǒ yào fù xiànjīn. Wǒ méiyǒu língqián, gěi nǐ yìbǎi kuài, língqián bú yòng zhǎo, shì xiǎofèi.
 Tôi muốn trả bằng tiền mặt. Tôi không có tiền lẻ, gửi bạn 100 tệ. Bạn cứ giữ tiền thừa làm tiền boa nhé.
 
 Hội thoại 27
@@ -689,7 +689,7 @@ Nǐ xǐhuan chuān shénme yīfu?
 Bạn thích mặc quần áo gì?
 
 B: 我喜欢穿T恤。
-Wǒ xǐhuan chuān Tīxù.
+Wǒ xǐhuan chuān T-xù.
 Tôi thích mặc áo thun.
 
 A: 你今天穿什么衣服？
@@ -697,7 +697,7 @@ Nǐ jīntiān chuān shénme yīfu?
 Hôm nay bạn mặc gì?
 
 B: 我今天穿一件T恤和一条裤子。你呢？
-Wǒ jīntiān chuān yí jiàn Tīxù hé yì tiáo kùzi. Nǐ ne?
+Wǒ jīntiān chuān yí jiàn T-xù hé yì tiáo kùzi. Nǐ ne?
 Hôm nay tôi mặc một chiếc áo thun và một chiếc quần. Còn bạn?
 
 A: 我今天穿一件白色的毛衣和一条黑色的裙子。
