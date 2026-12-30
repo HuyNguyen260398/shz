@@ -100,7 +100,7 @@ Shí'èr yuè shísān hào. Jīntiān jǐ hào?
 Ngày 13 tháng 12. Hôm nay ngày mấy rồi?
 
 Tuấn: 今天十一号，星期五。后天是你的生日！
-Jīntiān shíyī hào, xīngqī wǔ. Hòutiān shì nǐ de shēngrì!
+Jīntiān shíyī hào, xīngqīwǔ. Hòutiān shì nǐ de shēngrì!
 Hôm nay là thứ Sáu ngày 11. Ngày kia là sinh nhật bạn rồi!
 
 Lan: 你哪年出生？今年多大了？

@@ -369,7 +369,7 @@ Jīntiān jǐ yuè jǐ hào, xīngqī jǐ?
 Hôm nay là ngày mấy tháng mấy, thứ mấy?
 
 B: 今天11月25号，星期三。
-Jīntiān shíyī yuè èrshíwǔ hào, xīngqī sān.
+Jīntiān shíyī yuè èrshíwǔ hào, xīngqīsān.
 Hôm nay là thứ Tư, ngày 25 tháng 11.
 
 A: 明天星期几？
@@ -377,7 +377,7 @@ Míngtiān xīngqī jǐ?
 Ngày mai là thứ mấy?
 
 B: 明天星期四。
-Míngtiān xīngqī sì.
+Míngtiān xīngqīsì.
 Ngày mai là thứ Năm.
 
 A: 今年是几年？
@@ -399,7 +399,7 @@ Năm nay là năm Ngọ.
 Hội thoại 17
 
 A: 下个星期三是几月几号？
-Xià gè xīngqī sān shì jǐ yuè jǐ hào?
+Xià gè xīngqīsān shì jǐ yuè jǐ hào?
 Thứ Tư tuần sau là ngày mấy tháng mấy?
 
 B: 12月2号。
@@ -439,7 +439,7 @@ Shísān hào shì xīngqī jǐ?
 Ngày 13 là thứ mấy?
 
 B: 十三号是星期二。
-Shísān hào shì xīngqī èr.
+Shísān hào shì xīngqī'èr.
 Ngày 13 là thứ Ba.
 
 Hội thoại 19

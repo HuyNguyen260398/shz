@@ -83,7 +83,7 @@ Jīntiān jǐ yuè jǐ hào, xīngqī jǐ?
 Hôm nay là ngày mấy tháng mấy, thứ mấy?
 
 Tuấn: 今天十一月十八号，星期三。明天星期四。
-Jīntiān shíyī yuè shíbā hào, xīngqī sān. Míngtiān xīngqī sì.
+Jīntiān shíyī yuè shíbā hào, xīngqīsān. Míngtiān xīngqīsì.
 Hôm nay là thứ Tư, ngày 18 tháng 11. Ngày mai là thứ Năm.
 
 Lan: 后天是十一月二十号。我们后天给老师这支笔，好吗？
@@ -97,11 +97,11 @@ Hǎo!
 (Tuấn mở lịch để cả nhóm xem. Lan chỉ vào ngày sinh nhật của mình.)
 
 Lan: 下个星期三是我的生日。
-Xià gè xīngqī sān shì wǒ de shēngrì.
+Xià gè xīngqīsān shì wǒ de shēngrì.
 Thứ Tư tuần sau là sinh nhật mình.
 
 Emma: 下个星期三是几月几号？
-Xià gè xīngqī sān shì jǐ yuè jǐ hào?
+Xià gè xīngqīsān shì jǐ yuè jǐ hào?
 Thứ Tư tuần sau là ngày mấy tháng mấy?
 
 Lan: 十一月二十五号。

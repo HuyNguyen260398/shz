@@ -288,12 +288,12 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 星期 - xīngqī - danh từ - tuần, thứ trong tuần
 周 - zhōu - danh từ - tuần
 星期几 - xīngqī jǐ - cụm từ nghi vấn - thứ mấy
-星期一 - xīngqī yī - danh từ - thứ Hai
-星期二 - xīngqī èr - danh từ - thứ Ba
-星期三 - xīngqī sān - danh từ - thứ Tư
-星期四 - xīngqī sì - danh từ - thứ Năm
-星期五 - xīngqī wǔ - danh từ - thứ Sáu
-星期六 - xīngqī liù - danh từ - thứ Bảy
+星期一 - xīngqīyī - danh từ - thứ Hai
+星期二 - xīngqī'èr - danh từ - thứ Ba
+星期三 - xīngqīsān - danh từ - thứ Tư
+星期四 - xīngqīsì - danh từ - thứ Năm
+星期五 - xīngqīwǔ - danh từ - thứ Sáu
+星期六 - xīngqīliù - danh từ - thứ Bảy
 星期天 - xīngqītiān - danh từ - Chủ nhật
 星期日 - xīngqīrì - danh từ - Chủ nhật
 周一 - zhōuyī - danh từ - thứ Hai

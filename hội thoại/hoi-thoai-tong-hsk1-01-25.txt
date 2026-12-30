@@ -134,7 +134,7 @@ Wǒ yìbān xiàwǔ huòzhě wǎnshang zuò zuòyè. Zhōumò zǎoshang nǐmen c
 Mình thường làm bài tập vào buổi chiều hoặc buổi tối. Sáng cuối tuần hai bạn thường làm gì?
 
 Tuấn: 我常常跑步，有时候游泳。星期六早上九点半怎么样？
-Wǒ chángcháng pǎobù, yǒu shíhou yóuyǒng. Xīngqī liù zǎoshang jiǔ diǎn bàn zěnmeyàng?
+Wǒ chángcháng pǎobù, yǒu shíhou yóuyǒng. Xīngqīliù zǎoshang jiǔ diǎn bàn zěnmeyàng?
 Mình thường chạy bộ, đôi khi đi bơi. Sáng thứ Bảy lúc 9 giờ rưỡi thì sao?
 
 Emma: 好！我们在学校一起学汉语吧！
@@ -142,11 +142,11 @@ Hǎo! Wǒmen zài xuéxiào yìqǐ xué Hànyǔ ba!
 Được! Bọn mình cùng học tiếng Trung ở trường nhé!
 
 Lan: 好，我星期六早上八点起床。Emma，你的手机号是多少？
-Hǎo, wǒ xīngqī liù zǎoshang bā diǎn qǐchuáng. Emma, nǐ de shǒujī hào shì duōshao?
+Hǎo, wǒ xīngqīliù zǎoshang bā diǎn qǐchuáng. Emma, nǐ de shǒujī hào shì duōshao?
 Được, sáng thứ Bảy mình dậy lúc 8 giờ. Emma, số điện thoại của bạn là bao nhiêu?
 
 Emma: 我的手机号是 0001234567。星期六我给你打电话吧！
-Wǒ de shǒujī hào shì líng líng líng yāo èr sān sì wǔ liù qī. Xīngqī liù wǒ gěi nǐ dǎ diànhuà ba!
+Wǒ de shǒujī hào shì líng líng líng yāo èr sān sì wǔ liù qī. Xīngqīliù wǒ gěi nǐ dǎ diànhuà ba!
 Số điện thoại của mình là 0001234567. Thứ Bảy mình gọi cho bạn nhé!
 
 Luyện đổi vai · Hãy thử hẹn vào Chủ nhật. Một bạn chỉ rảnh buổi chiều, hai bạn còn lại phải tìm giờ gặp phù hợp.
@@ -258,7 +258,7 @@ Xiànzài shì zǎoshang jiǔ diǎn bàn. Peter nàlǐ xiànzài jǐ diǎn?
 Bây giờ là 9 giờ rưỡi sáng. Chỗ Peter bây giờ là mấy giờ?
 
 Emma: 他那里是星期五晚上九点半。我们这里是星期六！
-Tā nàlǐ shì xīngqī wǔ wǎnshang jiǔ diǎn bàn. Wǒmen zhèlǐ shì xīngqī liù!
+Tā nàlǐ shì xīngqīwǔ wǎnshang jiǔ diǎn bàn. Wǒmen zhèlǐ shì xīngqīliù!
 Chỗ anh ấy là 9 giờ rưỡi tối thứ Sáu. Ở chỗ mình là thứ Bảy rồi!
 
 3. Một cuộc hẹn bất ngờ
@@ -280,11 +280,11 @@ Shí'èr yuè shísān hào. Jīntiān jǐ yuè jǐ hào, xīngqī jǐ?
 Ngày 13 tháng 12. Hôm nay là ngày mấy tháng mấy, thứ mấy nhỉ?
 
 Tuấn: 今天十二月五号，星期六。
-Jīntiān shí'èr yuè wǔ hào, xīngqī liù.
+Jīntiān shí'èr yuè wǔ hào, xīngqīliù.
 Hôm nay là thứ Bảy, ngày 5 tháng 12.
 
 Emma: 下个星期三是几月几号？那天我们有课。
-Xià gè xīngqī sān shì jǐ yuè jǐ hào? Nà tiān wǒmen yǒu kè.
+Xià gè xīngqīsān shì jǐ yuè jǐ hào? Nà tiān wǒmen yǒu kè.
 Thứ Tư tuần sau là ngày mấy tháng mấy? Hôm đó bọn mình có lớp.
 
 Tuấn: 十二月九号。
