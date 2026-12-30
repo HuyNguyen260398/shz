@@ -40,7 +40,7 @@ mark{color:#00715b;background:none}
 .question strong{width:92%;color:#053e32;line-height:1.25}.question span{background:#def6ed;padding:3cqw 5cqw;border-radius:10cqw;font-size:5cqw;color:#165343}
 #empty{margin:60px auto;text-align:center}
 @media(max-width:900px){.filter{grid-template-columns:repeat(2,minmax(0,1fr))}.filter>input{grid-column:auto}article{width:min(350px,calc((100% - 20px)/2))}header,main,footer{max-width:720px}}
-@media(max-width:615px){header,main,footer{max-width:380px}article{width:min(100%,max(278px,calc((100svh - 250px)/1.94)))}header{padding:13px 0}.brand svg{display:none}h1{font-size:18px}.bar{gap:4px}small{font-size:12px}.tools{gap:5px}.tools button{font-size:13px;padding:0 9px;height:36px}.count{display:none}.filter{grid-template-columns:1fr;gap:7px;margin-top:11px}.filter>select,.filter>input[type=search]{height:38px;font-size:16px}nav{font-size:13px}nav button{min-width:39px;padding:0 7px}.tools.page{gap:6px}#num{width:47px}}
+@media(max-width:615px){header,main,footer{max-width:380px}article{width:min(100%,max(278px,calc((100svh - 250px)/1.94)))}header{padding:13px 0}.brand svg{display:none}h1{font-size:18px}.bar{gap:4px}small{font-size:12px}.tools{gap:5px}.tools button{font-size:13px;padding:0 9px;height:36px}.count{display:none}.filter{grid-template-columns:1fr;gap:7px;margin-top:11px}.filter>select,.filter>input[type=search]{height:38px;font-size:16px}nav{font-size:13px}nav button{min-width:39px;padding:0 7px}.tools.page{gap:8px}#num{width:47px}nav{justify-content:center}#status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}nav button{min-width:52px}}
 @page{size:A4 portrait;margin:0}
 .print{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .print header,.print main,.print footer{display:none}
@@ -126,6 +126,7 @@ button[aria-pressed=true]:hover:not(:disabled){background:#0a6b57}
 .zh .la{font-family:InterE,"Be Vietnam Pro",system-ui,sans-serif;font-weight:650;font-size:.92em}
 .pickm select,.opts select{overflow:hidden;text-overflow:ellipsis;min-width:0;max-width:100%}
 body.talk{overflow-x:clip}
+@media(max-width:615px){#talk .opts{width:100%}#talk .opts button{flex:1 1 0;padding:0 8px}}
 </style>
 <header>
 <div class="bar">
