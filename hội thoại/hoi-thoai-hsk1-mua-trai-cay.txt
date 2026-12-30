@@ -64,11 +64,11 @@ Duì. Nǐmen hái yào bié de ma?
 Đúng rồi. Hai bạn còn muốn mua gì nữa không?
 
 Tuấn: 这个西瓜怎么卖？
-Zhè ge xīguā zěnme mài?
+Zhè gè xīguā zěnme mài?
 Dưa hấu này bán thế nào ạ?
 
 Cô Mỹ Linh: 五块一斤。这个西瓜三斤，十五块。
-Wǔ kuài yì jīn. Zhè ge xīguā sān jīn, shíwǔ kuài.
+Wǔ kuài yì jīn. Zhè gè xīguā sān jīn, shíwǔ kuài.
 Năm tệ nửa ký. Quả này nặng một ký rưỡi, giá 15 tệ.
 
 Lan: 一共二十八块！我们有二十五块。
@@ -84,7 +84,7 @@ Sān kuài tài piányi le! Wǒ de xīguā hěn dà, yě hěn tián. Sì kuài y
 Ba tệ thì rẻ quá! Dưa của tôi to mà cũng ngọt lắm. Bốn tệ nửa ký nhé.
 
 Lan: 好，我们要这个。两斤苹果、三斤西瓜，一共多少钱？
-Hǎo, wǒmen yào zhè ge. Liǎng jīn píngguǒ, sān jīn xīguā, yígòng duōshao qián?
+Hǎo, wǒmen yào zhè gè. Liǎng jīn píngguǒ, sān jīn xīguā, yígòng duōshao qián?
 Vâng, bọn em lấy quả này. Một ký táo và một ký rưỡi dưa hấu, tổng cộng bao nhiêu tiền ạ?
 
 Cô Mỹ Linh: 苹果十三块，西瓜十二块，一共二十五块。
@@ -138,7 +138,7 @@ Na Na, nǐ jiějie zuò de dàngāo zěnmeyàng?
 Na Na, em thấy bánh kem chị em làm thế nào?
 
 Na Na: 很漂亮！两个“二”！Emma，你今年四岁吗？
-Hěn piàoliang! Liǎng ge “èr”! Emma, nǐ jīnnián sì suì ma?
+Hěn piàoliang! Liǎng gè “èr”! Emma, nǐ jīnnián sì suì ma?
 Đẹp lắm ạ! Hai số 2 này! Chị Emma, năm nay chị bốn tuổi à?
 
 Emma: 不是四岁，是二十二岁！
@@ -146,7 +146,7 @@ Bú shì sì suì, shì èrshí'èr suì!
 Không phải bốn tuổi đâu, chị hai mươi hai tuổi rồi!
 
 Na Na: 那我十岁，要一个“一”和一个“零”，对吗？
-Nà wǒ shí suì, yào yí ge “yī” hé yí ge “líng”, duì ma?
+Nà wǒ shí suì, yào yí gè “yī” hé yí gè “líng”, duì ma?
 Vậy em mười tuổi thì cần một số 1 và một số 0, đúng không ạ?
 
 Lan: 对！我妹妹很聪明，也很可爱吧？

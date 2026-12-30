@@ -97,11 +97,11 @@ Wǒ hěn xǐhuan! Xièxie nǐ!
 Mình thích lắm! Cảm ơn bạn!
 
 Lan: 不客气。下个星期我们一起看吧！
-Bú kèqi. Xià ge xīngqī wǒmen yìqǐ kàn ba!
+Bú kèqi. Xià gè xīngqī wǒmen yìqǐ kàn ba!
 Không có gì. Tuần sau mình cùng đọc nhé!
 
 Emma: 好！Tuấn，这个给你。
-Hǎo! Tuấn, zhè ge gěi nǐ.
+Hǎo! Tuấn, zhè gè gěi nǐ.
 Được! Tuấn, cái này tặng bạn.
 
 Tuấn: 一支笔！这支笔很漂亮！
@@ -113,11 +113,11 @@ Nǐ xǐhuan ma?
 Bạn thích không?
 
 Tuấn: 喜欢，谢谢！Lan，这个本子给你。
-Xǐhuan, xièxie! Lan, zhè ge běnzi gěi nǐ.
+Xǐhuan, xièxie! Lan, zhè gè běnzi gěi nǐ.
 Mình thích lắm, cảm ơn bạn! Lan, cuốn sổ này tặng bạn.
 
 Lan: 谢谢！我很喜欢这个本子！
-Xièxie! Wǒ hěn xǐhuan zhè ge běnzi!
+Xièxie! Wǒ hěn xǐhuan zhè gè běnzi!
 Cảm ơn bạn! Mình thích cuốn sổ này lắm!
 
 Cô Mỹ Linh: 同学们，现在我们一起吃巧克力蛋糕吧！
@@ -132,5 +132,5 @@ Từ và cụm từ ôn tập
 - 给 (gěi) — cho, tặng
 - 一本书 (yì běn shū) — một cuốn sách
 - 一支笔 (yì zhī bǐ) — một cây bút
-- 一个本子 (yí ge běnzi) — một cuốn sổ
+- 一个本子 (yí gè běnzi) — một cuốn sổ
 - 巧克力蛋糕 (qiǎokèlì dàngāo) — bánh sô-cô-la

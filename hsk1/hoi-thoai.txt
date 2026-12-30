@@ -399,7 +399,7 @@ Năm nay là năm Ngọ.
 Hội thoại 17
 
 A: 下个星期三是几月几号？
-Xià ge xīngqī sān shì jǐ yuè jǐ hào?
+Xià gè xīngqī sān shì jǐ yuè jǐ hào?
 Thứ Tư tuần sau là ngày mấy tháng mấy?
 
 B: 12月2号。
@@ -501,7 +501,7 @@ Wǒ gēn jiārén yìqǐ guò shēngrì.
 Tôi đón sinh nhật cùng gia đình.
 
 C: 我一个人过生日。
-Wǒ yí ge rén guò shēngrì.
+Wǒ yí gè rén guò shēngrì.
 Tôi đón sinh nhật một mình.
 
 A: 今年我们一起给你过生日吧！
@@ -599,7 +599,7 @@ Nǐ hái yào bié de ma?
 Bạn có muốn mua thêm gì khác không?
 
 A: 再要两个苹果。一共多少钱？
-Zài yào liǎng ge píngguǒ. Yígòng duōshao qián?
+Zài yào liǎng gè píngguǒ. Yígòng duōshao qián?
 Cho tôi thêm hai quả táo. Tổng cộng bao nhiêu tiền?
 
 B: 一共25块。
@@ -633,11 +633,11 @@ Tôi muốn trả bằng tiền mặt. Tôi không có tiền lẻ, gửi bạn 
 Hội thoại 27
 
 A: 面包多少钱一个？
-Miànbāo duōshao qián yí ge?
+Miànbāo duōshao qián yí gè?
 Bánh mì bao nhiêu tiền một ổ?
 
 B: 一万一个。你想喝什么？
-Yí wàn yí ge. Nǐ xiǎng hē shénme?
+Yí wàn yí gè. Nǐ xiǎng hē shénme?
 10.000 đồng một ổ. Bạn muốn uống gì?
 
 A: 牛奶多少钱一盒？
@@ -649,7 +649,7 @@ Yí wàn wǔ (qiān) yì hé.
 15.000 đồng một hộp.
 
 A: 我要2个面包，3盒牛奶。
-Wǒ yào liǎng ge miànbāo, sān hé niúnǎi.
+Wǒ yào liǎng gè miànbāo, sān hé niúnǎi.
 Cho tôi hai ổ bánh mì và ba hộp sữa bò.
 
 Hội thoại 28
@@ -659,7 +659,7 @@ Nǐ xiǎng mǎi shénme dōngxi?
 Bạn muốn mua gì?
 
 B: 书包多少钱一个？
-Shūbāo duōshao qián yí ge?
+Shūbāo duōshao qián yí gè?
 Ba lô bao nhiêu tiền một cái?
 
 A: 30万越南盾。

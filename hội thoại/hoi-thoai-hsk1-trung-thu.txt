@@ -27,11 +27,11 @@ Mai là thứ Bảy, ngày 26 tháng 9.
 (Emma đến gặp hai bạn trước cửa nhà hàng.)
 
 Emma: 你们班有多少个学生？
-Nǐmen bān yǒu duōshao ge xuéshēng?
+Nǐmen bān yǒu duōshao gè xuéshēng?
 Lớp hai bạn có bao nhiêu học viên?
 
 Lan: 我们班有十五个学生。明天我们班有八个人去。你和美玲老师也去，一共十个人。
-Wǒmen bān yǒu shíwǔ ge xuéshēng. Míngtiān wǒmen bān yǒu bā ge rén qù. Nǐ hé Měilíng lǎoshī yě qù, yígòng shí ge rén.
+Wǒmen bān yǒu shíwǔ gè xuéshēng. Míngtiān wǒmen bān yǒu bā gè rén qù. Nǐ hé Měilíng lǎoshī yě qù, yígòng shí gè rén.
 Lớp mình có 15 học viên. Ngày mai có 8 bạn trong lớp đi. Bạn và cô Mỹ Linh cũng đi, tổng cộng là 10 người.
 
 Emma: 你们班有外国学生吗？
@@ -39,7 +39,7 @@ Nǐmen bān yǒu wàiguó xuéshēng ma?
 Lớp hai bạn có học viên nước ngoài không?
 
 Tuấn: 有，一个日本学生和一个韩国学生。他们明天都去。
-Yǒu, yí ge Rìběn xuéshēng hé yí ge Hánguó xuéshēng. Tāmen míngtiān dōu qù.
+Yǒu, yí gè Rìběn xuéshēng hé yí gè Hánguó xuéshēng. Tāmen míngtiān dōu qù.
 Có, một bạn người Nhật và một bạn người Hàn Quốc. Mai cả hai bạn ấy đều đi.
 
 2. Đặt bàn ở nhà hàng
@@ -47,11 +47,11 @@ Có, một bạn người Nhật và một bạn người Hàn Quốc. Mai cả 
 (Nhân viên ghi lại ngày, giờ, số khách và thông tin liên lạc của nhóm.)
 
 Nhân viên: 你们好！请问，你们几个人？
-Nǐmen hǎo! Qǐngwèn, nǐmen jǐ ge rén?
+Nǐmen hǎo! Qǐngwèn, nǐmen jǐ gè rén?
 Chào các bạn! Cho hỏi nhóm mình có mấy người?
 
 Lan: 我们一共十个人。我们想明天晚上在这里吃饭。
-Wǒmen yígòng shí ge rén. Wǒmen xiǎng míngtiān wǎnshang zài zhèlǐ chīfàn.
+Wǒmen yígòng shí gè rén. Wǒmen xiǎng míngtiān wǎnshang zài zhèlǐ chīfàn.
 Nhóm mình có tất cả 10 người. Bọn mình muốn ăn tối ở đây vào ngày mai.
 
 Nhân viên: 好。明天晚上七点，行吗？
@@ -135,11 +135,11 @@ Em cũng rất vui được làm quen với chị!
 (Tuấn báo với nhân viên rằng nhóm có thêm một người.)
 
 Tuấn: 对不起，我们现在有十一个人。行吗？
-Duìbuqǐ, wǒmen xiànzài yǒu shíyī ge rén. Xíng ma?
+Duìbuqǐ, wǒmen xiànzài yǒu shíyī gè rén. Xíng ma?
 Xin lỗi, bây giờ nhóm mình có 11 người. Có được không ạ?
 
 Nhân viên: 没关系，十一个人也行！
-Méi guānxi, shíyī ge rén yě xíng!
+Méi guānxi, shíyī gè rén yě xíng!
 Không sao, 11 người cũng được!
 
 Cô Mỹ Linh: 你们看，今天的月亮很漂亮！我们一起吃饭，也一起学汉语。

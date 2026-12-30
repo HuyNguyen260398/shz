@@ -13,7 +13,7 @@ Shì nǐ tóngzhuō de shūbāo ma?
 Có phải ba lô của bạn cùng bàn với bạn không?
 
 Lan: 不是。她的书包很小，这个书包很大。
-Bú shì. Tā de shūbāo hěn xiǎo, zhè ge shūbāo hěn dà.
+Bú shì. Tā de shūbāo hěn xiǎo, zhè gè shūbāo hěn dà.
 Không phải. Ba lô của bạn ấy nhỏ lắm, còn cái này rất to.
 
 Tuấn: 美玲老师认识你们班的学生吗？
@@ -87,7 +87,7 @@ Lǎoshī, nín hǎo! Wǒ jiào Sara. Wǒ de shūbāo zài zhèr ma?
 Em chào cô! Em tên là Sara. Ba lô của em có ở đây không ạ?
 
 Cô Mỹ Linh: 哪个书包是你的？大的还是小的？
-Nǎ ge shūbāo shì nǐ de? Dà de háishi xiǎo de?
+Nǎ gè shūbāo shì nǐ de? Dà de háishi xiǎo de?
 Ba lô nào là của em? Cái to hay cái nhỏ?
 
 Sara: 大的是我的。您看，这是我的名字。
@@ -119,7 +119,7 @@ Wǒ xué yīnyuè zhuānyè, yě zài zhèr xué Hànyǔ.
 Mình học chuyên ngành âm nhạc và cũng học tiếng Trung ở đây.
 
 Lan: 我们下个星期一起学汉语吧！
-Wǒmen xià ge xīngqī yìqǐ xué Hànyǔ ba!
+Wǒmen xià gè xīngqī yìqǐ xué Hànyǔ ba!
 Tuần sau bọn mình cùng học tiếng Trung nhé!
 
 Sara: 好！谢谢你，Lan！我也要给 Tuấn 打电话。

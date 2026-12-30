@@ -14,7 +14,7 @@ Wǒ zài jiā. Wǒ gǎnmào le, yǒudiǎnr lèi.
 Mình ở nhà. Mình bị cảm, hơi mệt.
 
 Lan: 你一个人在家吗？
-Nǐ yí ge rén zài jiā ma?
+Nǐ yí gè rén zài jiā ma?
 Bạn ở nhà một mình à?
 
 Lily: 不是，我妈妈也在家。她在做饭。
@@ -68,7 +68,7 @@ Có chứ! Buổi tối mình thường 9 giờ mới đi ngủ.
 (Bảy giờ rưỡi tối, Lan gọi video cho Lily. Ban đầu Lily chỉ thấy Lan trên màn hình.)
 
 Lily: Lan，你一个人吗？Tuấn 呢？
-Lan, nǐ yí ge rén ma? Tuấn ne?
+Lan, nǐ yí gè rén ma? Tuấn ne?
 Lan, có mình bạn thôi à? Tuấn đâu?
 
 Lan: 你看，这是谁？

@@ -115,21 +115,21 @@ Hỏi về sĩ số và học viên nước ngoài
 (Emma quay về lớp bên cạnh. Lan sắp vào học buổi đầu ở lớp Tuấn nên hỏi thêm về hai lớp.)
 
 Lan: 你们班有多少个学生？
-Nǐmen bān yǒu duōshao ge xuéshēng?
+Nǐmen bān yǒu duōshao gè xuéshēng?
 Lớp các bạn có bao nhiêu học viên?
 
 Tuấn: 我们班有十五个学生。
-Wǒmen bān yǒu shíwǔ ge xuéshēng.
+Wǒmen bān yǒu shíwǔ gè xuéshēng.
 Lớp mình có mười lăm học viên.
 
 (Lan chỉ về phía lớp của Emma.)
 
 Lan: 他们班有几个法国学生？
-Tāmen bān yǒu jǐ ge Fǎguó xuéshēng?
+Tāmen bān yǒu jǐ gè Fǎguó xuéshēng?
 Lớp họ có mấy học viên người Pháp?
 
 Tuấn: 他们班有四个法国学生。
-Tāmen bān yǒu sì ge Fǎguó xuéshēng.
+Tāmen bān yǒu sì gè Fǎguó xuéshēng.
 Lớp họ có bốn học viên người Pháp.
 
 Lan: 你们班有外国学生吗？
@@ -137,7 +137,7 @@ Nǐmen bān yǒu wàiguó xuéshēng ma?
 Lớp các bạn có học viên nước ngoài không?
 
 Tuấn: 有，有两个德国学生、一个韩国学生和一个日本学生。
-Yǒu, yǒu liǎng ge Déguó xuéshēng, yí ge Hánguó xuéshēng hé yí ge Rìběn xuéshēng.
+Yǒu, yǒu liǎng gè Déguó xuéshēng, yí gè Hánguó xuéshēng hé yí gè Rìběn xuéshēng.
 Có, có hai bạn người Đức, một bạn người Hàn Quốc và một bạn người Nhật.
 
 Chia sẻ ảnh gia đình

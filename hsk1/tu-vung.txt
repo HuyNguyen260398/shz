@@ -54,7 +54,7 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 谁 - shéi - đại từ nghi vấn - ai
 什么 - shénme - đại từ nghi vấn - gì, cái gì
 哪 - nǎ - đại từ nghi vấn - nào
-哪个 - nǎ ge - cụm từ nghi vấn - cái nào, người nào
+哪个 - nǎ gè - cụm từ nghi vấn - cái nào, người nào
 哪儿 - nǎr - đại từ nghi vấn - đâu, ở đâu
 哪里 - nǎlǐ - đại từ nghi vấn - đâu, ở đâu
 哪国人 - nǎ guó rén - cụm từ nghi vấn - người nước nào
@@ -65,8 +65,8 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 什么时候 - shénme shíhou - cụm từ nghi vấn - khi nào, lúc nào
 这 - zhè - đại từ chỉ định - này, đây
 那 - nà - đại từ chỉ định - kia, đó
-这个 - zhè ge - cụm từ chỉ định - cái này, người này
-那个 - nà ge - cụm từ chỉ định - cái kia, người kia
+这个 - zhè gè - cụm từ chỉ định - cái này, người này
+那个 - nà gè - cụm từ chỉ định - cái kia, người kia
 这是 - zhè shì - cụm từ giới thiệu - đây là
 那是 - nà shì - cụm từ giới thiệu - kia là, đó là
 这儿 - zhèr - đại từ chỉ nơi chốn - ở đây, chỗ này
@@ -268,9 +268,9 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 明天 - míngtiān - danh từ chỉ thời gian - ngày mai
 后天 - hòutiān - danh từ chỉ thời gian - ngày kia, ngày mốt
 每天 - měitiān - cụm từ chỉ thời gian - mỗi ngày, hằng ngày
-上个月 - shàng ge yuè - cụm từ chỉ thời gian - tháng trước
-这个月 - zhè ge yuè - cụm từ chỉ thời gian - tháng này
-下个月 - xià ge yuè - cụm từ chỉ thời gian - tháng sau
+上个月 - shàng gè yuè - cụm từ chỉ thời gian - tháng trước
+这个月 - zhè gè yuè - cụm từ chỉ thời gian - tháng này
+下个月 - xià gè yuè - cụm từ chỉ thời gian - tháng sau
 去年 - qùnián - danh từ chỉ thời gian - năm ngoái
 今年 - jīnnián - danh từ chỉ thời gian - năm nay
 明年 - míngnián - danh từ chỉ thời gian - năm sau
@@ -305,9 +305,9 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 周日 - zhōurì - danh từ - Chủ nhật
 周天 - zhōutiān - danh từ - Chủ nhật (khẩu ngữ)
 周末 - zhōumò - danh từ - cuối tuần
-上个星期 - shàng ge xīngqī - cụm từ chỉ thời gian - tuần trước
-这个星期 - zhè ge xīngqī - cụm từ chỉ thời gian - tuần này
-下个星期 - xià ge xīngqī - cụm từ chỉ thời gian - tuần sau
+上个星期 - shàng gè xīngqī - cụm từ chỉ thời gian - tuần trước
+这个星期 - zhè gè xīngqī - cụm từ chỉ thời gian - tuần này
+下个星期 - xià gè xīngqī - cụm từ chỉ thời gian - tuần sau
 上学期 - shàng xuéqī - cụm danh từ - học kỳ trước
 这学期 - zhè xuéqī - cụm danh từ - học kỳ này
 下学期 - xià xuéqī - cụm danh từ - học kỳ sau
@@ -529,9 +529,9 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 件 - jiàn - lượng từ - chiếc, cái (dùng cho áo và váy liền)
 条 - tiáo - lượng từ - chiếc, cái (dùng cho quần và chân váy)
 一盒 - yì hé - cụm số lượng - một hộp
-两个 - liǎng ge - cụm số lượng - hai cái, hai người, hai quả
-一个 - yí ge - cụm số lượng - một cái, một người, một quả
-半个 - bàn ge - cụm số lượng - nửa cái, nửa quả
+两个 - liǎng gè - cụm số lượng - hai cái, hai người, hai quả
+一个 - yí gè - cụm số lượng - một cái, một người, một quả
+半个 - bàn gè - cụm số lượng - nửa cái, nửa quả
 一斤 - yì jīn - cụm số lượng - nửa ký (500 g)
 两斤 - liǎng jīn - cụm số lượng - một ký (1 kg)
 一条 - yì tiáo - cụm số lượng - một con, một sợi, một chiếc (条 là lượng từ cho vật dài)
@@ -559,7 +559,7 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 和 - hé - liên từ - và (nối các danh từ hoặc đại từ)
 跟 - gēn - giới từ - cùng với, với
 一起 - yìqǐ - phó từ - cùng nhau
-一个人 - yí ge rén - cụm từ - một người, một mình
+一个人 - yí gè rén - cụm từ - một người, một mình
 还是 - háishi - liên từ - hay là (khi hỏi lựa chọn)
 或者 - huòzhě - liên từ - hoặc, hoặc là (khi nêu các khả năng)
 不 - bù - phó từ - không (đọc bú trước âm tiết mang thanh 4)

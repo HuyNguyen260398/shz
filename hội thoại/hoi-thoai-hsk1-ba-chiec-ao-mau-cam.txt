@@ -7,7 +7,7 @@ Mẫu câu từ Hội thoại 1–29
 Ôn hội thoại 1–6, 12–15 và 29
 
 Lan: Tuấn，那个穿白色毛衣的是谁？你认识她吗？
-Tuấn, nà ge chuān báisè máoyī de shì shéi? Nǐ rènshi tā ma?
+Tuấn, nà gè chuān báisè máoyī de shì shéi? Nǐ rènshi tā ma?
 Tuấn, người mặc áo len trắng kia là ai vậy? Bạn có quen bạn ấy không?
 
 Tuấn: 认识，她叫 Emma，是我的好朋友。
@@ -39,11 +39,11 @@ Nǐ shì liúxuéshēng ba? Nǐ xué shénme zhuānyè?
 Bạn là du học sinh phải không? Bạn học chuyên ngành gì?
 
 Emma: 对，我学音乐。你们班有几个法国学生？
-Duì, wǒ xué yīnyuè. Nǐmen bān yǒu jǐ ge Fǎguó xuéshēng?
+Duì, wǒ xué yīnyuè. Nǐmen bān yǒu jǐ gè Fǎguó xuéshēng?
 Đúng rồi, mình học âm nhạc. Lớp hai bạn có mấy học viên người Pháp?
 
 Tuấn: 我们班有十五个学生，都是越南人。
-Wǒmen bān yǒu shíwǔ ge xuéshēng, dōu shì Yuènánrén.
+Wǒmen bān yǒu shíwǔ gè xuéshēng, dōu shì Yuènánrén.
 Lớp mình có 15 học viên, tất cả đều là người Việt Nam.
 
 2. Bức ảnh sinh nhật năm ngoái
@@ -68,7 +68,7 @@ Sì kǒu rén, bàba, māma, gēge hé wǒ.
 Bốn người, gồm bố, mẹ, anh trai và mình.
 
 Lan: 这个穿牛仔裤的是你哥哥吗？他做什么工作？
-Zhè ge chuān niúzǎikù de shì nǐ gēge ma? Tā zuò shénme gōngzuò?
+Zhè gè chuān niúzǎikù de shì nǐ gēge ma? Tā zuò shénme gōngzuò?
 Người mặc quần jean này là anh trai bạn à? Anh ấy làm nghề gì?
 
 Emma: 对，他是医生，在北京工作。
@@ -84,7 +84,7 @@ Tāmen shēntǐ dōu hěn hǎo, xièxie!
 Bố mẹ mình đều khỏe, cảm ơn bạn!
 
 Tuấn: 你哥哥这个周末在北京吗？
-Nǐ gēge zhè ge zhōumò zài Běijīng ma?
+Nǐ gēge zhè gè zhōumò zài Běijīng ma?
 Cuối tuần này anh trai bạn có ở Bắc Kinh không?
 
 Emma: 不在，他十二号去上海，十五号回北京。
@@ -108,7 +108,7 @@ Nǐ nǎ nián chūshēng? Jīnnián duō dà le?
 Bạn sinh năm nào? Năm nay bạn bao nhiêu tuổi?
 
 Emma: 我二零零四年出生，后天二十二岁。我爸爸妈妈在法国，哥哥在中国，今年我一个人过生日。
-Wǒ èr líng líng sì nián chūshēng, hòutiān èrshí'èr suì. Wǒ bàba māma zài Fǎguó, gēge zài Zhōngguó, jīnnián wǒ yí ge rén guò shēngrì.
+Wǒ èr líng líng sì nián chūshēng, hòutiān èrshí'èr suì. Wǒ bàba māma zài Fǎguó, gēge zài Zhōngguó, jīnnián wǒ yí gè rén guò shēngrì.
 Mình sinh năm 2004, ngày kia tròn 22 tuổi. Bố mẹ mình ở Pháp, anh trai ở Trung Quốc, năm nay mình đón sinh nhật một mình.
 
 Lan: 那今年我们一起给你过生日吧！你喜欢中午吃蛋糕还是晚上吃蛋糕？
@@ -389,7 +389,7 @@ Mình thích lắm! Sinh nhật năm ngoái mình cũng mặc áo thun cam và c
 (Emma thay đồ. Cô Mỹ Linh mang bánh sô-cô-la vào rồi chụp cho ba bạn một bức ảnh. Tối đó, Emma gửi ảnh cho mẹ và gọi video về Pháp.)
 
 Mẹ Emma: 你穿橙色的衣服很漂亮！这两个同学是谁？
-Nǐ chuān chéngsè de yīfu hěn piàoliang! Zhè liǎng ge tóngxué shì shéi?
+Nǐ chuān chéngsè de yīfu hěn piàoliang! Zhè liǎng gè tóngxué shì shéi?
 Con mặc đồ màu cam đẹp lắm! Hai bạn học này là ai thế?
 
 Emma: 这是 Lan，那是 Tuấn。他们都是我的好朋友。
@@ -397,11 +397,11 @@ Zhè shì Lan, nà shì Tuấn. Tāmen dōu shì wǒ de hǎo péngyou.
 Đây là Lan, kia là Tuấn. Cả hai đều là bạn thân của con.
 
 Mẹ Emma: 我很高兴，今年你也不是一个人过生日！
-Wǒ hěn gāoxìng, jīnnián nǐ yě bú shì yí ge rén guò shēngrì!
+Wǒ hěn gāoxìng, jīnnián nǐ yě bú shì yí gè rén guò shēngrì!
 Mẹ vui lắm, năm nay con cũng có người đón sinh nhật cùng rồi!
 
 Emma: 对！去年我们四个人都穿橙色的，今年我们三个人也都穿橙色的！
-Duì! Qùnián wǒmen sì ge rén dōu chuān chéngsè de, jīnnián wǒmen sān ge rén yě dōu chuān chéngsè de!
+Duì! Qùnián wǒmen sì gè rén dōu chuān chéngsè de, jīnnián wǒmen sān gè rén yě dōu chuān chéngsè de!
 Vâng! Năm ngoái cả bốn người nhà mình đều mặc màu cam. Năm nay cả ba đứa bọn con cũng mặc màu cam!
 
 LUYỆN ĐỔI VAI
