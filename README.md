@@ -22,8 +22,17 @@ Phần đọc dùng giọng tiếng Trung có sẵn trên thiết bị. Nếu kh
 | `hsk1/tu-vung.txt` | Danh sách 587 mục: chữ Hán, pinyin, từ loại, nghĩa |
 | `hsk1/hoi-thoai.txt` | 29 đoạn hội thoại trong bài học |
 | `hội thoại/` | Các kịch bản hội thoại tự tạo để luyện nói |
-| `notes-by-topic/` | Từ vựng theo 12 chủ đề đầu, dạng CSV |
+| `hanzii-dict/notes-by-topic/` | Từ vựng theo 12 chủ đề đầu, dạng CSV |
 | `hanzii-dict/` | Từ vựng theo chủ đề, lưu từ từ điển Hanzii, dạng CSV |
-| `hanzii-shz-note.csv` | Danh sách từ ghi chú chung |
+| `hanzii-dict/hanzii-shz-note.csv` | Danh sách từ ghi chú chung |
 
 Mỗi câu trong các file hội thoại có ba dòng: chữ Hán, pinyin và nghĩa tiếng Việt.
+
+## Cập nhật bản trên máy
+
+Repo này là bản chính. Trong thư mục `shz` trên máy:
+
+- Lấy bản mới nhất: `git pull`
+- Đưa file bạn vừa sửa lên: `git add -A`, `git commit -m "Nội dung vừa sửa"`, rồi `git push`
+
+Repo công khai, nên đừng thêm tên thật, số điện thoại hay thông tin riêng vào file.
