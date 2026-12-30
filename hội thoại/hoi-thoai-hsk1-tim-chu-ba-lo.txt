@@ -17,7 +17,7 @@ Bú shì. Tā de shūbāo hěn xiǎo, zhè ge shūbāo hěn dà.
 Không phải. Ba lô của bạn ấy nhỏ lắm, còn cái này rất to.
 
 Tuấn: 美玲老师认识你们班的学生吗？
-Měilíng lǎoshī rènshi nǐmen bān de xuésheng ma?
+Měilíng lǎoshī rènshi nǐmen bān de xuéshēng ma?
 Cô Mỹ Linh có quen các bạn trong lớp bạn không?
 
 Lan: 认识。老师现在在哪儿？
@@ -49,7 +49,7 @@ Sara? Nǐmen rènshi tā ma?
 Sara à? Các em có quen bạn ấy không?
 
 Lan: 我不认识她。她是我们班的学生吗？
-Wǒ bú rènshi tā. Tā shì wǒmen bān de xuésheng ma?
+Wǒ bú rènshi tā. Tā shì wǒmen bān de xuéshēng ma?
 Em không quen bạn ấy. Bạn ấy học lớp mình ạ?
 
 Tuấn: 不是，她在二班。她是德国留学生，也是我的好朋友。

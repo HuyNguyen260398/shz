@@ -174,12 +174,12 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 老师们 - lǎoshīmen - danh từ số nhiều - các thầy cô
 汉语老师 - Hànyǔ lǎoshī - cụm danh từ - giáo viên tiếng Trung
 英语老师 - Yīngyǔ lǎoshī - cụm danh từ - giáo viên tiếng Anh
-学生 - xuésheng - danh từ - học sinh, học viên, sinh viên
+学生 - xuéshēng - danh từ - học sinh, học viên, sinh viên
 新生 - xīnshēng - danh từ - học viên mới, tân sinh viên
 老生 - lǎoshēng - danh từ - học viên cũ, người đã học từ trước
 大学生 - dàxuéshēng - danh từ - sinh viên đại học
 留学生 - liúxuéshēng - danh từ - du học sinh
-外国学生 - wàiguó xuésheng - cụm danh từ - học sinh, sinh viên nước ngoài
+外国学生 - wàiguó xuéshēng - cụm danh từ - học sinh, sinh viên nước ngoài
 学校 - xuéxiào - danh từ - trường học
 班 - bān - danh từ - lớp học
 课 - kè - danh từ - bài học, tiết học

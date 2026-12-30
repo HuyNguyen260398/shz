@@ -13,7 +13,7 @@ Wǒ jiào Lan. Nǐ shì lǎoshī ma?
 Mình tên là Lan. Bạn là giáo viên à?
 
 Tuấn: 我不是老师，我是学生。我是老生。你是新生吧？
-Wǒ bú shì lǎoshī, wǒ shì xuésheng. Wǒ shì lǎoshēng. Nǐ shì xīnshēng ba?
+Wǒ bú shì lǎoshī, wǒ shì xuéshēng. Wǒ shì lǎoshēng. Nǐ shì xīnshēng ba?
 Mình không phải giáo viên, mình là học viên. Mình học ở đây từ trước rồi. Bạn là học viên mới phải không?
 
 Lan: 对，我是新生。认识你很高兴！
@@ -59,11 +59,11 @@ Bú shì, tā shì Déguó rén. Tā de zhuānyè shì yīxué.
 Không, anh ấy là người Đức. Anh ấy học chuyên ngành y khoa.
 
 Lan: 你们班有多少个学生？有几个外国学生？
-Nǐmen bān yǒu duōshao ge xuésheng? Yǒu jǐ ge wàiguó xuésheng?
+Nǐmen bān yǒu duōshao ge xuéshēng? Yǒu jǐ ge wàiguó xuéshēng?
 Lớp các bạn có bao nhiêu học viên? Có mấy học viên nước ngoài?
 
 Emma: 我们班有十五个学生，有三个外国学生：一个法国学生、一个德国学生和一个韩国学生。
-Wǒmen bān yǒu shíwǔ ge xuésheng, yǒu sān ge wàiguó xuésheng: yí ge Fǎguó xuésheng, yí ge Déguó xuésheng hé yí ge Hánguó xuésheng.
+Wǒmen bān yǒu shíwǔ ge xuéshēng, yǒu sān ge wàiguó xuéshēng: yí ge Fǎguó xuéshēng, yí ge Déguó xuéshēng hé yí ge Hánguó xuéshēng.
 Lớp mình có 15 học viên, trong đó có ba học viên nước ngoài gồm một bạn người Pháp, một bạn người Đức và một bạn người Hàn Quốc.
 
 2. Chọn ngày tặng thiệp

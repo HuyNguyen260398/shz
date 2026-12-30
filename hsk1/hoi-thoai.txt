@@ -51,7 +51,7 @@ Nǐ shì lǎoshī ma?
 Bạn là giáo viên phải không?
 
 B: 我不是老师，我是学生。我是新生，你也是新生吧？
-Wǒ bú shì lǎoshī, wǒ shì xuésheng. Wǒ shì xīnshēng, nǐ yě shì xīnshēng ba?
+Wǒ bú shì lǎoshī, wǒ shì xuéshēng. Wǒ shì xīnshēng, nǐ yě shì xīnshēng ba?
 Tôi không phải là giáo viên, tôi là học sinh. Tôi là học sinh mới, bạn cũng là học sinh mới phải không?
 
 A: 我不是新生，我是老生。
@@ -291,7 +291,7 @@ Nǐ dìdi zuò shénme gōngzuò?
 Em trai bạn làm nghề gì?
 
 B: 他不工作，他是学生。他在 Hoa Sen 学校上学。
-Tā bù gōngzuò, tā shì xuésheng. Tā zài Hoa Sen xuéxiào shàngxué.
+Tā bù gōngzuò, tā shì xuéshēng. Tā zài Hoa Sen xuéxiào shàngxué.
 Em ấy không đi làm. Em ấy là học sinh và đang học ở trường Hoa Sen.
 
 A: 你是留学生吧？
@@ -339,27 +339,27 @@ Tôi học ở trường SHZ.
 Hội thoại 15
 
 A: 你们班有多少个学生？
-Nǐmen bān yǒu duōshao gè xuésheng?
+Nǐmen bān yǒu duōshao gè xuéshēng?
 Lớp các bạn có bao nhiêu học viên?
 
 B: 我们班有十五个学生。
-Wǒmen bān yǒu shíwǔ gè xuésheng.
+Wǒmen bān yǒu shíwǔ gè xuéshēng.
 Lớp chúng tôi có mười lăm học viên.
 
 A: 他们班有几个法国学生？
-Tāmen bān yǒu jǐ gè Fǎguó xuésheng?
+Tāmen bān yǒu jǐ gè Fǎguó xuéshēng?
 Lớp họ có mấy học viên người Pháp?
 
 B: 他们班有四个法国学生。
-Tāmen bān yǒu sì gè Fǎguó xuésheng.
+Tāmen bān yǒu sì gè Fǎguó xuéshēng.
 Lớp họ có bốn học viên người Pháp.
 
 A: 你们班有外国学生吗？
-Nǐmen bān yǒu wàiguó xuésheng ma?
+Nǐmen bān yǒu wàiguó xuéshēng ma?
 Lớp các bạn có học viên nước ngoài không?
 
 B: 没有。／有，有两个德国学生，一个韩国学生。
-Méiyǒu. / Yǒu, yǒu liǎng gè Déguó xuésheng, yí gè Hánguó xuésheng.
+Méiyǒu. / Yǒu, yǒu liǎng gè Déguó xuéshēng, yí gè Hánguó xuéshēng.
 Không có. / Có, có hai học viên người Đức và một học viên người Hàn Quốc.
 
 Hội thoại 16

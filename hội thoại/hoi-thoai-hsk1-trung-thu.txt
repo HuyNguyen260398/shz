@@ -27,19 +27,19 @@ Mai là thứ Bảy, ngày 26 tháng 9.
 (Emma đến gặp hai bạn trước cửa nhà hàng.)
 
 Emma: 你们班有多少个学生？
-Nǐmen bān yǒu duōshao ge xuésheng?
+Nǐmen bān yǒu duōshao ge xuéshēng?
 Lớp hai bạn có bao nhiêu học viên?
 
 Lan: 我们班有十五个学生。明天我们班有八个人去。你和美玲老师也去，一共十个人。
-Wǒmen bān yǒu shíwǔ ge xuésheng. Míngtiān wǒmen bān yǒu bā ge rén qù. Nǐ hé Měilíng lǎoshī yě qù, yígòng shí ge rén.
+Wǒmen bān yǒu shíwǔ ge xuéshēng. Míngtiān wǒmen bān yǒu bā ge rén qù. Nǐ hé Měilíng lǎoshī yě qù, yígòng shí ge rén.
 Lớp mình có 15 học viên. Ngày mai có 8 bạn trong lớp đi. Bạn và cô Mỹ Linh cũng đi, tổng cộng là 10 người.
 
 Emma: 你们班有外国学生吗？
-Nǐmen bān yǒu wàiguó xuésheng ma?
+Nǐmen bān yǒu wàiguó xuéshēng ma?
 Lớp hai bạn có học viên nước ngoài không?
 
 Tuấn: 有，一个日本学生和一个韩国学生。他们明天都去。
-Yǒu, yí ge Rìběn xuésheng hé yí ge Hánguó xuésheng. Tāmen míngtiān dōu qù.
+Yǒu, yí ge Rìběn xuéshēng hé yí ge Hánguó xuéshēng. Tāmen míngtiān dōu qù.
 Có, một bạn người Nhật và một bạn người Hàn Quốc. Mai cả hai bạn ấy đều đi.
 
 2. Đặt bàn ở nhà hàng
@@ -113,7 +113,7 @@ Tā hěn kě'ài! Na Na, nǐ jǐ suì le?
 Bé dễ thương quá! Na Na, em mấy tuổi rồi?
 
 Na Na: 我八岁了。你们都是我妈妈的学生吗？
-Wǒ bā suì le. Nǐmen dōu shì wǒ māma de xuésheng ma?
+Wǒ bā suì le. Nǐmen dōu shì wǒ māma de xuéshēng ma?
 Em tám tuổi rồi. Các anh chị đều là học viên của mẹ em ạ?
 
 Emma: Lan 和 Tuấn 是。我不是，我是他们的好朋友。我也在 SHZ 学汉语。

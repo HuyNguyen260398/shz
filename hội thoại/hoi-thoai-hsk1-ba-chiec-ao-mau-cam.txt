@@ -39,11 +39,11 @@ Nǐ shì liúxuéshēng ba? Nǐ xué shénme zhuānyè?
 Bạn là du học sinh phải không? Bạn học chuyên ngành gì?
 
 Emma: 对，我学音乐。你们班有几个法国学生？
-Duì, wǒ xué yīnyuè. Nǐmen bān yǒu jǐ ge Fǎguó xuésheng?
+Duì, wǒ xué yīnyuè. Nǐmen bān yǒu jǐ ge Fǎguó xuéshēng?
 Đúng rồi, mình học âm nhạc. Lớp hai bạn có mấy học viên người Pháp?
 
 Tuấn: 我们班有十五个学生，都是越南人。
-Wǒmen bān yǒu shíwǔ ge xuésheng, dōu shì Yuènán rén.
+Wǒmen bān yǒu shíwǔ ge xuéshēng, dōu shì Yuènán rén.
 Lớp mình có 15 học viên, tất cả đều là người Việt Nam.
 
 2. Bức ảnh sinh nhật năm ngoái
