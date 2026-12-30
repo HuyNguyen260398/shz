@@ -119,6 +119,13 @@ button[aria-pressed=true]:hover:not(:disabled){background:#0a6b57}
 .list .kb{padding:0}#talk .list .kb button{grid-template-columns:minmax(0,1fr) auto;font-weight:650;color:#075444;min-height:44px;border-top:1px solid #eef2ef;border-radius:0}#talk .list .kb:first-child button{border-top:0}
 #talk .list .kb button:hover{border-radius:10px}.list .kb span{font-size:13px;font-weight:500;color:var(--mut);font-variant-numeric:tabular-nums}.list .kb b{font-weight:650}
 .ket ol.tron{list-style:none;padding:0}
+/* <wbr> giữa các từ (talk.js) giúp Safari xuống dòng; min-width để bong bóng không rộng hơn khung */
+.bb,.sys{min-width:0;overflow-wrap:anywhere}
+@media(max-width:350px){.nb{white-space:normal}.log{padding:14px 8px 8px}}
+@media(max-width:615px){#talk .dock .row>.pri{white-space:normal;height:auto;min-height:46px;padding:8px 14px;line-height:1.3}}
+.zh .la{font-family:InterE,"Be Vietnam Pro",system-ui,sans-serif;font-weight:650;font-size:.92em}
+.pickm select,.opts select{overflow:hidden;text-overflow:ellipsis;min-width:0;max-width:100%}
+body.talk{overflow-x:clip}
 </style>
 <header>
 <div class="bar">
@@ -255,7 +262,7 @@ function speak(t,r='A'){stop();const my=S.run;return new Promise(ok=>{
 function cut(z){const o=[];let b='';for(let i=0;i<z.length;){let n=Math.min(8,z.length-i);while(n>1&&!byW.has(z.substr(i,n)))n--;
  if(n===1&&!byW.has(z[i])){const m=z.slice(i).match(/^(\d+|[A-Za-zÀ-ỹ]+(?: [A-Za-zÀ-ỹ]+)*)/);if(m)n=m[0].length}
  const t=z.substr(i,n);i+=n;if(/[（“]/.test(t))b+=t;else if(/^[，。？！、；：）”\s]$/.test(t)&&o.length)o[o.length-1].e+=t;else{o.push({t,b,e:''});b=''}}return o}
-const hz=z=>cut(z).map(x=>'<span class="nb">'+x.b+(byW.has(x.t)?'<button class="w" data-w="'+esc(x.t)+'">'+esc(x.t)+'</button>':esc(x.t))+x.e+'</span>').join('');
+const hz=z=>cut(z).map(x=>'<span'+(x.t.length>5?'':' class="nb"')+'>'+x.b+(byW.has(x.t)?'<button class="w" data-w="'+esc(x.t)+'">'+esc(x.t)+'</button>':/^[A-Za-zÀ-ỹ]/.test(x.t)?'<span class="la">'+esc(x.t)+'</span>':esc(x.t))+x.e+'</span>').join('<wbr>');
 const three=c=>'<div class="zh" lang="zh-Hans">'+hz(c.z)+'</div>'+(S.py?'<div class="py">'+esc(c.p)+'</div>':'')+(S.vi?'<div class="vi">'+esc(c.v)+'</div>':'');
 const altBtn=i=>L[i].c.length>1?'<button class="alt" data-do="alt" data-i="'+i+'">Cách nói khác</button>'+(cur(i).note?' <small style="display:inline">'+esc(cur(i).note)+'</small>':''):'';
 const say=i=>'<button class="ib" data-do="say" data-i="'+i+'" aria-label="Nghe câu này">'+ic.play+'</button>';
