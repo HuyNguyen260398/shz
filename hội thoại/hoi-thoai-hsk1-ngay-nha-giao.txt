@@ -35,7 +35,7 @@ Nǐmen hǎo! Nǐmen dōu shì nǎ guó rén?
 Chào hai bạn! Hai bạn là người nước nào?
 
 Tuấn: 我们都是越南人。你是留学生吧？
-Wǒmen dōu shì Yuènán rén. Nǐ shì liúxuéshēng ba?
+Wǒmen dōu shì Yuènánrén. Nǐ shì liúxuéshēng ba?
 Cả hai bọn mình đều là người Việt Nam. Bạn là du học sinh phải không?
 
 Emma: 对，我是法国留学生。我学汉语专业。
@@ -51,11 +51,11 @@ Wǒ rènshi tā. Tā shì wǒ de tóngxué, yě shì wǒ de hǎo péngyou. Tā j
 Mình có quen anh ấy. Anh ấy là bạn cùng lớp và cũng là bạn thân của mình. Anh ấy tên là Leo.
 
 Lan: 他是美国人吗？他的专业是什么？
-Tā shì Měiguó rén ma? Tā de zhuānyè shì shénme?
+Tā shì Měiguórén ma? Tā de zhuānyè shì shénme?
 Anh ấy là người Mỹ à? Anh ấy học chuyên ngành gì?
 
 Emma: 不是，他是德国人。他的专业是医学。
-Bú shì, tā shì Déguó rén. Tā de zhuānyè shì yīxué.
+Bú shì, tā shì Déguórén. Tā de zhuānyè shì yīxué.
 Không, anh ấy là người Đức. Anh ấy học chuyên ngành y khoa.
 
 Lan: 你们班有多少个学生？有几个外国学生？

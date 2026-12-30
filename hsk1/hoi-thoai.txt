@@ -73,15 +73,15 @@ Nǐ shì nǎ guó rén?
 Bạn là người nước nào?
 
 B: 我是越南人。
-Wǒ shì Yuènán rén.
+Wǒ shì Yuènánrén.
 Tôi là người Việt Nam.
 
 A: 他是中国人吗？
-Tā shì Zhōngguó rén ma?
+Tā shì Zhōngguórén ma?
 Anh ấy là người Trung Quốc phải không?
 
 B: 不是，他是日本人。
-Bú shì, tā shì Rìběn rén.
+Bú shì, tā shì Rìběnrén.
 Không, anh ấy là người Nhật Bản.
 
 Hội thoại 5
@@ -91,7 +91,7 @@ Nǐmen dōu shì nǎ guó rén?
 Các bạn đều là người nước nào?
 
 B: 我们都是越南人。
-Wǒmen dōu shì Yuènán rén.
+Wǒmen dōu shì Yuènánrén.
 Chúng tôi đều là người Việt Nam.
 
 A: 他是哪国人？

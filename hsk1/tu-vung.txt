@@ -157,11 +157,11 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 沙特阿拉伯 - Shātè Ālābó - danh từ riêng - Ả Rập Xê Út
 外国 - wàiguó - danh từ - nước ngoài
 外国人 - wàiguórén - danh từ - người nước ngoài
-越南人 - Yuènán rén - cụm danh từ - người Việt Nam
-中国人 - Zhōngguó rén - cụm danh từ - người Trung Quốc
-日本人 - Rìběn rén - cụm danh từ - người Nhật Bản
-法国人 - Fǎguó rén - cụm danh từ - người Pháp
-德国人 - Déguó rén - cụm danh từ - người Đức
+越南人 - Yuènánrén - cụm danh từ - người Việt Nam
+中国人 - Zhōngguórén - cụm danh từ - người Trung Quốc
+日本人 - Rìběnrén - cụm danh từ - người Nhật Bản
+法国人 - Fǎguórén - cụm danh từ - người Pháp
+德国人 - Déguórén - cụm danh từ - người Đức
 来自 - láizì - động từ - đến từ
 上海 - Shànghǎi - danh từ riêng - Thượng Hải
 北京 - Běijīng - danh từ riêng - Bắc Kinh

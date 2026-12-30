@@ -50,11 +50,11 @@ Bú shì, tā shì wǒ de tóngxué. Tā jiào Ken.
 Không, anh ấy là bạn cùng lớp của mình. Anh ấy tên là Ken.
 
 Lan: 他是中国人吗？
-Tā shì Zhōngguó rén ma?
+Tā shì Zhōngguórén ma?
 Anh ấy là người Trung Quốc à?
 
 Tuấn: 不是，他是日本人。你看，那是 Emma！
-Bú shì, tā shì Rìběn rén. Nǐ kàn, nà shì Emma!
+Bú shì, tā shì Rìběnrén. Nǐ kàn, nà shì Emma!
 Không, anh ấy là người Nhật. Bạn nhìn kìa, đó là Emma!
 
 2. Làm quen với Emma
@@ -72,11 +72,11 @@ Wǒ yě hěn hǎo. Nǐmen dōu shì nǎ guó rén?
 Mình cũng rất khỏe. Hai bạn là người nước nào?
 
 Lan: 我们都是越南人。你是哪国人？
-Wǒmen dōu shì Yuènán rén. Nǐ shì nǎ guó rén?
+Wǒmen dōu shì Yuènánrén. Nǐ shì nǎ guó rén?
 Hai bọn mình đều là người Việt Nam. Bạn là người nước nào?
 
 Emma: 我是法国人。
-Wǒ shì Fǎguó rén.
+Wǒ shì Fǎguórén.
 Mình là người Pháp.
 
 Lan: 你是留学生吧？你学什么专业？

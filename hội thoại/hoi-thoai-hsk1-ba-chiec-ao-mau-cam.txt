@@ -31,7 +31,7 @@ Wǒ jiào Lan. Rènshi nǐ hěn gāoxìng! Nǐ shì nǎ guó rén?
 Mình tên là Lan. Rất vui được làm quen với bạn! Bạn là người nước nào?
 
 Emma: 认识你我也很高兴！我是法国人，在这里学汉语。
-Rènshi nǐ wǒ yě hěn gāoxìng! Wǒ shì Fǎguó rén, zài zhèlǐ xué Hànyǔ.
+Rènshi nǐ wǒ yě hěn gāoxìng! Wǒ shì Fǎguórén, zài zhèlǐ xué Hànyǔ.
 Mình cũng rất vui được làm quen với bạn! Mình là người Pháp, đang học tiếng Trung ở đây.
 
 Lan: 你是留学生吧？你学什么专业？
@@ -43,7 +43,7 @@ Duì, wǒ xué yīnyuè. Nǐmen bān yǒu jǐ ge Fǎguó xuéshēng?
 Đúng rồi, mình học âm nhạc. Lớp hai bạn có mấy học viên người Pháp?
 
 Tuấn: 我们班有十五个学生，都是越南人。
-Wǒmen bān yǒu shíwǔ ge xuéshēng, dōu shì Yuènán rén.
+Wǒmen bān yǒu shíwǔ ge xuéshēng, dōu shì Yuènánrén.
 Lớp mình có 15 học viên, tất cả đều là người Việt Nam.
 
 2. Bức ảnh sinh nhật năm ngoái
