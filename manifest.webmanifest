@@ -1,0 +1,21 @@
+{
+ "name": "Luyện HSK 1",
+ "short_name": "HSK 1",
+ "lang": "vi",
+ "start_url": "hsk1/tu-vung-hoi-thoai.html",
+ "display": "browser",
+ "background_color": "#f4f6f0",
+ "theme_color": "#f4f6f0",
+ "icons": [
+  {
+   "src": "logo/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "logo/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

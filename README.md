@@ -21,6 +21,7 @@ Phần đọc dùng giọng tiếng Trung có sẵn trên thiết bị. Nếu kh
 | `hsk1/tu-vung.pdf` | Bộ thẻ từ vựng để in |
 | `hsk1/tu-vung.txt` | Danh sách 587 mục: chữ Hán, pinyin, từ loại, nghĩa |
 | `hsk1/hoi-thoai.txt` | 29 đoạn hội thoại trong bài học |
+| `logo/` | Logo và biểu tượng của trang |
 | `hội thoại/` | Các kịch bản hội thoại tự tạo để luyện nói |
 | `hanzii-dict/notes-by-topic/` | Từ vựng theo 12 chủ đề đầu, dạng CSV |
 | `hanzii-dict/` | Từ vựng theo chủ đề, lưu từ từ điển Hanzii, dạng CSV |
