@@ -19,7 +19,7 @@ Trang chạy ngay trên trình duyệt của máy tính hoặc điện thoại, 
 
 | Đường dẫn | Nội dung |
 | --- | --- |
-| `hsk1/tu-vung-hoi-thoai.html` | Trang luyện từ vựng, hội thoại, pinyin và bài nghe, mở được cả khi không có mạng (giữ cùng chỗ với thư mục `am/` và `nghe/`) |
+| `hsk1/index.html` | Trang luyện từ vựng, hội thoại, pinyin và bài nghe, mở được cả khi không có mạng (giữ cùng chỗ với thư mục `am/` và `nghe/`) |
 | `hsk1/am/` | File âm thanh cho phần Pinyin |
 | `hsk1/nghe/` | 39 file âm thanh cho phần Bài nghe, tên file là số bài học và thứ tự |
 | `hsk1/tu-vung.pdf` | Bộ thẻ từ vựng để in |
