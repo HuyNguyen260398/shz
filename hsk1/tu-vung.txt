@@ -74,8 +74,8 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 那儿 - nàr - đại từ chỉ nơi chốn - ở kia, ở đó
 那里 - nàlǐ - đại từ chỉ nơi chốn - ở kia, ở đó
 地方 - dìfang - danh từ - nơi, chỗ, địa điểm
-别的 - bié de - đại từ - khác, cái khác
-别的地方 - bié de dìfang - cụm danh từ - nơi khác, chỗ khác
+别的 - biéde - đại từ - khác, cái khác
+别的地方 - biéde dìfang - cụm danh từ - nơi khác, chỗ khác
 
 05. GIA ĐÌNH VÀ NGƯỜI THÂN
 家 - jiā - danh từ - nhà, gia đình

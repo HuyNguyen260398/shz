@@ -56,7 +56,7 @@ Hǎo, wǒ yào zhè liǎng jiàn. Wǒ fù xiànjīn, gěi nǐ yì bǎi kuài.
 Được, tôi lấy hai chiếc này. Tôi trả tiền mặt, gửi bạn 100 tệ.
 
 Người bán: 找你二十块。你还要别的吗？
-Zhǎo nǐ èrshí kuài. Nǐ hái yào bié de ma?
+Zhǎo nǐ èrshí kuài. Nǐ hái yào biéde ma?
 Trả lại bạn 20 tệ. Bạn còn muốn mua gì nữa không?
 
 Tuấn: 不要了，谢谢！

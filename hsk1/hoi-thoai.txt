@@ -587,7 +587,7 @@ Yǒudiǎnr guì, liǎng kuài xíng ma? / Tài guì le! Piányi yìdiǎnr, xíng
 Hơi đắt, hai tệ được không? / Đắt quá! Bớt một chút được không?
 
 B: 我的西瓜大，别的地方都是五块一斤。
-Wǒ de xīguā dà, bié de dìfang dōu shì wǔ kuài yì jīn.
+Wǒ de xīguā dà, biéde dìfang dōu shì wǔ kuài yì jīn.
 Dưa hấu của tôi quả to, chỗ khác đều bán năm tệ nửa ký đấy.
 
 A: 我买三斤。
@@ -595,7 +595,7 @@ Wǒ mǎi sān jīn.
 Tôi mua một ký rưỡi.
 
 B: 你还要别的吗？
-Nǐ hái yào bié de ma?
+Nǐ hái yào biéde ma?
 Bạn có muốn mua thêm gì khác không?
 
 A: 再要两个苹果。一共多少钱？
@@ -671,7 +671,7 @@ Yǒudiǎnr guì. / Tài guì le!
 Hơi đắt. / Đắt quá!
 
 A: 不贵。别的地方都卖40万。
-Bú guì. Bié de dìfang dōu mài sìshí wàn.
+Bú guì. Biéde dìfang dōu mài sìshí wàn.
 Không đắt đâu. Những chỗ khác đều bán 400.000 đồng.
 
 B: 25万，好吗？
