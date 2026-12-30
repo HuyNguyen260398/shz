@@ -2,7 +2,7 @@
 
 Tài liệu tự học tiếng Trung HSK 1 cho người Việt: thẻ từ vựng có hình, hội thoại để luyện nói và các bảng từ theo chủ đề.
 
-**Mở trang luyện:** https://huynguyen260398.github.io/shz/
+**Mở trang luyện:** https://hsk.nghuy.link/
 
 ## Trang luyện có gì
 
