@@ -36,7 +36,7 @@ Mǎkè, nǐ wǎnshang jǐ diǎn shuìjiào?
 Mark, buổi tối bạn đi ngủ lúc mấy giờ?
 
 Mark: 一般十一点。我有时候上网跟朋友聊天儿，十二点睡觉。
-Yìbān shíyī diǎn. Wǒ yǒu shíhou shàngwǎng gēn péngyou liáotiānr, shí'èr diǎn shuìjiào.
+Yìbān shíyī diǎn. Wǒ yǒushíhou shàngwǎng gēn péngyou liáotiānr, shí'èr diǎn shuìjiào.
 Thường là 11 giờ. Có hôm mình lên mạng trò chuyện với bạn bè rồi 12 giờ mới ngủ.
 
 Tuấn: 那你周末什么时候去健身？
@@ -44,11 +44,11 @@ Nà nǐ zhōumò shénme shíhou qù jiànshēn?
 Vậy cuối tuần bạn đi tập lúc nào?
 
 Mark: 下午。我常常去游泳，有时候跟同学踢足球。你呢？
-Xiàwǔ. Wǒ chángcháng qù yóuyǒng, yǒu shíhou gēn tóngxué tī zúqiú. Nǐ ne?
+Xiàwǔ. Wǒ chángcháng qù yóuyǒng, yǒushíhou gēn tóngxué tī zúqiú. Nǐ ne?
 Buổi chiều. Mình hay đi bơi, thỉnh thoảng đá bóng với bạn học. Còn bạn?
 
 Tuấn: 我每天早上六点起床，六点半去跑步，七点回家洗澡。
-Wǒ měitiān zǎoshang liù diǎn qǐchuáng, liù diǎn bàn qù pǎobù, qī diǎn huí jiā xǐzǎo.
+Wǒ měi tiān zǎoshang liù diǎn qǐchuáng, liù diǎn bàn qù pǎobù, qī diǎn huí jiā xǐzǎo.
 Ngày nào mình cũng dậy lúc 6 giờ sáng, 6 giờ rưỡi đi chạy bộ, 7 giờ về nhà tắm.
 
 Lan: 我很少跑步。我吃晚饭的时候常常看电视。

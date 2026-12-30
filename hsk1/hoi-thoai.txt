@@ -519,7 +519,7 @@ Zhōngwǔ chī ba!
 Hội thoại 22
 
 A: 你每天几点睡觉？
-Nǐ měitiān jǐ diǎn shuìjiào?
+Nǐ měi tiān jǐ diǎn shuìjiào?
 Hằng ngày bạn đi ngủ lúc mấy giờ?
 
 B: 我一般11点睡觉。
@@ -531,7 +531,7 @@ Zhōumò nǐ jǐ diǎn shuìjiào?
 Cuối tuần bạn đi ngủ lúc mấy giờ?
 
 B: 周末我12点睡觉，有时候2点睡觉。
-Zhōumò wǒ shí'èr diǎn shuìjiào, yǒu shíhou liǎng diǎn shuìjiào.
+Zhōumò wǒ shí'èr diǎn shuìjiào, yǒushíhou liǎng diǎn shuìjiào.
 Cuối tuần tôi đi ngủ lúc 12 giờ đêm, có khi đến 2 giờ sáng mới ngủ.
 
 Hội thoại 23
@@ -549,7 +549,7 @@ Zhōumò zǎoshang de shíhou, nǐ chángcháng zuò shénme?
 Vào buổi sáng cuối tuần, bạn thường làm gì?
 
 B: 我常常跑步，有时候游泳。
-Wǒ chángcháng pǎobù, yǒu shíhou yóuyǒng.
+Wǒ chángcháng pǎobù, yǒushíhou yóuyǒng.
 Tôi thường chạy bộ, đôi khi đi bơi.
 
 Hội thoại 24

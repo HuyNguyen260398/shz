@@ -267,7 +267,7 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 今天 - jīntiān - danh từ chỉ thời gian - hôm nay
 明天 - míngtiān - danh từ chỉ thời gian - ngày mai
 后天 - hòutiān - danh từ chỉ thời gian - ngày kia, ngày mốt
-每天 - měitiān - cụm từ chỉ thời gian - mỗi ngày, hằng ngày
+每天 - měi tiān - cụm từ chỉ thời gian - mỗi ngày, hằng ngày
 上个月 - shàng gè yuè - cụm từ chỉ thời gian - tháng trước
 这个月 - zhè gè yuè - cụm từ chỉ thời gian - tháng này
 下个月 - xià gè yuè - cụm từ chỉ thời gian - tháng sau
@@ -414,7 +414,7 @@ Chữ Hán - Phiên âm Pinyin - Từ loại - Nghĩa tiếng Việt
 从不 - cóng bù - cụm phó từ - không bao giờ (thói quen)
 从没 - cóng méi - cụm phó từ - chưa từng, chưa bao giờ
 很少 - hěn shǎo - cụm phó từ - hiếm khi, rất ít
-有时候 - yǒu shíhou - cụm từ chỉ thời gian - có lúc, thỉnh thoảng
+有时候 - yǒushíhou - cụm từ chỉ thời gian - có lúc, thỉnh thoảng
 常常 - chángcháng - phó từ - thường xuyên
 总是 - zǒngshì - phó từ - luôn luôn, lúc nào cũng
 
@@ -650,4 +650,4 @@ A 再…… - A zài… - mẫu câu - A làm thêm, làm tiếp hoặc làm l�
 A 跟 B 一起…… - A gēn B yìqǐ… - mẫu câu - A cùng B làm gì
 A 呢？ - A ne? - mẫu câu - còn A thì sao?
 A 的时候，B - A de shíhou, B - mẫu câu - khi A thì B
-常常 A，有时候 B - chángcháng A, yǒu shíhou B - mẫu câu - thường làm A, đôi khi làm B
+常常 A，有时候 B - chángcháng A, yǒushíhou B - mẫu câu - thường làm A, đôi khi làm B
