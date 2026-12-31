@@ -368,7 +368,9 @@ const av=r=>'<span class="avs">'+[...r].map(x=>'<span class="av">'+(T.face[D.hin
 const syn=window.speechSynthesis;let voices=[];
 const load=()=>{voices=syn?syn.getVoices().filter(v=>/^zh([-_](CN|Hans)|$)/i.test(v.lang)):[];const n=$('novoice');if(n)n.hidden=!!voices.length};
 if(syn){load();syn.addEventListener?.('voiceschanged',load)}
-function stop(){S.run++;syn?.cancel()}
+const tua=new Audio();function stop(){S.run++;syn?.cancel();tua.pause()}
+// thẻ có bản thu người thật thì phát bản thu, không có mới dùng giọng máy
+function docThe(c){if(!c.a)return speak(c.w);stop();tua.src='tu/'+encodeURIComponent(c.a)+'.mp3';tua.play().catch(e=>{if(e.name!=='AbortError')speak(c.w)})}
 function speak(t,r='A'){stop();const my=S.run;return new Promise(ok=>{
  const done=()=>ok(my===S.run);
  if(!syn||!voices.length)return setTimeout(done,500+t.length*230/S.rate);
@@ -388,7 +390,7 @@ let pop;function closePop(){pop?.remove();pop=null}
 function showPop(b){closePop();const c=byW.get(b.dataset.w),r=b.getBoundingClientRect();pop=document.createElement('div');pop.id='pop';pop.setAttribute('role','dialog');pop.setAttribute('aria-label','Thẻ từ '+c.w);
  pop.innerHTML='<div class="pic">'+c.svg+'</div><div class="bd"><div class="zh" lang="zh-Hans">'+esc(c.w)+'</div><button class="ib" aria-label="Nghe từ này">'+ic.play+'</button><div><div class="py">'+esc(c.p)+'</div><div>'+esc(c.vi)+'</div><span class="ps">'+esc(c.pos)+'</span></div></div>';
  root.append(pop);const h=pop.offsetHeight,w=pop.offsetWidth;pop.style.left=Math.max(8,Math.min(innerWidth-w-8,r.left+r.width/2-w/2))+'px';pop.style.top=(r.bottom+h+10<innerHeight?r.bottom+8:Math.max(8,r.top-h-8))+'px';
- pop.querySelector('button').onclick=()=>speak(c.w)}
+ pop.querySelector('button').onclick=()=>docThe(c)}
 document.addEventListener('click',e=>{const w=e.target.closest?.('[data-w]');if(w&&root.contains(w))showPop(w);else if(pop&&!pop.contains(e.target))closePop()});
 addEventListener('scroll',closePop,true);addEventListener('keydown',e=>{if(e.key==='Escape')closePop()});
 // --- khung trang
