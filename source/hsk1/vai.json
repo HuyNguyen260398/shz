@@ -1,0 +1,323 @@
+{
+  "1": {
+    "ten": "Hỏi tên và họ",
+    "vai": {
+      "A": "Bạn mới",
+      "B": "Cô Mỹ Linh"
+    },
+    "hinh": {
+      "A": "boy",
+      "B": "tch"
+    }
+  },
+  "2": {
+    "ten": "Hỏi họ và hỏi thăm",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Cô Mỹ Linh"
+    },
+    "hinh": {
+      "A": "g2",
+      "B": "tch"
+    }
+  },
+  "3": {
+    "ten": "Học sinh cũ và học sinh mới",
+    "vai": {
+      "A": "Học sinh cũ",
+      "B": "Học sinh mới"
+    },
+    "hinh": {
+      "A": "b3",
+      "B": "girl"
+    }
+  },
+  "4": {
+    "ten": "Hỏi quốc tịch",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "mark",
+      "B": "vy"
+    }
+  },
+  "5": {
+    "ten": "Làm quen bạn mới",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "jes",
+      "B": "boy"
+    }
+  },
+  "6": {
+    "ten": "Giới thiệu bạn bè",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "g3",
+      "B": "b2"
+    }
+  },
+  "7": {
+    "ten": "Xin số điện thoại",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "boy",
+      "B": "lily"
+    }
+  },
+  "8": {
+    "ten": "Gia đình có mấy người",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "girl",
+      "B": "b2"
+    }
+  },
+  "9": {
+    "ten": "Đây là ai, kia là ai",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "g2",
+      "B": "boy"
+    }
+  },
+  "10": {
+    "ten": "Năm sinh và tuổi",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "vy",
+      "B": "b3"
+    }
+  },
+  "11": {
+    "ten": "Hỏi thăm người nhà",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "boy",
+      "B": "g3"
+    }
+  },
+  "12": {
+    "ten": "Nghề nghiệp",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Giáo viên"
+    },
+    "hinh": {
+      "A": "girl",
+      "B": "mtch"
+    }
+  },
+  "13": {
+    "ten": "Chuyên ngành",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Du học sinh Pháp"
+    },
+    "hinh": {
+      "A": "vy",
+      "B": "mark"
+    }
+  },
+  "14": {
+    "ten": "Đi học ở đâu",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "g2",
+      "B": "b2"
+    }
+  },
+  "15": {
+    "ten": "Lớp có bao nhiêu học viên",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "jes",
+      "B": "vy"
+    }
+  },
+  "16": {
+    "ten": "Ngày, tháng, năm",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "boy",
+      "B": "girl"
+    }
+  },
+  "17": {
+    "ten": "Sinh nhật ngày nào",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "g3",
+      "B": "b3"
+    }
+  },
+  "18": {
+    "ten": "Đi Thượng Hải ngày mấy",
+    "vai": {
+      "A": "Martin (马丁)",
+      "B": "Tống Lệ Lệ (宋丽丽)"
+    },
+    "hinh": {
+      "A": "martin",
+      "B": "g2"
+    }
+  },
+  "19": {
+    "ten": "Bánh sinh nhật",
+    "vai": {
+      "A": "Người có sinh nhật",
+      "B": "Bạn bè"
+    },
+    "hinh": {
+      "A": "girl",
+      "B": "b2"
+    }
+  },
+  "20": {
+    "ten": "Bây giờ là mấy giờ",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "b3",
+      "B": "vy"
+    }
+  },
+  "21": {
+    "ten": "Đón sinh nhật cùng ai",
+    "vai": {
+      "A": "Bạn A",
+      "B": "Bạn B",
+      "C": "Bạn C"
+    },
+    "hinh": {
+      "A": "vy",
+      "B": "boy",
+      "C": "g3"
+    }
+  },
+  "22": {
+    "ten": "Mấy giờ đi ngủ",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "lily",
+      "B": "b2"
+    }
+  },
+  "23": {
+    "ten": "Làm bài tập và cuối tuần",
+    "vai": {
+      "A": "Người hỏi",
+      "B": "Người trả lời"
+    },
+    "hinh": {
+      "A": "boy",
+      "B": "g2"
+    }
+  },
+  "24": {
+    "ten": "Mua táo",
+    "vai": {
+      "A": "Người bán",
+      "B": "Người mua"
+    },
+    "hinh": {
+      "A": "wma",
+      "B": "b3"
+    }
+  },
+  "25": {
+    "ten": "Mua dưa hấu",
+    "vai": {
+      "A": "Người mua",
+      "B": "Người bán"
+    },
+    "hinh": {
+      "A": "vy",
+      "B": "wpa"
+    }
+  },
+  "26": {
+    "ten": "Thanh toán",
+    "vai": {
+      "A": "Thu ngân",
+      "B": "Khách hàng"
+    },
+    "hinh": {
+      "A": "mom",
+      "B": "mark"
+    }
+  },
+  "27": {
+    "ten": "Mua bánh mì và sữa",
+    "vai": {
+      "A": "Người mua",
+      "B": "Người bán"
+    },
+    "hinh": {
+      "A": "b2",
+      "B": "wma"
+    }
+  },
+  "28": {
+    "ten": "Mua ba lô",
+    "vai": {
+      "A": "Người bán",
+      "B": "Người mua"
+    },
+    "hinh": {
+      "A": "dad",
+      "B": "girl"
+    }
+  },
+  "29": {
+    "ten": "Hôm nay mặc gì",
+    "vai": {
+      "A": "Bạn nữ",
+      "B": "Bạn nam"
+    },
+    "hinh": {
+      "A": "jes",
+      "B": "boy"
+    }
+  }
+}

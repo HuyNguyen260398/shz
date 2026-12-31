@@ -1,0 +1,3008 @@
+{
+  "我": {
+    "z": "我叫美玲。",
+    "py": "Wǒ jiào Měilíng.",
+    "v": "Tôi tên là Mỹ Linh."
+  },
+  "你": {
+    "z": "你是新生吗？",
+    "py": "Nǐ shì xīnshēng ma?",
+    "v": "Bạn là học viên mới à?"
+  },
+  "您": {
+    "z": "您贵姓？",
+    "py": "Nín guìxìng?",
+    "v": "Xin hỏi cô họ gì ạ?"
+  },
+  "他": {
+    "z": "他是我的同学。",
+    "py": "Tā shì wǒ de tóngxué.",
+    "v": "Anh ấy là bạn học của tôi."
+  },
+  "她": {
+    "z": "她喜欢看书。",
+    "py": "Tā xǐhuan kàn shū.",
+    "v": "Cô ấy thích đọc sách."
+  },
+  "我们": {
+    "z": "我们都是越南人。",
+    "py": "Wǒmen dōu shì Yuènánrén.",
+    "v": "Chúng tôi đều là người Việt Nam."
+  },
+  "你们": {
+    "z": "你们几点下课？",
+    "py": "Nǐmen jǐ diǎn xiàkè?",
+    "v": "Các bạn tan học lúc mấy giờ?"
+  },
+  "他们": {
+    "z": "他们一起去上学。",
+    "py": "Tāmen yìqǐ qù shàngxué.",
+    "v": "Họ cùng đi học."
+  },
+  "她们": {
+    "z": "她们是好朋友。",
+    "py": "Tāmen shì hǎo péngyou.",
+    "v": "Họ là bạn thân của nhau."
+  },
+  "们": {
+    "z": "同学们好！",
+    "py": "Tóngxuémen hǎo!",
+    "v": "Chào các em!"
+  },
+  "我的": {
+    "z": "这是我的书包。",
+    "py": "Zhè shì wǒ de shūbāo.",
+    "v": "Đây là ba lô của tôi."
+  },
+  "你的": {
+    "z": "这是你的手机吗？",
+    "py": "Zhè shì nǐ de shǒujī ma?",
+    "v": "Đây là điện thoại của bạn à?"
+  },
+  "他的": {
+    "z": "这是他的书。",
+    "py": "Zhè shì tā de shū.",
+    "v": "Đây là sách của anh ấy."
+  },
+  "你好": {
+    "z": "你好，我叫马克。",
+    "py": "Nǐ hǎo, wǒ jiào Mǎkè.",
+    "v": "Chào bạn, mình là Mark."
+  },
+  "您好": {
+    "z": "老师，您好！",
+    "py": "Lǎoshī, nín hǎo!",
+    "v": "Em chào cô ạ!"
+  },
+  "你们好": {
+    "z": "你们好，我是美玲。",
+    "py": "Nǐmen hǎo, wǒ shì Měilíng.",
+    "v": "Chào các bạn, mình là Mỹ Linh."
+  },
+  "同学们好": {
+    "z": "同学们好，今天我们学汉语。",
+    "py": "Tóngxuémen hǎo, jīntiān wǒmen xué Hànyǔ.",
+    "v": "Chào các em, hôm nay chúng ta học tiếng Trung."
+  },
+  "老师好": {
+    "z": "老师好，我是新生。",
+    "py": "Lǎoshī hǎo, wǒ shì xīnshēng.",
+    "v": "Em chào cô, em là học viên mới."
+  },
+  "你好吗": {
+    "z": "莉莉，你好吗？",
+    "py": "Lìli, nǐ hǎo ma?",
+    "v": "Lily, bạn khỏe không?"
+  },
+  "我很好": {
+    "z": "我很好，谢谢你！",
+    "py": "Wǒ hěn hǎo, xièxie nǐ!",
+    "v": "Tôi rất khỏe, cảm ơn bạn!"
+  },
+  "我不好": {
+    "z": "我不好，有点儿累。",
+    "py": "Wǒ bù hǎo, yǒudiǎnr lèi.",
+    "v": "Tôi không khỏe, hơi mệt."
+  },
+  "你呢": {
+    "z": "我喜欢看书，你呢？",
+    "py": "Wǒ xǐhuan kàn shū, nǐ ne?",
+    "v": "Mình thích đọc sách, còn bạn?"
+  },
+  "请问": {
+    "z": "请问，你叫什么名字？",
+    "py": "Qǐngwèn, nǐ jiào shénme míngzi?",
+    "v": "Cho hỏi bạn tên gì?"
+  },
+  "谢谢": {
+    "z": "谢谢你给我买书。",
+    "py": "Xièxie nǐ gěi wǒ mǎi shū.",
+    "v": "Cảm ơn bạn đã mua sách cho mình."
+  },
+  "不客气": {
+    "z": "不客气，我们是朋友。",
+    "py": "Bú kèqi, wǒmen shì péngyou.",
+    "v": "Không có gì, chúng mình là bạn mà."
+  },
+  "不用谢": {
+    "z": "不用谢，这是给你的。",
+    "py": "Bú yòng xiè, zhè shì gěi nǐ de.",
+    "v": "Không cần cảm ơn, cái này tặng bạn."
+  },
+  "不谢": {
+    "z": "不谢，给你。",
+    "py": "Bú xiè, gěi nǐ.",
+    "v": "Không có gì, của bạn đây."
+  },
+  "对不起": {
+    "z": "对不起，这是你的书吗？",
+    "py": "Duìbuqǐ, zhè shì nǐ de shū ma?",
+    "v": "Xin lỗi, đây là sách của bạn à?"
+  },
+  "没关系": {
+    "z": "没关系，我还有一本。",
+    "py": "Méi guānxi, wǒ hái yǒu yì běn.",
+    "v": "Không sao, mình còn một cuốn nữa."
+  },
+  "好的": {
+    "z": "好的，我们一起去吧！",
+    "py": "Hǎo de, wǒmen yìqǐ qù ba!",
+    "v": "Được, chúng ta cùng đi nhé!"
+  },
+  "认识你很高兴": {
+    "z": "认识你很高兴，我叫莉莉。",
+    "py": "Rènshi nǐ hěn gāoxìng, wǒ jiào Lìli.",
+    "v": "Rất vui được làm quen với bạn, mình tên là Lily."
+  },
+  "姓": {
+    "z": "我姓王。",
+    "py": "Wǒ xìng Wáng.",
+    "v": "Tôi họ Vương."
+  },
+  "贵姓": {
+    "z": "请问，您贵姓？",
+    "py": "Qǐngwèn, nín guìxìng?",
+    "v": "Xin hỏi bác họ gì ạ?"
+  },
+  "叫": {
+    "z": "我叫宋丽丽。",
+    "py": "Wǒ jiào Sòng Lìli.",
+    "v": "Tôi tên là Tống Lệ Lệ."
+  },
+  "名字": {
+    "z": "你叫什么名字？",
+    "py": "Nǐ jiào shénme míngzi?",
+    "v": "Bạn tên gì?"
+  },
+  "认识": {
+    "z": "你认识我的老师吗？",
+    "py": "Nǐ rènshi wǒ de lǎoshī ma?",
+    "v": "Bạn có quen cô giáo tôi không?"
+  },
+  "手机": {
+    "z": "这是谁的手机？",
+    "py": "Zhè shì shéi de shǒujī?",
+    "v": "Đây là điện thoại của ai?"
+  },
+  "电话": {
+    "z": "我在家给你打电话。",
+    "py": "Wǒ zài jiā gěi nǐ dǎ diànhuà.",
+    "v": "Tôi ở nhà gọi điện cho bạn."
+  },
+  "号码": {
+    "z": "这是我的电话号码。",
+    "py": "Zhè shì wǒ de diànhuà hàomǎ.",
+    "v": "Đây là số điện thoại của tôi."
+  },
+  "手机号": {
+    "z": "你的手机号是多少？",
+    "py": "Nǐ de shǒujī hào shì duōshao?",
+    "v": "Số di động của bạn là bao nhiêu?"
+  },
+  "手机号码": {
+    "z": "这是他的手机号码吗？",
+    "py": "Zhè shì tā de shǒujī hàomǎ ma?",
+    "v": "Đây có phải số di động của anh ấy không?"
+  },
+  "电话号码": {
+    "z": "我有老师的电话号码。",
+    "py": "Wǒ yǒu lǎoshī de diànhuà hàomǎ.",
+    "v": "Tôi có số điện thoại của cô giáo."
+  },
+  "打电话": {
+    "z": "我晚上给妈妈打电话。",
+    "py": "Wǒ wǎnshang gěi māma dǎ diànhuà.",
+    "v": "Tối tôi gọi điện cho mẹ."
+  },
+  "谁": {
+    "z": "那是谁？",
+    "py": "Nà shì shéi?",
+    "v": "Kia là ai?"
+  },
+  "什么": {
+    "z": "你想喝什么？",
+    "py": "Nǐ xiǎng hē shénme?",
+    "v": "Bạn muốn uống gì?"
+  },
+  "哪": {
+    "z": "你喜欢哪件衣服？",
+    "py": "Nǐ xǐhuan nǎ jiàn yīfu?",
+    "v": "Bạn thích chiếc áo nào?"
+  },
+  "哪个": {
+    "z": "哪个是你的？",
+    "py": "Nǎ gè shì nǐ de?",
+    "v": "Cái nào là của bạn?"
+  },
+  "哪儿": {
+    "z": "你去哪儿上学？",
+    "py": "Nǐ qù nǎr shàngxué?",
+    "v": "Bạn đi học ở đâu?"
+  },
+  "哪里": {
+    "z": "你在哪里工作？",
+    "py": "Nǐ zài nǎlǐ gōngzuò?",
+    "v": "Bạn làm việc ở đâu?"
+  },
+  "哪国人": {
+    "z": "你是哪国人？",
+    "py": "Nǐ shì nǎ guó rén?",
+    "v": "Bạn là người nước nào?"
+  },
+  "几": {
+    "z": "你家有几口人？",
+    "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+    "v": "Gia đình bạn có mấy người?"
+  },
+  "多少": {
+    "z": "这个书包多少钱？",
+    "py": "Zhè gè shūbāo duōshao qián?",
+    "v": "Ba lô này bao nhiêu tiền?"
+  },
+  "怎么": {
+    "z": "你想怎么支付？",
+    "py": "Nǐ xiǎng zěnme zhīfù?",
+    "v": "Bạn muốn thanh toán thế nào?"
+  },
+  "怎么样": {
+    "z": "这件衬衫怎么样？",
+    "py": "Zhè jiàn chènshān zěnmeyàng?",
+    "v": "Chiếc áo sơ mi này thế nào?"
+  },
+  "什么时候": {
+    "z": "你什么时候下课？",
+    "py": "Nǐ shénme shíhou xiàkè?",
+    "v": "Khi nào bạn tan học?"
+  },
+  "这": {
+    "z": "这本书是我的。",
+    "py": "Zhè běn shū shì wǒ de.",
+    "v": "Cuốn sách này là của tôi."
+  },
+  "那": {
+    "z": "那是饭馆吗？",
+    "py": "Nà shì fànguǎn ma?",
+    "v": "Kia là nhà hàng à?"
+  },
+  "这个": {
+    "z": "这个书包很大。",
+    "py": "Zhè gè shūbāo hěn dà.",
+    "v": "Chiếc ba lô này rất to."
+  },
+  "那个": {
+    "z": "那个饭馆很大。",
+    "py": "Nà gè fànguǎn hěn dà.",
+    "v": "Nhà hàng kia rất lớn."
+  },
+  "这是": {
+    "z": "这是我的汉语书。",
+    "py": "Zhè shì wǒ de Hànyǔ shū.",
+    "v": "Đây là sách tiếng Trung của tôi."
+  },
+  "那是": {
+    "z": "那是我爸爸的饭馆。",
+    "py": "Nà shì wǒ bàba de fànguǎn.",
+    "v": "Kia là nhà hàng của bố tôi."
+  },
+  "这儿": {
+    "z": "我们在这儿吃饭吧！",
+    "py": "Wǒmen zài zhèr chīfàn ba!",
+    "v": "Mình ăn ở đây nhé!"
+  },
+  "这里": {
+    "z": "我在这里上学。",
+    "py": "Wǒ zài zhèlǐ shàngxué.",
+    "v": "Tôi học ở đây."
+  },
+  "那儿": {
+    "z": "学校在那儿。",
+    "py": "Xuéxiào zài nàr.",
+    "v": "Trường học ở đằng kia."
+  },
+  "那里": {
+    "z": "我妈妈在那里工作。",
+    "py": "Wǒ māma zài nàlǐ gōngzuò.",
+    "v": "Mẹ tôi làm việc ở đó."
+  },
+  "地方": {
+    "z": "我喜欢这个地方。",
+    "py": "Wǒ xǐhuan zhè gè dìfang.",
+    "v": "Tôi thích nơi này."
+  },
+  "别的": {
+    "z": "你还要别的吗？",
+    "py": "Nǐ hái yào biéde ma?",
+    "v": "Bạn muốn lấy thêm gì khác không?"
+  },
+  "别的地方": {
+    "z": "别的地方都卖五块。",
+    "py": "Biéde dìfang dōu mài wǔ kuài.",
+    "v": "Chỗ khác đều bán năm tệ."
+  },
+  "家": {
+    "z": "我家在上海。",
+    "py": "Wǒ jiā zài Shànghǎi.",
+    "v": "Nhà tôi ở Thượng Hải."
+  },
+  "家人": {
+    "z": "我跟家人一起吃饭。",
+    "py": "Wǒ gēn jiārén yìqǐ chīfàn.",
+    "v": "Tôi ăn cơm cùng gia đình."
+  },
+  "人": {
+    "z": "我家有四口人。",
+    "py": "Wǒ jiā yǒu sì kǒu rén.",
+    "v": "Nhà tôi có bốn người."
+  },
+  "男": {
+    "z": "他是我们班的男学生。",
+    "py": "Tā shì wǒmen bān de nán xuéshēng.",
+    "v": "Cậu ấy là học sinh nam trong lớp tôi."
+  },
+  "女": {
+    "z": "她是我们班的女学生。",
+    "py": "Tā shì wǒmen bān de nǚ xuéshēng.",
+    "v": "Cô ấy là học sinh nữ trong lớp tôi."
+  },
+  "爷爷": {
+    "z": "我爷爷八十岁了。",
+    "py": "Wǒ yéye bāshí suì le.",
+    "v": "Ông nội tôi 80 tuổi rồi."
+  },
+  "奶奶": {
+    "z": "奶奶喜欢喝茶。",
+    "py": "Nǎinai xǐhuan hē chá.",
+    "v": "Bà nội thích uống trà."
+  },
+  "外公": {
+    "z": "我外公身体很好。",
+    "py": "Wǒ wàigōng shēntǐ hěn hǎo.",
+    "v": "Ông ngoại tôi rất khỏe."
+  },
+  "外婆": {
+    "z": "外婆在家做饭。",
+    "py": "Wàipó zài jiā zuòfàn.",
+    "v": "Bà ngoại đang nấu ăn ở nhà."
+  },
+  "父母": {
+    "z": "我父母都是老师。",
+    "py": "Wǒ fùmǔ dōu shì lǎoshī.",
+    "v": "Bố mẹ tôi đều là giáo viên."
+  },
+  "爸爸": {
+    "z": "爸爸跟我一起看书。",
+    "py": "Bàba gēn wǒ yìqǐ kàn shū.",
+    "v": "Bố đọc sách cùng tôi."
+  },
+  "妈妈": {
+    "z": "这是我妈妈。",
+    "py": "Zhè shì wǒ māma.",
+    "v": "Đây là mẹ tôi."
+  },
+  "哥哥": {
+    "z": "我哥哥是大学生。",
+    "py": "Wǒ gēge shì dàxuéshēng.",
+    "v": "Anh trai tôi là sinh viên."
+  },
+  "弟弟": {
+    "z": "我弟弟十岁了。",
+    "py": "Wǒ dìdi shí suì le.",
+    "v": "Em trai tôi 10 tuổi."
+  },
+  "姐姐": {
+    "z": "姐姐很喜欢妹妹。",
+    "py": "Jiějie hěn xǐhuan mèimei.",
+    "v": "Chị gái rất quý em gái."
+  },
+  "妹妹": {
+    "z": "我妹妹很可爱。",
+    "py": "Wǒ mèimei hěn kě'ài.",
+    "v": "Em gái tôi rất đáng yêu."
+  },
+  "兄弟": {
+    "z": "他们是兄弟。",
+    "py": "Tāmen shì xiōngdì.",
+    "v": "Họ là anh em trai."
+  },
+  "姐妹": {
+    "z": "她们是姐妹。",
+    "py": "Tāmen shì jiěmèi.",
+    "v": "Họ là chị em gái."
+  },
+  "兄弟姐妹": {
+    "z": "你有兄弟姐妹吗？",
+    "py": "Nǐ yǒu xiōngdì jiěmèi ma?",
+    "v": "Bạn có anh chị em không?"
+  },
+  "老公": {
+    "z": "我老公在银行工作。",
+    "py": "Wǒ lǎogōng zài yínháng gōngzuò.",
+    "v": "Chồng tôi làm việc ở ngân hàng."
+  },
+  "老婆": {
+    "z": "我老婆是医生。",
+    "py": "Wǒ lǎopo shì yīshēng.",
+    "v": "Vợ tôi là bác sĩ."
+  },
+  "孩子": {
+    "z": "这个孩子叫什么名字？",
+    "py": "Zhè gè háizi jiào shénme míngzi?",
+    "v": "Đứa bé này tên gì?"
+  },
+  "儿子": {
+    "z": "这是我儿子。",
+    "py": "Zhè shì wǒ érzi.",
+    "v": "Đây là con trai tôi."
+  },
+  "女儿": {
+    "z": "我女儿今年六岁。",
+    "py": "Wǒ nǚ'ér jīnnián liù suì.",
+    "v": "Năm nay con gái tôi sáu tuổi."
+  },
+  "独生子": {
+    "z": "他是独生子。",
+    "py": "Tā shì dúshēngzǐ.",
+    "v": "Cậu ấy là con trai duy nhất trong nhà."
+  },
+  "独生女": {
+    "z": "她是独生女。",
+    "py": "Tā shì dúshēngnǚ.",
+    "v": "Cô ấy là con gái duy nhất trong nhà."
+  },
+  "朋友": {
+    "z": "她是我的朋友。",
+    "py": "Tā shì wǒ de péngyou.",
+    "v": "Cô ấy là bạn tôi."
+  },
+  "好朋友": {
+    "z": "我们是好朋友。",
+    "py": "Wǒmen shì hǎo péngyou.",
+    "v": "Chúng tôi là bạn thân."
+  },
+  "男朋友": {
+    "z": "这是你的男朋友吗？",
+    "py": "Zhè shì nǐ de nánpéngyou ma?",
+    "v": "Đây là bạn trai của bạn à?"
+  },
+  "女朋友": {
+    "z": "我女朋友喜欢红色。",
+    "py": "Wǒ nǚpéngyou xǐhuan hóngsè.",
+    "v": "Bạn gái tôi thích màu đỏ."
+  },
+  "同学": {
+    "z": "他是我的同学。",
+    "py": "Tā shì wǒ de tóngxué.",
+    "v": "Cậu ấy là bạn cùng lớp tôi."
+  },
+  "同学们": {
+    "z": "同学们都很高兴。",
+    "py": "Tóngxuémen dōu hěn gāoxìng.",
+    "v": "Các bạn học đều rất vui."
+  },
+  "同桌": {
+    "z": "你同桌叫什么名字？",
+    "py": "Nǐ tóngzhuō jiào shénme míngzi?",
+    "v": "Bạn cùng bàn của bạn tên gì?"
+  },
+  "同屋": {
+    "z": "我跟同屋一起做饭。",
+    "py": "Wǒ gēn tóngwū yìqǐ zuòfàn.",
+    "v": "Tôi nấu ăn cùng bạn cùng phòng."
+  },
+  "同事": {
+    "z": "我们是同事。",
+    "py": "Wǒmen shì tóngshì.",
+    "v": "Chúng tôi là đồng nghiệp."
+  },
+  "出生": {
+    "z": "你哪年出生？",
+    "py": "Nǐ nǎ nián chūshēng?",
+    "v": "Bạn sinh năm nào?"
+  },
+  "岁": {
+    "z": "妹妹今年七岁。",
+    "py": "Mèimei jīnnián qī suì.",
+    "v": "Năm nay em gái tôi bảy tuổi."
+  },
+  "年纪": {
+    "z": "你爷爷多大年纪了？",
+    "py": "Nǐ yéye duō dà niánjì le?",
+    "v": "Ông nội bạn bao nhiêu tuổi rồi?"
+  },
+  "几岁": {
+    "z": "你弟弟几岁了？",
+    "py": "Nǐ dìdi jǐ suì le?",
+    "v": "Em trai bạn mấy tuổi rồi?"
+  },
+  "多大": {
+    "z": "你哥哥多大了？",
+    "py": "Nǐ gēge duō dà le?",
+    "v": "Anh trai bạn bao nhiêu tuổi rồi?"
+  },
+  "多大年纪": {
+    "z": "你奶奶多大年纪了？",
+    "py": "Nǐ nǎinai duō dà niánjì le?",
+    "v": "Bà nội bạn bao nhiêu tuổi rồi?"
+  },
+  "同岁": {
+    "z": "我和她同岁。",
+    "py": "Wǒ hé tā tóngsuì.",
+    "v": "Tôi và cô ấy bằng tuổi nhau."
+  },
+  "同年": {
+    "z": "我和他同年出生。",
+    "py": "Wǒ hé tā tóngnián chūshēng.",
+    "v": "Tôi và anh ấy sinh cùng năm."
+  },
+  "同年出生": {
+    "z": "我和同桌同年出生。",
+    "py": "Wǒ hé tóngzhuō tóngnián chūshēng.",
+    "v": "Tôi và bạn cùng bàn sinh cùng năm."
+  },
+  "漂亮": {
+    "z": "她穿这件衣服很漂亮。",
+    "py": "Tā chuān zhè jiàn yīfu hěn piàoliang.",
+    "v": "Cô ấy mặc chiếc áo này rất đẹp."
+  },
+  "帅": {
+    "z": "他穿白色的衬衫很帅。",
+    "py": "Tā chuān báisè de chènshān hěn shuài.",
+    "v": "Anh ấy mặc áo sơ mi trắng rất đẹp trai."
+  },
+  "聪明": {
+    "z": "这个孩子很聪明。",
+    "py": "Zhè gè háizi hěn cōngming.",
+    "v": "Đứa trẻ này rất thông minh."
+  },
+  "可爱": {
+    "z": "我家的猫很可爱。",
+    "py": "Wǒ jiā de māo hěn kě'ài.",
+    "v": "Mèo nhà tôi rất dễ thương."
+  },
+  "高": {
+    "z": "我哥哥很高。",
+    "py": "Wǒ gēge hěn gāo.",
+    "v": "Anh trai tôi rất cao."
+  },
+  "矮": {
+    "z": "我弟弟有点儿矮。",
+    "py": "Wǒ dìdi yǒudiǎnr ǎi.",
+    "v": "Em trai tôi hơi thấp."
+  },
+  "胖": {
+    "z": "我的猫有点儿胖。",
+    "py": "Wǒ de māo yǒudiǎnr pàng.",
+    "v": "Mèo của tôi hơi mập."
+  },
+  "瘦": {
+    "z": "她的猫很瘦。",
+    "py": "Tā de māo hěn shòu.",
+    "v": "Mèo của cô ấy rất gầy."
+  },
+  "身体": {
+    "z": "你身体怎么样？",
+    "py": "Nǐ shēntǐ zěnmeyàng?",
+    "v": "Sức khỏe của bạn thế nào?"
+  },
+  "好": {
+    "z": "我很好。",
+    "py": "Wǒ hěn hǎo.",
+    "v": "Tôi rất khỏe."
+  },
+  "坏": {
+    "z": "我的手机坏了。",
+    "py": "Wǒ de shǒujī huài le.",
+    "v": "Điện thoại của tôi hỏng rồi."
+  },
+  "高兴": {
+    "z": "我今天很高兴。",
+    "py": "Wǒ jīntiān hěn gāoxìng.",
+    "v": "Hôm nay tôi rất vui."
+  },
+  "不高兴": {
+    "z": "你不高兴吗？",
+    "py": "Nǐ bù gāoxìng ma?",
+    "v": "Bạn không vui à?"
+  },
+  "累": {
+    "z": "我今天有点儿累。",
+    "py": "Wǒ jīntiān yǒudiǎnr lèi.",
+    "v": "Hôm nay tôi hơi mệt."
+  },
+  "国": {
+    "z": "他是哪国人？",
+    "py": "Tā shì nǎ guó rén?",
+    "v": "Anh ấy là người nước nào?"
+  },
+  "越南": {
+    "z": "我家在越南。",
+    "py": "Wǒ jiā zài Yuènán.",
+    "v": "Nhà tôi ở Việt Nam."
+  },
+  "日本": {
+    "z": "她来自日本。",
+    "py": "Tā láizì Rìběn.",
+    "v": "Cô ấy đến từ Nhật Bản."
+  },
+  "中国": {
+    "z": "我在中国学汉语。",
+    "py": "Wǒ zài Zhōngguó xué Hànyǔ.",
+    "v": "Tôi học tiếng Trung ở Trung Quốc."
+  },
+  "韩国": {
+    "z": "我的同学来自韩国。",
+    "py": "Wǒ de tóngxué láizì Hánguó.",
+    "v": "Bạn học của tôi đến từ Hàn Quốc."
+  },
+  "法国": {
+    "z": "她是法国留学生。",
+    "py": "Tā shì Fǎguó liúxuéshēng.",
+    "v": "Cô ấy là du học sinh người Pháp."
+  },
+  "美国": {
+    "z": "他在美国工作。",
+    "py": "Tā zài Měiguó gōngzuò.",
+    "v": "Anh ấy làm việc ở Mỹ."
+  },
+  "英国": {
+    "z": "我姐姐在英国上学。",
+    "py": "Wǒ jiějie zài Yīngguó shàngxué.",
+    "v": "Chị tôi học ở Anh."
+  },
+  "加拿大": {
+    "z": "我的老师来自加拿大。",
+    "py": "Wǒ de lǎoshī láizì Jiānádà.",
+    "v": "Thầy giáo tôi đến từ Canada."
+  },
+  "俄罗斯": {
+    "z": "他是俄罗斯人。",
+    "py": "Tā shì Éluósīrén.",
+    "v": "Anh ấy là người Nga."
+  },
+  "德国": {
+    "z": "我哥哥在德国学医学。",
+    "py": "Wǒ gēge zài Déguó xué yīxué.",
+    "v": "Anh tôi học y ở Đức."
+  },
+  "肯尼亚": {
+    "z": "我的朋友来自肯尼亚。",
+    "py": "Wǒ de péngyou láizì Kěnníyà.",
+    "v": "Bạn tôi đến từ Kenya."
+  },
+  "沙特阿拉伯": {
+    "z": "他在沙特阿拉伯工作。",
+    "py": "Tā zài Shātè Ālābó gōngzuò.",
+    "v": "Anh ấy làm việc ở Ả Rập Xê Út."
+  },
+  "外国": {
+    "z": "你在外国工作吗？",
+    "py": "Nǐ zài wàiguó gōngzuò ma?",
+    "v": "Bạn làm việc ở nước ngoài à?"
+  },
+  "外国人": {
+    "z": "你们班有外国人吗？",
+    "py": "Nǐmen bān yǒu wàiguórén ma?",
+    "v": "Lớp bạn có người nước ngoài không?"
+  },
+  "越南人": {
+    "z": "我是越南人。",
+    "py": "Wǒ shì Yuènánrén.",
+    "v": "Tôi là người Việt Nam."
+  },
+  "中国人": {
+    "z": "她是中国人吗？",
+    "py": "Tā shì Zhōngguórén ma?",
+    "v": "Cô ấy là người Trung Quốc à?"
+  },
+  "日本人": {
+    "z": "我同桌是日本人。",
+    "py": "Wǒ tóngzhuō shì Rìběnrén.",
+    "v": "Bạn cùng bàn của tôi là người Nhật."
+  },
+  "法国人": {
+    "z": "她们都是法国人。",
+    "py": "Tāmen dōu shì Fǎguórén.",
+    "v": "Họ đều là người Pháp."
+  },
+  "德国人": {
+    "z": "我的同事是德国人。",
+    "py": "Wǒ de tóngshì shì Déguórén.",
+    "v": "Đồng nghiệp tôi là người Đức."
+  },
+  "来自": {
+    "z": "你来自哪里？",
+    "py": "Nǐ láizì nǎlǐ?",
+    "v": "Bạn đến từ đâu?"
+  },
+  "上海": {
+    "z": "我明天去上海。",
+    "py": "Wǒ míngtiān qù Shànghǎi.",
+    "v": "Ngày mai tôi đi Thượng Hải."
+  },
+  "北京": {
+    "z": "我星期五回北京。",
+    "py": "Wǒ xīngqīwǔ huí Běijīng.",
+    "v": "Tôi về Bắc Kinh vào thứ Sáu."
+  },
+  "语言": {
+    "z": "你喜欢学什么语言？",
+    "py": "Nǐ xǐhuan xué shénme yǔyán?",
+    "v": "Bạn thích học ngôn ngữ nào?"
+  },
+  "汉语": {
+    "z": "我在学校学汉语。",
+    "py": "Wǒ zài xuéxiào xué Hànyǔ.",
+    "v": "Tôi học tiếng Trung ở trường."
+  },
+  "英语": {
+    "z": "你喜欢学英语吗？",
+    "py": "Nǐ xǐhuan xué Yīngyǔ ma?",
+    "v": "Bạn thích học tiếng Anh không?"
+  },
+  "老师": {
+    "z": "她是我的老师。",
+    "py": "Tā shì wǒ de lǎoshī.",
+    "v": "Cô ấy là giáo viên của tôi."
+  },
+  "老师们": {
+    "z": "老师们好！",
+    "py": "Lǎoshīmen hǎo!",
+    "v": "Em chào các thầy cô!"
+  },
+  "汉语老师": {
+    "z": "您是汉语老师吗？",
+    "py": "Nín shì Hànyǔ lǎoshī ma?",
+    "v": "Cô là giáo viên tiếng Trung ạ?"
+  },
+  "英语老师": {
+    "z": "他是英语老师。",
+    "py": "Tā shì Yīngyǔ lǎoshī.",
+    "v": "Anh ấy là giáo viên tiếng Anh."
+  },
+  "学生": {
+    "z": "我是学生。",
+    "py": "Wǒ shì xuéshēng.",
+    "v": "Tôi là học sinh."
+  },
+  "新生": {
+    "z": "你也是新生吧？",
+    "py": "Nǐ yě shì xīnshēng ba?",
+    "v": "Bạn cũng là học viên mới phải không?"
+  },
+  "老生": {
+    "z": "我不是新生，我是老生。",
+    "py": "Wǒ bú shì xīnshēng, wǒ shì lǎoshēng.",
+    "v": "Tôi là học viên cũ, không phải học viên mới."
+  },
+  "大学生": {
+    "z": "我姐姐是大学生。",
+    "py": "Wǒ jiějie shì dàxuéshēng.",
+    "v": "Chị tôi là sinh viên đại học."
+  },
+  "留学生": {
+    "z": "马丁是留学生。",
+    "py": "Mǎdīng shì liúxuéshēng.",
+    "v": "Martin là du học sinh."
+  },
+  "外国学生": {
+    "z": "我们班有两个外国学生。",
+    "py": "Wǒmen bān yǒu liǎng gè wàiguó xuéshēng.",
+    "v": "Lớp chúng tôi có hai học viên nước ngoài."
+  },
+  "学校": {
+    "z": "我在学校工作。",
+    "py": "Wǒ zài xuéxiào gōngzuò.",
+    "v": "Tôi làm việc ở trường."
+  },
+  "班": {
+    "z": "你们班有多少人？",
+    "py": "Nǐmen bān yǒu duōshao rén?",
+    "v": "Lớp bạn có bao nhiêu người?"
+  },
+  "课": {
+    "z": "我今天下午有课。",
+    "py": "Wǒ jīntiān xiàwǔ yǒu kè.",
+    "v": "Chiều nay tôi có tiết học."
+  },
+  "课文": {
+    "z": "我们一起看课文吧！",
+    "py": "Wǒmen yìqǐ kàn kèwén ba!",
+    "v": "Mình cùng đọc bài khóa nhé!"
+  },
+  "学期": {
+    "z": "这学期我学汉语。",
+    "py": "Zhè xuéqī wǒ xué Hànyǔ.",
+    "v": "Học kỳ này tôi học tiếng Trung."
+  },
+  "学": {
+    "z": "你学什么专业？",
+    "py": "Nǐ xué shénme zhuānyè?",
+    "v": "Bạn học chuyên ngành gì?"
+  },
+  "学习": {
+    "z": "我在家学习汉语。",
+    "py": "Wǒ zài jiā xuéxí Hànyǔ.",
+    "v": "Tôi học tiếng Trung ở nhà."
+  },
+  "上学": {
+    "z": "弟弟去上学了。",
+    "py": "Dìdi qù shàngxué le.",
+    "v": "Em trai đi học rồi."
+  },
+  "上课": {
+    "z": "我们早上八点上课。",
+    "py": "Wǒmen zǎoshang bā diǎn shàngkè.",
+    "v": "Chúng tôi vào học lúc tám giờ sáng."
+  },
+  "下课": {
+    "z": "你几点下课？",
+    "py": "Nǐ jǐ diǎn xiàkè?",
+    "v": "Bạn tan học lúc mấy giờ?"
+  },
+  "作业": {
+    "z": "今天的作业是什么？",
+    "py": "Jīntiān de zuòyè shì shénme?",
+    "v": "Bài tập hôm nay là gì?"
+  },
+  "做作业": {
+    "z": "我晚上做作业。",
+    "py": "Wǒ wǎnshang zuò zuòyè.",
+    "v": "Tôi làm bài tập vào buổi tối."
+  },
+  "专业": {
+    "z": "我的专业是音乐。",
+    "py": "Wǒ de zhuānyè shì yīnyuè.",
+    "v": "Chuyên ngành của tôi là âm nhạc."
+  },
+  "音乐": {
+    "z": "我喜欢音乐。",
+    "py": "Wǒ xǐhuan yīnyuè.",
+    "v": "Tôi thích âm nhạc."
+  },
+  "历史": {
+    "z": "我喜欢学历史。",
+    "py": "Wǒ xǐhuan xué lìshǐ.",
+    "v": "Tôi thích học lịch sử."
+  },
+  "医学": {
+    "z": "他在北京学医学。",
+    "py": "Tā zài Běijīng xué yīxué.",
+    "v": "Anh ấy học y ở Bắc Kinh."
+  },
+  "建筑": {
+    "z": "哥哥的专业是建筑。",
+    "py": "Gēge de zhuānyè shì jiànzhù.",
+    "v": "Chuyên ngành của anh trai là kiến trúc."
+  },
+  "经济": {
+    "z": "她在上海学经济。",
+    "py": "Tā zài Shànghǎi xué jīngjì.",
+    "v": "Cô ấy học kinh tế ở Thượng Hải."
+  },
+  "工作": {
+    "z": "你在哪儿工作？",
+    "py": "Nǐ zài nǎr gōngzuò?",
+    "v": "Bạn làm việc ở đâu?"
+  },
+  "上班": {
+    "z": "我每天九点上班。",
+    "py": "Wǒ měi tiān jiǔ diǎn shàngbān.",
+    "v": "Hằng ngày tôi vào làm lúc chín giờ."
+  },
+  "医生": {
+    "z": "我妈妈是医生。",
+    "py": "Wǒ māma shì yīshēng.",
+    "v": "Mẹ tôi là bác sĩ."
+  },
+  "律师": {
+    "z": "她是律师吗？",
+    "py": "Tā shì lǜshī ma?",
+    "v": "Chị ấy là luật sư à?"
+  },
+  "厨师": {
+    "z": "我爸爸是厨师。",
+    "py": "Wǒ bàba shì chúshī.",
+    "v": "Bố tôi là đầu bếp."
+  },
+  "经理": {
+    "z": "这是我们的经理。",
+    "py": "Zhè shì wǒmen de jīnglǐ.",
+    "v": "Đây là quản lý của chúng tôi."
+  },
+  "老板": {
+    "z": "老板，苹果怎么卖？",
+    "py": "Lǎobǎn, píngguǒ zěnme mài?",
+    "v": "Chị chủ ơi, táo bán thế nào?"
+  },
+  "秘书": {
+    "z": "她是经理的秘书。",
+    "py": "Tā shì jīnglǐ de mìshū.",
+    "v": "Cô ấy là thư ký của quản lý."
+  },
+  "会计": {
+    "z": "姐姐在公司做会计。",
+    "py": "Jiějie zài gōngsī zuò kuàijì.",
+    "v": "Chị tôi làm kế toán ở công ty."
+  },
+  "职员": {
+    "z": "他是银行职员。",
+    "py": "Tā shì yínháng zhíyuán.",
+    "v": "Anh ấy là nhân viên ngân hàng."
+  },
+  "人员": {
+    "z": "他们是这里的工作人员。",
+    "py": "Tāmen shì zhèlǐ de gōngzuò rényuán.",
+    "v": "Họ là nhân viên làm việc ở đây."
+  },
+  "工人": {
+    "z": "我爸爸是工人。",
+    "py": "Wǒ bàba shì gōngrén.",
+    "v": "Bố tôi là công nhân."
+  },
+  "保安": {
+    "z": "他是学校的保安。",
+    "py": "Tā shì xuéxiào de bǎo'ān.",
+    "v": "Anh ấy là bảo vệ của trường."
+  },
+  "商人": {
+    "z": "我哥哥是商人。",
+    "py": "Wǒ gēge shì shāngrén.",
+    "v": "Anh tôi là doanh nhân."
+  },
+  "医院": {
+    "z": "我妈妈在医院工作。",
+    "py": "Wǒ māma zài yīyuàn gōngzuò.",
+    "v": "Mẹ tôi làm việc ở bệnh viện."
+  },
+  "饭馆": {
+    "z": "我们去饭馆吃饭吧。",
+    "py": "Wǒmen qù fànguǎn chīfàn ba.",
+    "v": "Mình đi ăn ở nhà hàng nhé."
+  },
+  "大使馆": {
+    "z": "她在大使馆工作。",
+    "py": "Tā zài dàshǐguǎn gōngzuò.",
+    "v": "Cô ấy làm việc ở đại sứ quán."
+  },
+  "公司": {
+    "z": "这是我爸爸的公司。",
+    "py": "Zhè shì wǒ bàba de gōngsī.",
+    "v": "Đây là công ty của bố tôi."
+  },
+  "银行": {
+    "z": "银行在哪儿？",
+    "py": "Yínháng zài nǎr?",
+    "v": "Ngân hàng ở đâu?"
+  },
+  "超市": {
+    "z": "我去超市买水果。",
+    "py": "Wǒ qù chāoshì mǎi shuǐguǒ.",
+    "v": "Tôi đi siêu thị mua trái cây."
+  },
+  "工厂": {
+    "z": "他在工厂上班。",
+    "py": "Tā zài gōngchǎng shàngbān.",
+    "v": "Anh ấy làm việc ở nhà máy."
+  },
+  "零": {
+    "z": "我的号码是零二零。",
+    "py": "Wǒ de hàomǎ shì líng èr líng.",
+    "v": "Số của tôi là 020."
+  },
+  "一": {
+    "z": "我有一支笔。",
+    "py": "Wǒ yǒu yì zhī bǐ.",
+    "v": "Tôi có một cây bút."
+  },
+  "幺": {
+    "z": "我的号码是幺二三。",
+    "py": "Wǒ de hàomǎ shì yāo èr sān.",
+    "v": "Số của tôi là 123."
+  },
+  "二": {
+    "z": "今天是星期二。",
+    "py": "Jīntiān shì xīngqī'èr.",
+    "v": "Hôm nay là thứ Ba."
+  },
+  "两": {
+    "z": "我买两个苹果。",
+    "py": "Wǒ mǎi liǎng gè píngguǒ.",
+    "v": "Tôi mua hai quả táo."
+  },
+  "三": {
+    "z": "我家有三口人。",
+    "py": "Wǒ jiā yǒu sān kǒu rén.",
+    "v": "Nhà tôi có ba người."
+  },
+  "四": {
+    "z": "我们班有四个男学生。",
+    "py": "Wǒmen bān yǒu sì gè nán xuéshēng.",
+    "v": "Lớp tôi có bốn bạn nam."
+  },
+  "五": {
+    "z": "我要五个苹果。",
+    "py": "Wǒ yào wǔ gè píngguǒ.",
+    "v": "Tôi muốn lấy năm quả táo."
+  },
+  "六": {
+    "z": "我六点起床。",
+    "py": "Wǒ liù diǎn qǐchuáng.",
+    "v": "Tôi dậy lúc sáu giờ."
+  },
+  "七": {
+    "z": "我七点吃晚饭。",
+    "py": "Wǒ qī diǎn chī wǎnfàn.",
+    "v": "Tôi ăn tối lúc bảy giờ."
+  },
+  "八": {
+    "z": "我八点上课。",
+    "py": "Wǒ bā diǎn shàngkè.",
+    "v": "Tôi vào học lúc tám giờ."
+  },
+  "九": {
+    "z": "姐姐九点上班。",
+    "py": "Jiějie jiǔ diǎn shàngbān.",
+    "v": "Chị tôi vào làm lúc chín giờ."
+  },
+  "十": {
+    "z": "我十点睡觉。",
+    "py": "Wǒ shí diǎn shuìjiào.",
+    "v": "Tôi đi ngủ lúc mười giờ."
+  },
+  "百": {
+    "z": "这个书包两百块。",
+    "py": "Zhè gè shūbāo liǎngbǎi kuài.",
+    "v": "Ba lô này giá 200 tệ."
+  },
+  "千": {
+    "z": "这台电脑三千块。",
+    "py": "Zhè tái diànnǎo sān qiān kuài.",
+    "v": "Máy tính này giá 3.000 tệ."
+  },
+  "万": {
+    "z": "面包一万一个。",
+    "py": "Miànbāo yí wàn yí gè.",
+    "v": "Bánh mì giá 10.000 đồng một ổ."
+  },
+  "第": {
+    "z": "今天我们学第一课。",
+    "py": "Jīntiān wǒmen xué dì yī kè.",
+    "v": "Hôm nay chúng tôi học bài một."
+  },
+  "半": {
+    "z": "我吃了半个西瓜。",
+    "py": "Wǒ chī le bàn gè xīguā.",
+    "v": "Tôi đã ăn nửa quả dưa hấu."
+  },
+  "十一": {
+    "z": "我十一点吃午饭。",
+    "py": "Wǒ shíyī diǎn chī wǔfàn.",
+    "v": "Tôi ăn trưa lúc 11 giờ."
+  },
+  "二十": {
+    "z": "我今年二十岁。",
+    "py": "Wǒ jīnnián èrshí suì.",
+    "v": "Năm nay tôi 20 tuổi."
+  },
+  "二十一": {
+    "z": "今天是二十一号。",
+    "py": "Jīntiān shì èrshíyī hào.",
+    "v": "Hôm nay là ngày 21."
+  },
+  "一百": {
+    "z": "给你一百块。",
+    "py": "Gěi nǐ yìbǎi kuài.",
+    "v": "Gửi bạn 100 tệ."
+  },
+  "一百零一": {
+    "z": "我们学校有一百零一个学生。",
+    "py": "Wǒmen xuéxiào yǒu yìbǎi líng yí gè xuéshēng.",
+    "v": "Trường tôi có 101 học sinh."
+  },
+  "两百一十八": {
+    "z": "这件衬衫两百一十八块。",
+    "py": "Zhè jiàn chènshān liǎngbǎi yīshíbā kuài.",
+    "v": "Áo sơ mi này giá 218 tệ."
+  },
+  "一千": {
+    "z": "我有一千本书。",
+    "py": "Wǒ yǒu yì qiān běn shū.",
+    "v": "Tôi có 1.000 cuốn sách."
+  },
+  "一千零一": {
+    "z": "这台电脑一千零一块。",
+    "py": "Zhè tái diànnǎo yì qiān líng yí kuài.",
+    "v": "Máy tính này giá 1.001 tệ."
+  },
+  "一万": {
+    "z": "一万越南盾一个。",
+    "py": "Yí wàn Yuènán dùn yí gè.",
+    "v": "10.000 đồng một cái."
+  },
+  "一万五": {
+    "z": "一盒牛奶一万五。",
+    "py": "Yì hé niúnǎi yí wàn wǔ.",
+    "v": "Một hộp sữa giá 15.000 đồng."
+  },
+  "一万五千": {
+    "z": "我给你一万五千越南盾。",
+    "py": "Wǒ gěi nǐ yí wàn wǔ qiān Yuènán dùn.",
+    "v": "Tôi gửi bạn 15.000 đồng."
+  },
+  "二十五万": {
+    "z": "这条裙子二十五万越南盾。",
+    "py": "Zhè tiáo qúnzi èrshíwǔ wàn Yuènán dùn.",
+    "v": "Chân váy này giá 250.000 đồng."
+  },
+  "三十万": {
+    "z": "书包三十万越南盾。",
+    "py": "Shūbāo sānshí wàn Yuènán dùn.",
+    "v": "Ba lô giá 300.000 đồng."
+  },
+  "四十万": {
+    "z": "这条牛仔裤四十万越南盾。",
+    "py": "Zhè tiáo niúzǎikù sìshí wàn Yuènán dùn.",
+    "v": "Quần jean này giá 400.000 đồng."
+  },
+  "天": {
+    "z": "一个星期有七天。",
+    "py": "Yí gè xīngqī yǒu qī tiān.",
+    "v": "Một tuần có bảy ngày."
+  },
+  "日": {
+    "z": "今天是九月七日。",
+    "py": "Jīntiān shì jiǔ yuè qī rì.",
+    "v": "Hôm nay là ngày 7 tháng 9."
+  },
+  "号": {
+    "z": "今天几号？",
+    "py": "Jīntiān jǐ hào?",
+    "v": "Hôm nay ngày mấy?"
+  },
+  "月": {
+    "z": "一年有十二个月。",
+    "py": "Yì nián yǒu shí'èr gè yuè.",
+    "v": "Một năm có 12 tháng."
+  },
+  "年": {
+    "z": "今年是马年。",
+    "py": "Jīnnián shì mǎnián.",
+    "v": "Năm nay là năm Ngọ."
+  },
+  "前天": {
+    "z": "我前天去了上海。",
+    "py": "Wǒ qiántiān qù le Shànghǎi.",
+    "v": "Hôm kia tôi đã đi Thượng Hải."
+  },
+  "昨天": {
+    "z": "我昨天去跑步了。",
+    "py": "Wǒ zuótiān qù pǎobù le.",
+    "v": "Hôm qua tôi đi chạy bộ."
+  },
+  "今天": {
+    "z": "今天有汉语课。",
+    "py": "Jīntiān yǒu Hànyǔ kè.",
+    "v": "Hôm nay có tiết tiếng Trung."
+  },
+  "明天": {
+    "z": "我明天去北京。",
+    "py": "Wǒ míngtiān qù Běijīng.",
+    "v": "Ngày mai tôi đi Bắc Kinh."
+  },
+  "后天": {
+    "z": "后天是我的生日。",
+    "py": "Hòutiān shì wǒ de shēngrì.",
+    "v": "Ngày kia là sinh nhật tôi."
+  },
+  "每天": {
+    "z": "我每天早上跑步。",
+    "py": "Wǒ měi tiān zǎoshang pǎobù.",
+    "v": "Sáng nào tôi cũng chạy bộ."
+  },
+  "上个月": {
+    "z": "我上个月去了中国。",
+    "py": "Wǒ shàng gè yuè qù le Zhōngguó.",
+    "v": "Tháng trước tôi đã đi Trung Quốc."
+  },
+  "这个月": {
+    "z": "我这个月过生日。",
+    "py": "Wǒ zhè gè yuè guò shēngrì.",
+    "v": "Tôi đón sinh nhật vào tháng này."
+  },
+  "下个月": {
+    "z": "我下个月去上海。",
+    "py": "Wǒ xià gè yuè qù Shànghǎi.",
+    "v": "Tháng sau tôi đi Thượng Hải."
+  },
+  "去年": {
+    "z": "去年我在北京上学。",
+    "py": "Qùnián wǒ zài Běijīng shàngxué.",
+    "v": "Năm ngoái tôi học ở Bắc Kinh."
+  },
+  "今年": {
+    "z": "今年是二零二六年。",
+    "py": "Jīnnián shì èr líng èr liù nián.",
+    "v": "Năm nay là năm 2026."
+  },
+  "明年": {
+    "z": "明年我就是大学生了。",
+    "py": "Míngnián wǒ jiù shì dàxuéshēng le.",
+    "v": "Sang năm tôi là sinh viên rồi."
+  },
+  "八月": {
+    "z": "我八月去上海。",
+    "py": "Wǒ bā yuè qù Shànghǎi.",
+    "v": "Tháng tám tôi đi Thượng Hải."
+  },
+  "九月": {
+    "z": "我的生日是九月七号。",
+    "py": "Wǒ de shēngrì shì jiǔ yuè qī hào.",
+    "v": "Sinh nhật tôi là ngày 7 tháng 9."
+  },
+  "十一月": {
+    "z": "十一月我去北京。",
+    "py": "Shíyī yuè wǒ qù Běijīng.",
+    "v": "Tháng mười một tôi đi Bắc Kinh."
+  },
+  "十二月": {
+    "z": "我十二月回家。",
+    "py": "Wǒ shí'èr yuè huí jiā.",
+    "v": "Tháng mười hai tôi về nhà."
+  },
+  "几月": {
+    "z": "现在是几月？",
+    "py": "Xiànzài shì jǐ yuè?",
+    "v": "Bây giờ là tháng mấy?"
+  },
+  "几号": {
+    "z": "你几号去上海？",
+    "py": "Nǐ jǐ hào qù Shànghǎi?",
+    "v": "Bạn đi Thượng Hải ngày mấy?"
+  },
+  "几月几号": {
+    "z": "你的生日是几月几号？",
+    "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+    "v": "Sinh nhật bạn là ngày mấy tháng mấy?"
+  },
+  "哪年": {
+    "z": "你哪年出生？",
+    "py": "Nǐ nǎ nián chūshēng?",
+    "v": "Bạn sinh năm nào?"
+  },
+  "几年": {
+    "z": "你学了几年汉语？",
+    "py": "Nǐ xué le jǐ nián Hànyǔ?",
+    "v": "Bạn đã học tiếng Trung mấy năm rồi?"
+  },
+  "星期": {
+    "z": "今天星期几？",
+    "py": "Jīntiān xīngqī jǐ?",
+    "v": "Hôm nay thứ mấy?"
+  },
+  "周": {
+    "z": "这周我们一起散步吧！",
+    "py": "Zhè zhōu wǒmen yìqǐ sànbù ba!",
+    "v": "Tuần này mình cùng đi dạo nhé!"
+  },
+  "星期几": {
+    "z": "明天星期几？",
+    "py": "Míngtiān xīngqī jǐ?",
+    "v": "Ngày mai thứ mấy?"
+  },
+  "星期一": {
+    "z": "星期一我去上学。",
+    "py": "Xīngqīyī wǒ qù shàngxué.",
+    "v": "Thứ Hai tôi đi học."
+  },
+  "星期二": {
+    "z": "我星期二有音乐课。",
+    "py": "Wǒ xīngqī'èr yǒu yīnyuè kè.",
+    "v": "Thứ Ba tôi có tiết âm nhạc."
+  },
+  "星期三": {
+    "z": "今天是星期三。",
+    "py": "Jīntiān shì xīngqīsān.",
+    "v": "Hôm nay là thứ Tư."
+  },
+  "星期四": {
+    "z": "星期四你有课吗？",
+    "py": "Xīngqīsì nǐ yǒu kè ma?",
+    "v": "Thứ Năm bạn có tiết học không?"
+  },
+  "星期五": {
+    "z": "我星期五回家。",
+    "py": "Wǒ xīngqīwǔ huí jiā.",
+    "v": "Thứ Sáu tôi về nhà."
+  },
+  "星期六": {
+    "z": "星期六我去游泳。",
+    "py": "Xīngqīliù wǒ qù yóuyǒng.",
+    "v": "Thứ Bảy tôi đi bơi."
+  },
+  "星期天": {
+    "z": "星期天我和妈妈散步。",
+    "py": "Xīngqītiān wǒ hé māma sànbù.",
+    "v": "Chủ nhật tôi đi dạo với mẹ."
+  },
+  "星期日": {
+    "z": "周末是星期六和星期日。",
+    "py": "Zhōumò shì xīngqīliù hé xīngqīrì.",
+    "v": "Cuối tuần là thứ Bảy và Chủ nhật."
+  },
+  "周一": {
+    "z": "周一我上班。",
+    "py": "Zhōuyī wǒ shàngbān.",
+    "v": "Thứ Hai tôi đi làm."
+  },
+  "周二": {
+    "z": "周二我在家学习。",
+    "py": "Zhōu'èr wǒ zài jiā xuéxí.",
+    "v": "Thứ Ba tôi học ở nhà."
+  },
+  "周三": {
+    "z": "周三我们踢足球。",
+    "py": "Zhōusān wǒmen tī zúqiú.",
+    "v": "Thứ Tư chúng tôi đá bóng."
+  },
+  "周四": {
+    "z": "我周四去健身。",
+    "py": "Wǒ zhōusì qù jiànshēn.",
+    "v": "Thứ Năm tôi đi tập."
+  },
+  "周五": {
+    "z": "周五我们一起吃饭吧！",
+    "py": "Zhōuwǔ wǒmen yìqǐ chīfàn ba!",
+    "v": "Thứ Sáu mình cùng ăn cơm nhé!"
+  },
+  "周六": {
+    "z": "周六我打羽毛球。",
+    "py": "Zhōuliù wǒ dǎ yǔmáoqiú.",
+    "v": "Thứ Bảy tôi chơi cầu lông."
+  },
+  "周日": {
+    "z": "周日我在家。",
+    "py": "Zhōurì wǒ zài jiā.",
+    "v": "Chủ nhật tôi ở nhà."
+  },
+  "周天": {
+    "z": "周天我去买水果。",
+    "py": "Zhōutiān wǒ qù mǎi shuǐguǒ.",
+    "v": "Chủ nhật tôi đi mua trái cây."
+  },
+  "周末": {
+    "z": "周末你常常做什么？",
+    "py": "Zhōumò nǐ chángcháng zuò shénme?",
+    "v": "Cuối tuần bạn thường làm gì?"
+  },
+  "上个星期": {
+    "z": "我上个星期去了北京。",
+    "py": "Wǒ shàng gè xīngqī qù le Běijīng.",
+    "v": "Tuần trước tôi đi Bắc Kinh."
+  },
+  "这个星期": {
+    "z": "这个星期我们有课。",
+    "py": "Zhè gè xīngqī wǒmen yǒu kè.",
+    "v": "Tuần này chúng tôi có lớp."
+  },
+  "下个星期": {
+    "z": "他下个星期去上海。",
+    "py": "Tā xià gè xīngqī qù Shànghǎi.",
+    "v": "Tuần sau anh ấy đi Thượng Hải."
+  },
+  "上学期": {
+    "z": "上学期我学英语。",
+    "py": "Shàng xuéqī wǒ xué Yīngyǔ.",
+    "v": "Học kỳ trước tôi học tiếng Anh."
+  },
+  "这学期": {
+    "z": "这学期我学汉语。",
+    "py": "Zhè xuéqī wǒ xué Hànyǔ.",
+    "v": "Học kỳ này tôi học tiếng Trung."
+  },
+  "下学期": {
+    "z": "下学期我想学历史。",
+    "py": "Xià xuéqī wǒ xiǎng xué lìshǐ.",
+    "v": "Học kỳ sau tôi muốn học lịch sử."
+  },
+  "现在": {
+    "z": "现在几点？",
+    "py": "Xiànzài jǐ diǎn?",
+    "v": "Bây giờ là mấy giờ?"
+  },
+  "时候": {
+    "z": "你什么时候回家？",
+    "py": "Nǐ shénme shíhou huí jiā?",
+    "v": "Bạn về nhà lúc nào?"
+  },
+  "的时候": {
+    "z": "吃饭的时候，我喜欢看电视。",
+    "py": "Chīfàn de shíhou, wǒ xǐhuan kàn diànshì.",
+    "v": "Khi ăn cơm tôi thích xem ti vi."
+  },
+  "早上": {
+    "z": "我早上六点起床。",
+    "py": "Wǒ zǎoshang liù diǎn qǐchuáng.",
+    "v": "Tôi dậy lúc sáu giờ sáng."
+  },
+  "上午": {
+    "z": "我上午有课。",
+    "py": "Wǒ shàngwǔ yǒu kè.",
+    "v": "Buổi sáng tôi có tiết học."
+  },
+  "中午": {
+    "z": "中午我们吃面条。",
+    "py": "Zhōngwǔ wǒmen chī miàntiáo.",
+    "v": "Buổi trưa chúng tôi ăn mì."
+  },
+  "下午": {
+    "z": "我下午打羽毛球。",
+    "py": "Wǒ xiàwǔ dǎ yǔmáoqiú.",
+    "v": "Buổi chiều tôi chơi cầu lông."
+  },
+  "晚上": {
+    "z": "我晚上看书。",
+    "py": "Wǒ wǎnshang kàn shū.",
+    "v": "Buổi tối tôi đọc sách."
+  },
+  "点": {
+    "z": "我七点上课。",
+    "py": "Wǒ qī diǎn shàngkè.",
+    "v": "Tôi vào học lúc bảy giờ."
+  },
+  "分": {
+    "z": "现在八点五分。",
+    "py": "Xiànzài bā diǎn wǔ fēn.",
+    "v": "Bây giờ là 8 giờ 5 phút."
+  },
+  "刻": {
+    "z": "我六点一刻起床。",
+    "py": "Wǒ liù diǎn yí kè qǐchuáng.",
+    "v": "Tôi dậy lúc 6 giờ 15."
+  },
+  "差": {
+    "z": "现在差五分五点。",
+    "py": "Xiànzài chà wǔ fēn wǔ diǎn.",
+    "v": "Bây giờ là năm giờ kém năm."
+  },
+  "几点": {
+    "z": "你几点上班？",
+    "py": "Nǐ jǐ diǎn shàngbān?",
+    "v": "Bạn vào làm lúc mấy giờ?"
+  },
+  "一刻": {
+    "z": "早上七点一刻吃早饭。",
+    "py": "Zǎoshang qī diǎn yí kè chī zǎofàn.",
+    "v": "Ăn sáng lúc 7 giờ 15."
+  },
+  "三刻": {
+    "z": "现在十二点三刻。",
+    "py": "Xiànzài shí'èr diǎn sān kè.",
+    "v": "Bây giờ là 12 giờ 45."
+  },
+  "一点": {
+    "z": "我下午一点上课。",
+    "py": "Wǒ xiàwǔ yì diǎn shàngkè.",
+    "v": "Tôi vào học lúc một giờ chiều."
+  },
+  "两点零五分": {
+    "z": "现在两点零五分。",
+    "py": "Xiànzài liǎng diǎn líng wǔ fēn.",
+    "v": "Bây giờ là 2 giờ 05."
+  },
+  "六点十五分": {
+    "z": "我六点十五分起床。",
+    "py": "Wǒ liù diǎn shíwǔ fēn qǐchuáng.",
+    "v": "Tôi dậy lúc 6 giờ 15."
+  },
+  "六点一刻": {
+    "z": "早上六点一刻我去跑步。",
+    "py": "Zǎoshang liù diǎn yí kè wǒ qù pǎobù.",
+    "v": "Tôi đi chạy lúc 6 giờ 15 sáng."
+  },
+  "七点三十分": {
+    "z": "我七点三十分上班。",
+    "py": "Wǒ qī diǎn sānshí fēn shàngbān.",
+    "v": "Tôi vào làm lúc 7 giờ 30."
+  },
+  "七点半": {
+    "z": "我们七点半上课。",
+    "py": "Wǒmen qī diǎn bàn shàngkè.",
+    "v": "Chúng tôi vào học lúc 7 giờ rưỡi."
+  },
+  "十二点四十五分": {
+    "z": "我十二点四十五分吃午饭。",
+    "py": "Wǒ shí'èr diǎn sìshíwǔ fēn chī wǔfàn.",
+    "v": "Tôi ăn trưa lúc 12 giờ 45."
+  },
+  "十二点三刻": {
+    "z": "我们十二点三刻下课。",
+    "py": "Wǒmen shí'èr diǎn sān kè xiàkè.",
+    "v": "Chúng tôi tan học lúc 12 giờ 45."
+  },
+  "差十五分一点": {
+    "z": "现在差十五分一点。",
+    "py": "Xiànzài chà shíwǔ fēn yì diǎn.",
+    "v": "Bây giờ là một giờ kém mười lăm."
+  },
+  "差一刻一点": {
+    "z": "现在差一刻一点。",
+    "py": "Xiànzài chà yí kè yì diǎn.",
+    "v": "Bây giờ là một giờ kém một khắc."
+  },
+  "四点五十五分": {
+    "z": "现在四点五十五分。",
+    "py": "Xiànzài sì diǎn wǔshíwǔ fēn.",
+    "v": "Bây giờ là 4 giờ 55."
+  },
+  "差五分五点": {
+    "z": "我差五分五点下课。",
+    "py": "Wǒ chà wǔ fēn wǔ diǎn xiàkè.",
+    "v": "Tôi tan học lúc năm giờ kém năm."
+  },
+  "属": {
+    "z": "你属什么？",
+    "py": "Nǐ shǔ shénme?",
+    "v": "Bạn tuổi con gì?"
+  },
+  "鼠": {
+    "z": "我妈妈属鼠。",
+    "py": "Wǒ māma shǔ shǔ.",
+    "v": "Mẹ tôi tuổi Tý."
+  },
+  "牛": {
+    "z": "我爸爸属牛。",
+    "py": "Wǒ bàba shǔ niú.",
+    "v": "Bố tôi tuổi Sửu."
+  },
+  "虎": {
+    "z": "我哥哥属虎。",
+    "py": "Wǒ gēge shǔ hǔ.",
+    "v": "Anh tôi tuổi Dần."
+  },
+  "兔": {
+    "z": "妹妹属兔。",
+    "py": "Mèimei shǔ tù.",
+    "v": "Em gái tôi tuổi Thỏ."
+  },
+  "龙": {
+    "z": "他属龙。",
+    "py": "Tā shǔ lóng.",
+    "v": "Anh ấy tuổi Thìn."
+  },
+  "蛇": {
+    "z": "她属蛇。",
+    "py": "Tā shǔ shé.",
+    "v": "Cô ấy tuổi Tỵ."
+  },
+  "马": {
+    "z": "我属马。",
+    "py": "Wǒ shǔ mǎ.",
+    "v": "Tôi tuổi Ngọ."
+  },
+  "羊": {
+    "z": "我姐姐属羊。",
+    "py": "Wǒ jiějie shǔ yáng.",
+    "v": "Chị tôi tuổi Mùi."
+  },
+  "猴": {
+    "z": "你属猴吗？",
+    "py": "Nǐ shǔ hóu ma?",
+    "v": "Bạn tuổi Thân à?"
+  },
+  "鸡": {
+    "z": "爷爷属鸡。",
+    "py": "Yéye shǔ jī.",
+    "v": "Ông nội tuổi Dậu."
+  },
+  "狗": {
+    "z": "我喜欢狗。",
+    "py": "Wǒ xǐhuan gǒu.",
+    "v": "Tôi thích chó."
+  },
+  "猪": {
+    "z": "他属猪。",
+    "py": "Tā shǔ zhū.",
+    "v": "Anh ấy tuổi Hợi."
+  },
+  "猫": {
+    "z": "我家有猫。",
+    "py": "Wǒ jiā yǒu māo.",
+    "v": "Nhà tôi có mèo."
+  },
+  "马年": {
+    "z": "今年是马年。",
+    "py": "Jīnnián shì mǎnián.",
+    "v": "Năm nay là năm Ngọ."
+  },
+  "属马": {
+    "z": "我弟弟也属马。",
+    "py": "Wǒ dìdi yě shǔ mǎ.",
+    "v": "Em trai tôi cũng tuổi Ngọ."
+  },
+  "生日": {
+    "z": "明天是我的生日。",
+    "py": "Míngtiān shì wǒ de shēngrì.",
+    "v": "Mai là sinh nhật tôi."
+  },
+  "过": {
+    "z": "我跟朋友一起过生日。",
+    "py": "Wǒ gēn péngyou yìqǐ guò shēngrì.",
+    "v": "Tôi đón sinh nhật cùng bạn bè."
+  },
+  "过生日": {
+    "z": "你跟谁一起过生日？",
+    "py": "Nǐ gēn shéi yìqǐ guò shēngrì?",
+    "v": "Bạn đón sinh nhật cùng ai?"
+  },
+  "祝": {
+    "z": "祝你心想事成！",
+    "py": "Zhù nǐ xīn xiǎng shì chéng!",
+    "v": "Chúc bạn cầu được ước thấy!"
+  },
+  "快乐": {
+    "z": "我今天很快乐。",
+    "py": "Wǒ jīntiān hěn kuàilè.",
+    "v": "Hôm nay tôi rất vui."
+  },
+  "生日快乐": {
+    "z": "祝你生日快乐！",
+    "py": "Zhù nǐ shēngrì kuàilè!",
+    "v": "Chúc bạn sinh nhật vui vẻ!"
+  },
+  "蛋糕": {
+    "z": "你喜欢吃蛋糕吗？",
+    "py": "Nǐ xǐhuan chī dàngāo ma?",
+    "v": "Bạn thích ăn bánh kem không?"
+  },
+  "巧克力": {
+    "z": "我喜欢吃巧克力。",
+    "py": "Wǒ xǐhuan chī qiǎokèlì.",
+    "v": "Tôi thích ăn sô-cô-la."
+  },
+  "巧克力蛋糕": {
+    "z": "这是你的巧克力蛋糕。",
+    "py": "Zhè shì nǐ de qiǎokèlì dàngāo.",
+    "v": "Đây là bánh kem sô-cô-la của bạn."
+  },
+  "起床": {
+    "z": "你早上几点起床？",
+    "py": "Nǐ zǎoshang jǐ diǎn qǐchuáng?",
+    "v": "Buổi sáng bạn dậy lúc mấy giờ?"
+  },
+  "洗漱": {
+    "z": "我早上六点洗漱。",
+    "py": "Wǒ zǎoshang liù diǎn xǐshù.",
+    "v": "Tôi vệ sinh cá nhân lúc sáu giờ sáng."
+  },
+  "洗澡": {
+    "z": "我晚上洗澡。",
+    "py": "Wǒ wǎnshang xǐzǎo.",
+    "v": "Tôi tắm vào buổi tối."
+  },
+  "睡觉": {
+    "z": "我一般十一点睡觉。",
+    "py": "Wǒ yìbān shíyī diǎn shuìjiào.",
+    "v": "Tôi thường đi ngủ lúc 11 giờ."
+  },
+  "去": {
+    "z": "你去哪儿？",
+    "py": "Nǐ qù nǎr?",
+    "v": "Bạn đi đâu?"
+  },
+  "回": {
+    "z": "我明天回北京。",
+    "py": "Wǒ míngtiān huí Běijīng.",
+    "v": "Mai tôi về Bắc Kinh."
+  },
+  "回家": {
+    "z": "你几点回家？",
+    "py": "Nǐ jǐ diǎn huí jiā?",
+    "v": "Bạn về nhà lúc mấy giờ?"
+  },
+  "在家": {
+    "z": "今天我在家。",
+    "py": "Jīntiān wǒ zài jiā.",
+    "v": "Hôm nay tôi ở nhà."
+  },
+  "做": {
+    "z": "你在做什么？",
+    "py": "Nǐ zài zuò shénme?",
+    "v": "Bạn đang làm gì?"
+  },
+  "做饭": {
+    "z": "我在家做饭。",
+    "py": "Wǒ zài jiā zuòfàn.",
+    "v": "Tôi nấu cơm ở nhà."
+  },
+  "吃": {
+    "z": "我喜欢吃面条。",
+    "py": "Wǒ xǐhuan chī miàntiáo.",
+    "v": "Tôi thích ăn mì."
+  },
+  "喝": {
+    "z": "你想喝水吗？",
+    "py": "Nǐ xiǎng hē shuǐ ma?",
+    "v": "Bạn muốn uống nước không?"
+  },
+  "吃饭": {
+    "z": "我们一起吃饭吧！",
+    "py": "Wǒmen yìqǐ chīfàn ba!",
+    "v": "Mình cùng ăn cơm nhé!"
+  },
+  "早饭": {
+    "z": "早饭我吃包子。",
+    "py": "Zǎofàn wǒ chī bāozi.",
+    "v": "Bữa sáng tôi ăn bánh bao."
+  },
+  "午饭": {
+    "z": "今天的午饭很好吃。",
+    "py": "Jīntiān de wǔfàn hěn hǎochī.",
+    "v": "Bữa trưa hôm nay rất ngon."
+  },
+  "晚饭": {
+    "z": "谁做晚饭？",
+    "py": "Shéi zuò wǎnfàn?",
+    "v": "Ai nấu bữa tối?"
+  },
+  "吃早饭": {
+    "z": "我七点吃早饭。",
+    "py": "Wǒ qī diǎn chī zǎofàn.",
+    "v": "Tôi ăn sáng lúc bảy giờ."
+  },
+  "吃午饭": {
+    "z": "你在哪儿吃午饭？",
+    "py": "Nǐ zài nǎr chī wǔfàn?",
+    "v": "Bạn ăn trưa ở đâu?"
+  },
+  "吃晚饭": {
+    "z": "我跟家人一起吃晚饭。",
+    "py": "Wǒ gēn jiārén yìqǐ chī wǎnfàn.",
+    "v": "Tôi ăn tối cùng gia đình."
+  },
+  "喜欢": {
+    "z": "我喜欢看书。",
+    "py": "Wǒ xǐhuan kàn shū.",
+    "v": "Tôi thích đọc sách."
+  },
+  "看": {
+    "z": "你在看什么？",
+    "py": "Nǐ zài kàn shénme?",
+    "v": "Bạn đang xem gì?"
+  },
+  "看书": {
+    "z": "我晚上喜欢看书。",
+    "py": "Wǒ wǎnshang xǐhuan kàn shū.",
+    "v": "Buổi tối tôi thích đọc sách."
+  },
+  "看电视": {
+    "z": "爸爸在看电视。",
+    "py": "Bàba zài kàn diànshì.",
+    "v": "Bố đang xem ti vi."
+  },
+  "聊天儿": {
+    "z": "我常常跟朋友聊天儿。",
+    "py": "Wǒ chángcháng gēn péngyou liáotiānr.",
+    "v": "Tôi hay trò chuyện với bạn bè."
+  },
+  "上网": {
+    "z": "我上网学汉语。",
+    "py": "Wǒ shàngwǎng xué Hànyǔ.",
+    "v": "Tôi lên mạng học tiếng Trung."
+  },
+  "散步": {
+    "z": "我们去散步吧！",
+    "py": "Wǒmen qù sànbù ba!",
+    "v": "Mình đi dạo nhé!"
+  },
+  "跑步": {
+    "z": "我每天早上跑步。",
+    "py": "Wǒ měi tiān zǎoshang pǎobù.",
+    "v": "Tôi chạy bộ mỗi sáng."
+  },
+  "游泳": {
+    "z": "周末我去游泳。",
+    "py": "Zhōumò wǒ qù yóuyǒng.",
+    "v": "Cuối tuần tôi đi bơi."
+  },
+  "健身": {
+    "z": "她常常去健身。",
+    "py": "Tā chángcháng qù jiànshēn.",
+    "v": "Cô ấy thường đi tập thể hình."
+  },
+  "踢": {
+    "z": "你喜欢踢足球吗？",
+    "py": "Nǐ xǐhuan tī zúqiú ma?",
+    "v": "Bạn thích đá bóng không?"
+  },
+  "足球": {
+    "z": "这是我的足球。",
+    "py": "Zhè shì wǒ de zúqiú.",
+    "v": "Đây là quả bóng đá của tôi."
+  },
+  "踢足球": {
+    "z": "我们一起踢足球吧！",
+    "py": "Wǒmen yìqǐ tī zúqiú ba!",
+    "v": "Cùng đá bóng nhé!"
+  },
+  "打": {
+    "z": "我想打羽毛球。",
+    "py": "Wǒ xiǎng dǎ yǔmáoqiú.",
+    "v": "Tôi muốn chơi cầu lông."
+  },
+  "羽毛球": {
+    "z": "你有羽毛球吗？",
+    "py": "Nǐ yǒu yǔmáoqiú ma?",
+    "v": "Bạn có quả cầu lông không?"
+  },
+  "打羽毛球": {
+    "z": "我跟同学打羽毛球。",
+    "py": "Wǒ gēn tóngxué dǎ yǔmáoqiú.",
+    "v": "Tôi chơi cầu lông với bạn học."
+  },
+  "一般": {
+    "z": "我一般晚上做作业。",
+    "py": "Wǒ yìbān wǎnshang zuò zuòyè.",
+    "v": "Tôi thường làm bài tập vào buổi tối."
+  },
+  "从不": {
+    "z": "我从不喝酒。",
+    "py": "Wǒ cóng bù hē jiǔ.",
+    "v": "Tôi không bao giờ uống rượu."
+  },
+  "从没": {
+    "z": "我从没去过上海。",
+    "py": "Wǒ cóng méi qù guo Shànghǎi.",
+    "v": "Tôi chưa từng đến Thượng Hải."
+  },
+  "很少": {
+    "z": "我很少喝咖啡。",
+    "py": "Wǒ hěn shǎo hē kāfēi.",
+    "v": "Tôi hiếm khi uống cà phê."
+  },
+  "有时候": {
+    "z": "我有时候在家看书。",
+    "py": "Wǒ yǒushíhou zài jiā kàn shū.",
+    "v": "Đôi khi tôi đọc sách ở nhà."
+  },
+  "常常": {
+    "z": "我常常跟朋友一起跑步。",
+    "py": "Wǒ chángcháng gēn péngyou yìqǐ pǎobù.",
+    "v": "Tôi hay chạy bộ cùng bạn bè."
+  },
+  "总是": {
+    "z": "他总是晚上做作业。",
+    "py": "Tā zǒngshì wǎnshang zuò zuòyè.",
+    "v": "Cậu ấy luôn làm bài tập buổi tối."
+  },
+  "水果": {
+    "z": "你喜欢吃什么水果？",
+    "py": "Nǐ xǐhuan chī shénme shuǐguǒ?",
+    "v": "Bạn thích ăn trái cây gì?"
+  },
+  "苹果": {
+    "z": "我喜欢吃苹果。",
+    "py": "Wǒ xǐhuan chī píngguǒ.",
+    "v": "Tôi thích ăn táo."
+  },
+  "芒果": {
+    "z": "这个芒果很甜。",
+    "py": "Zhè gè mángguǒ hěn tián.",
+    "v": "Quả xoài này rất ngọt."
+  },
+  "草莓": {
+    "z": "我要一盒草莓。",
+    "py": "Wǒ yào yì hé cǎoméi.",
+    "v": "Tôi muốn mua một hộp dâu tây."
+  },
+  "西瓜": {
+    "z": "西瓜怎么卖？",
+    "py": "Xīguā zěnme mài?",
+    "v": "Dưa hấu bán thế nào?"
+  },
+  "香蕉": {
+    "z": "我早上吃香蕉。",
+    "py": "Wǒ zǎoshang chī xiāngjiāo.",
+    "v": "Buổi sáng tôi ăn chuối."
+  },
+  "荔枝": {
+    "z": "妈妈喜欢吃荔枝。",
+    "py": "Māma xǐhuan chī lìzhī.",
+    "v": "Mẹ thích ăn vải."
+  },
+  "葡萄": {
+    "z": "葡萄多少钱一斤？",
+    "py": "Pútao duōshao qián yì jīn?",
+    "v": "Nho bao nhiêu tiền nửa ký?"
+  },
+  "梨": {
+    "z": "你要苹果还是梨？",
+    "py": "Nǐ yào píngguǒ háishi lí?",
+    "v": "Bạn muốn táo hay lê?"
+  },
+  "橘子": {
+    "z": "我买了两个橘子。",
+    "py": "Wǒ mǎi le liǎng gè júzi.",
+    "v": "Tôi đã mua hai quả quýt."
+  },
+  "橙子": {
+    "z": "这个橙子很大。",
+    "py": "Zhè gè chéngzi hěn dà.",
+    "v": "Quả cam này rất to."
+  },
+  "甜": {
+    "z": "西瓜很甜。",
+    "py": "Xīguā hěn tián.",
+    "v": "Dưa hấu rất ngọt."
+  },
+  "新鲜": {
+    "z": "这里的水果很新鲜。",
+    "py": "Zhèlǐ de shuǐguǒ hěn xīnxiān.",
+    "v": "Trái cây ở đây rất tươi."
+  },
+  "大": {
+    "z": "这个西瓜很大。",
+    "py": "Zhè gè xīguā hěn dà.",
+    "v": "Quả dưa hấu này rất to."
+  },
+  "小": {
+    "z": "这个苹果很小。",
+    "py": "Zhè gè píngguǒ hěn xiǎo.",
+    "v": "Quả táo này rất nhỏ."
+  },
+  "东西": {
+    "z": "你想买什么东西？",
+    "py": "Nǐ xiǎng mǎi shénme dōngxi?",
+    "v": "Bạn muốn mua gì?"
+  },
+  "食物": {
+    "z": "你喜欢什么食物？",
+    "py": "Nǐ xǐhuan shénme shíwù?",
+    "v": "Bạn thích món ăn gì?"
+  },
+  "吃的东西": {
+    "z": "我买了很多吃的东西。",
+    "py": "Wǒ mǎi le hěn duō chī de dōngxi.",
+    "v": "Tôi đã mua rất nhiều đồ ăn."
+  },
+  "米饭": {
+    "z": "我要一碗米饭。",
+    "py": "Wǒ yào yì wǎn mǐfàn.",
+    "v": "Cho tôi một bát cơm."
+  },
+  "面条": {
+    "z": "我中午吃面条。",
+    "py": "Wǒ zhōngwǔ chī miàntiáo.",
+    "v": "Buổi trưa tôi ăn mì."
+  },
+  "饺子": {
+    "z": "妈妈做的饺子很好吃。",
+    "py": "Māma zuò de jiǎozi hěn hǎochī.",
+    "v": "Sủi cảo mẹ làm rất ngon."
+  },
+  "面包": {
+    "z": "面包多少钱一个？",
+    "py": "Miànbāo duōshao qián yí gè?",
+    "v": "Bánh mì bao nhiêu tiền một ổ?"
+  },
+  "包子": {
+    "z": "我要两个包子。",
+    "py": "Wǒ yào liǎng gè bāozi.",
+    "v": "Cho tôi hai cái bánh bao."
+  },
+  "好吃": {
+    "z": "这个饺子很好吃。",
+    "py": "Zhè gè jiǎozi hěn hǎochī.",
+    "v": "Chiếc sủi cảo này rất ngon."
+  },
+  "不好吃": {
+    "z": "今天的面条不好吃。",
+    "py": "Jīntiān de miàntiáo bù hǎochī.",
+    "v": "Mì hôm nay không ngon."
+  },
+  "饮料": {
+    "z": "你想喝什么饮料？",
+    "py": "Nǐ xiǎng hē shénme yǐnliào?",
+    "v": "Bạn muốn uống đồ uống gì?"
+  },
+  "喝的东西": {
+    "z": "我去买喝的东西。",
+    "py": "Wǒ qù mǎi hē de dōngxi.",
+    "v": "Tôi đi mua đồ uống."
+  },
+  "茶": {
+    "z": "爷爷喜欢喝茶。",
+    "py": "Yéye xǐhuan hē chá.",
+    "v": "Ông nội thích uống trà."
+  },
+  "牛奶": {
+    "z": "我每天喝牛奶。",
+    "py": "Wǒ měi tiān hē niúnǎi.",
+    "v": "Tôi uống sữa mỗi ngày."
+  },
+  "奶茶": {
+    "z": "这杯奶茶很甜。",
+    "py": "Zhè bēi nǎichá hěn tián.",
+    "v": "Ly trà sữa này rất ngọt."
+  },
+  "抹茶拿铁": {
+    "z": "我要一杯抹茶拿铁。",
+    "py": "Wǒ yào yì bēi mǒchá nátiě.",
+    "v": "Cho tôi một ly matcha latte."
+  },
+  "咖啡": {
+    "z": "你喜欢喝咖啡吗？",
+    "py": "Nǐ xǐhuan hē kāfēi ma?",
+    "v": "Bạn thích uống cà phê không?"
+  },
+  "可口可乐": {
+    "z": "我要一听可口可乐。",
+    "py": "Wǒ yào yì tīng Kěkǒu Kělè.",
+    "v": "Cho tôi một lon Coca-Cola."
+  },
+  "汽水": {
+    "z": "他喜欢喝汽水。",
+    "py": "Tā xǐhuan hē qìshuǐ.",
+    "v": "Anh ấy thích uống nước ngọt có ga."
+  },
+  "果汁": {
+    "z": "这杯果汁很好喝。",
+    "py": "Zhè bēi guǒzhī hěn hǎohē.",
+    "v": "Ly nước ép này rất ngon."
+  },
+  "水": {
+    "z": "你想喝水吗？",
+    "py": "Nǐ xiǎng hē shuǐ ma?",
+    "v": "Bạn muốn uống nước không?"
+  },
+  "矿泉水": {
+    "z": "我买了两瓶矿泉水。",
+    "py": "Wǒ mǎi le liǎng píng kuàngquánshuǐ.",
+    "v": "Tôi đã mua hai chai nước khoáng."
+  },
+  "酒": {
+    "z": "爸爸很少喝酒。",
+    "py": "Bàba hěn shǎo hē jiǔ.",
+    "v": "Bố ít khi uống rượu."
+  },
+  "啤酒": {
+    "z": "你要一杯啤酒吗？",
+    "py": "Nǐ yào yì bēi píjiǔ ma?",
+    "v": "Bạn muốn một ly bia không?"
+  },
+  "好喝": {
+    "z": "奶茶很好喝。",
+    "py": "Nǎichá hěn hǎohē.",
+    "v": "Trà sữa rất ngon."
+  },
+  "不好喝": {
+    "z": "这杯咖啡不好喝。",
+    "py": "Zhè bēi kāfēi bù hǎohē.",
+    "v": "Ly cà phê này không ngon."
+  },
+  "买": {
+    "z": "我想买衣服。",
+    "py": "Wǒ xiǎng mǎi yīfu.",
+    "v": "Tôi muốn mua quần áo."
+  },
+  "卖": {
+    "z": "你卖什么水果？",
+    "py": "Nǐ mài shénme shuǐguǒ?",
+    "v": "Bạn bán trái cây gì?"
+  },
+  "想": {
+    "z": "你想喝什么？",
+    "py": "Nǐ xiǎng hē shénme?",
+    "v": "Bạn muốn uống gì?"
+  },
+  "要": {
+    "z": "我要一盘饺子。",
+    "py": "Wǒ yào yì pán jiǎozi.",
+    "v": "Cho tôi một đĩa sủi cảo."
+  },
+  "怎么卖": {
+    "z": "香蕉怎么卖？",
+    "py": "Xiāngjiāo zěnme mài?",
+    "v": "Chuối bán thế nào?"
+  },
+  "多少钱": {
+    "z": "这个书包多少钱？",
+    "py": "Zhè gè shūbāo duōshao qián?",
+    "v": "Chiếc ba lô này giá bao nhiêu?"
+  },
+  "贵": {
+    "z": "这件衣服很贵。",
+    "py": "Zhè jiàn yīfu hěn guì.",
+    "v": "Chiếc áo này rất đắt."
+  },
+  "便宜": {
+    "z": "这里的衣服很便宜。",
+    "py": "Zhèlǐ de yīfu hěn piányi.",
+    "v": "Quần áo ở đây rất rẻ."
+  },
+  "有点儿": {
+    "z": "我今天有点儿累。",
+    "py": "Wǒ jīntiān yǒudiǎnr lèi.",
+    "v": "Hôm nay tôi hơi mệt."
+  },
+  "一点儿": {
+    "z": "便宜一点儿，行吗？",
+    "py": "Piányi yìdiǎnr, xíng ma?",
+    "v": "Bớt một chút được không?"
+  },
+  "不贵": {
+    "z": "这件毛衣不贵。",
+    "py": "Zhè jiàn máoyī bú guì.",
+    "v": "Chiếc áo len này không đắt."
+  },
+  "有点儿贵": {
+    "z": "这个书包有点儿贵。",
+    "py": "Zhè gè shūbāo yǒudiǎnr guì.",
+    "v": "Chiếc ba lô này hơi đắt."
+  },
+  "太贵了": {
+    "z": "这件连衣裙太贵了！",
+    "py": "Zhè jiàn liányīqún tài guì le!",
+    "v": "Chiếc váy liền này đắt quá!"
+  },
+  "便宜一点儿": {
+    "z": "便宜一点儿，好吗？",
+    "py": "Piányi yìdiǎnr, hǎo ma?",
+    "v": "Bớt một chút nhé?"
+  },
+  "行": {
+    "z": "好，五十块也行。",
+    "py": "Hǎo, wǔshí kuài yě xíng.",
+    "v": "Được, 50 tệ cũng được."
+  },
+  "行吗": {
+    "z": "两斤十块行吗？",
+    "py": "Liǎng jīn shí kuài xíng ma?",
+    "v": "Một ký mười tệ được không?"
+  },
+  "好吗": {
+    "z": "我们一起散步，好吗？",
+    "py": "Wǒmen yìqǐ sànbù, hǎo ma?",
+    "v": "Mình cùng đi dạo nhé?"
+  },
+  "不要了": {
+    "z": "不要了，谢谢！",
+    "py": "Bú yào le, xièxie!",
+    "v": "Thôi, tôi không lấy nữa, cảm ơn!"
+  },
+  "一共": {
+    "z": "一共多少钱？",
+    "py": "Yígòng duōshao qián?",
+    "v": "Tổng cộng bao nhiêu tiền?"
+  },
+  "不甜不要钱": {
+    "z": "我的西瓜不甜不要钱！",
+    "py": "Wǒ de xīguā bù tián bú yào qián!",
+    "v": "Dưa hấu của tôi không ngọt thì không lấy tiền!"
+  },
+  "钱": {
+    "z": "你有多少钱？",
+    "py": "Nǐ yǒu duōshao qián?",
+    "v": "Bạn có bao nhiêu tiền?"
+  },
+  "人民币": {
+    "z": "这是人民币。",
+    "py": "Zhè shì rénmínbì.",
+    "v": "Đây là tiền nhân dân tệ."
+  },
+  "元": {
+    "z": "这本书十元。",
+    "py": "Zhè běn shū shí yuán.",
+    "v": "Cuốn sách này giá 10 tệ."
+  },
+  "块": {
+    "z": "给你五十块。",
+    "py": "Gěi nǐ wǔshí kuài.",
+    "v": "Gửi bạn 50 tệ."
+  },
+  "角": {
+    "z": "一角是十分。",
+    "py": "Yì jiǎo shì shí fēn.",
+    "v": "Một hào bằng mười xu."
+  },
+  "毛": {
+    "z": "十毛是一块。",
+    "py": "Shí máo shì yí kuài.",
+    "v": "Mười hào bằng một tệ."
+  },
+  "越南盾": {
+    "z": "一盒牛奶一万五千越南盾。",
+    "py": "Yì hé niúnǎi yí wàn wǔ qiān Yuènán dùn.",
+    "v": "Một hộp sữa giá 15.000 đồng."
+  },
+  "六块五": {
+    "z": "苹果六块五一斤。",
+    "py": "Píngguǒ liù kuài wǔ yì jīn.",
+    "v": "Táo 6,5 tệ nửa ký."
+  },
+  "八块六毛七分": {
+    "z": "一共八块六毛七分。",
+    "py": "Yígòng bā kuài liù máo qī fēn.",
+    "v": "Tổng cộng 8,67 tệ."
+  },
+  "十五块五": {
+    "z": "奶茶十五块五一杯。",
+    "py": "Nǎichá shíwǔ kuài wǔ yì bēi.",
+    "v": "Trà sữa 15,5 tệ một ly."
+  },
+  "两百块零五分": {
+    "z": "一共两百块零五分。",
+    "py": "Yígòng liǎngbǎi kuài líng wǔ fēn.",
+    "v": "Tổng cộng 200,05 tệ."
+  },
+  "支付": {
+    "z": "你想怎么支付？",
+    "py": "Nǐ xiǎng zěnme zhīfù?",
+    "v": "Bạn muốn thanh toán thế nào?"
+  },
+  "付": {
+    "z": "我付钱吧！",
+    "py": "Wǒ fù qián ba!",
+    "v": "Để tôi trả tiền nhé!"
+  },
+  "现金": {
+    "z": "我没有现金。",
+    "py": "Wǒ méiyǒu xiànjīn.",
+    "v": "Tôi không có tiền mặt."
+  },
+  "付现金": {
+    "z": "我要付现金。",
+    "py": "Wǒ yào fù xiànjīn.",
+    "v": "Tôi muốn trả tiền mặt."
+  },
+  "刷卡": {
+    "z": "我想刷卡，行吗？",
+    "py": "Wǒ xiǎng shuākǎ, xíng ma?",
+    "v": "Tôi muốn quẹt thẻ, được không?"
+  },
+  "转账": {
+    "z": "我给你转账。",
+    "py": "Wǒ gěi nǐ zhuǎnzhàng.",
+    "v": "Tôi chuyển khoản cho bạn."
+  },
+  "扫码": {
+    "z": "我扫码支付。",
+    "py": "Wǒ sǎomǎ zhīfù.",
+    "v": "Tôi quét mã thanh toán."
+  },
+  "零钱": {
+    "z": "我没有零钱。",
+    "py": "Wǒ méiyǒu língqián.",
+    "v": "Tôi không có tiền lẻ."
+  },
+  "小费": {
+    "z": "这是给你的小费。",
+    "py": "Zhè shì gěi nǐ de xiǎofèi.",
+    "v": "Đây là tiền boa cho bạn."
+  },
+  "给钱": {
+    "z": "我现在给钱，行吗？",
+    "py": "Wǒ xiànzài gěi qián, xíng ma?",
+    "v": "Tôi trả tiền bây giờ được không?"
+  },
+  "找": {
+    "z": "找你五块。",
+    "py": "Zhǎo nǐ wǔ kuài.",
+    "v": "Trả lại bạn năm tệ."
+  },
+  "找钱": {
+    "z": "不用找钱了。",
+    "py": "Bú yòng zhǎo qián le.",
+    "v": "Không cần thối tiền nữa."
+  },
+  "零钱不用找": {
+    "z": "零钱不用找，是给你的小费。",
+    "py": "Língqián bú yòng zhǎo, shì gěi nǐ de xiǎofèi.",
+    "v": "Không cần trả lại tiền thừa, đó là tiền boa cho bạn."
+  },
+  "个": {
+    "z": "我要一个苹果。",
+    "py": "Wǒ yào yí gè píngguǒ.",
+    "v": "Tôi muốn một quả táo."
+  },
+  "口": {
+    "z": "我家有四口人。",
+    "py": "Wǒ jiā yǒu sì kǒu rén.",
+    "v": "Gia đình tôi có bốn người."
+  },
+  "斤": {
+    "z": "苹果多少钱一斤？",
+    "py": "Píngguǒ duōshao qián yì jīn?",
+    "v": "Táo bao nhiêu tiền nửa ký?"
+  },
+  "公斤": {
+    "z": "我买一公斤苹果。",
+    "py": "Wǒ mǎi yì gōngjīn píngguǒ.",
+    "v": "Tôi mua một ký táo."
+  },
+  "盘": {
+    "z": "再要一盘饺子。",
+    "py": "Zài yào yì pán jiǎozi.",
+    "v": "Cho tôi thêm một đĩa sủi cảo."
+  },
+  "碗": {
+    "z": "我要两碗米饭。",
+    "py": "Wǒ yào liǎng wǎn mǐfàn.",
+    "v": "Cho tôi hai bát cơm."
+  },
+  "杯": {
+    "z": "一杯奶茶多少钱？",
+    "py": "Yì bēi nǎichá duōshao qián?",
+    "v": "Một ly trà sữa bao nhiêu tiền?"
+  },
+  "盒": {
+    "z": "这盒草莓很新鲜。",
+    "py": "Zhè hé cǎoméi hěn xīnxiān.",
+    "v": "Hộp dâu tây này rất tươi."
+  },
+  "听": {
+    "z": "我要一听汽水。",
+    "py": "Wǒ yào yì tīng qìshuǐ.",
+    "v": "Cho tôi một lon nước ngọt."
+  },
+  "瓶": {
+    "z": "我想买一瓶水。",
+    "py": "Wǒ xiǎng mǎi yì píng shuǐ.",
+    "v": "Tôi muốn mua một chai nước."
+  },
+  "袋": {
+    "z": "这一袋橘子多少钱？",
+    "py": "Zhè yí dài júzi duōshao qián?",
+    "v": "Túi quýt này bao nhiêu tiền?"
+  },
+  "支": {
+    "z": "这支笔是你的。",
+    "py": "Zhè zhī bǐ shì nǐ de.",
+    "v": "Cây bút này là của bạn."
+  },
+  "本": {
+    "z": "你喜欢哪本书？",
+    "py": "Nǐ xǐhuan nǎ běn shū?",
+    "v": "Bạn thích cuốn sách nào?"
+  },
+  "台": {
+    "z": "我有一台电脑。",
+    "py": "Wǒ yǒu yì tái diànnǎo.",
+    "v": "Tôi có một chiếc máy tính."
+  },
+  "件": {
+    "z": "这件毛衣很漂亮。",
+    "py": "Zhè jiàn máoyī hěn piàoliang.",
+    "v": "Chiếc áo len này rất đẹp."
+  },
+  "条": {
+    "z": "我今天穿了一条牛仔裤。",
+    "py": "Wǒ jīntiān chuān le yì tiáo niúzǎikù.",
+    "v": "Hôm nay tôi mặc một chiếc quần jean."
+  },
+  "一盒": {
+    "z": "我要一盒牛奶。",
+    "py": "Wǒ yào yì hé niúnǎi.",
+    "v": "Cho tôi một hộp sữa."
+  },
+  "两个": {
+    "z": "我买两个苹果。",
+    "py": "Wǒ mǎi liǎng gè píngguǒ.",
+    "v": "Tôi mua hai quả táo."
+  },
+  "一个": {
+    "z": "给你一个芒果。",
+    "py": "Gěi nǐ yí gè mángguǒ.",
+    "v": "Tặng bạn một quả xoài."
+  },
+  "半个": {
+    "z": "我吃了半个西瓜。",
+    "py": "Wǒ chī le bàn gè xīguā.",
+    "v": "Tôi đã ăn nửa quả dưa hấu."
+  },
+  "一斤": {
+    "z": "我要一斤苹果。",
+    "py": "Wǒ yào yì jīn píngguǒ.",
+    "v": "Cho tôi nửa ký táo."
+  },
+  "两斤": {
+    "z": "两斤是一公斤。",
+    "py": "Liǎng jīn shì yì gōngjīn.",
+    "v": "Hai cân Trung Quốc bằng một ký."
+  },
+  "一条": {
+    "z": "我想买一条裙子。",
+    "py": "Wǒ xiǎng mǎi yì tiáo qúnzi.",
+    "v": "Tôi muốn mua một chiếc váy."
+  },
+  "笔": {
+    "z": "这支笔是谁的？",
+    "py": "Zhè zhī bǐ shì shéi de?",
+    "v": "Cây bút này của ai?"
+  },
+  "书": {
+    "z": "你喜欢看什么书？",
+    "py": "Nǐ xǐhuan kàn shénme shū?",
+    "v": "Bạn thích đọc sách gì?"
+  },
+  "本子": {
+    "z": "这是我的本子。",
+    "py": "Zhè shì wǒ de běnzi.",
+    "v": "Đây là vở của tôi."
+  },
+  "书包": {
+    "z": "书包多少钱一个？",
+    "py": "Shūbāo duōshao qián yí gè?",
+    "v": "Ba lô bao nhiêu tiền một cái?"
+  },
+  "电脑": {
+    "z": "这台电脑很贵。",
+    "py": "Zhè tái diànnǎo hěn guì.",
+    "v": "Chiếc máy tính này rất đắt."
+  },
+  "电视": {
+    "z": "我晚上看电视。",
+    "py": "Wǒ wǎnshang kàn diànshì.",
+    "v": "Buổi tối tôi xem ti vi."
+  },
+  "空调": {
+    "z": "你家有空调吗？",
+    "py": "Nǐ jiā yǒu kōngtiáo ma?",
+    "v": "Nhà bạn có máy lạnh không?"
+  },
+  "洗衣机": {
+    "z": "我想买一台洗衣机。",
+    "py": "Wǒ xiǎng mǎi yì tái xǐyījī.",
+    "v": "Tôi muốn mua một chiếc máy giặt."
+  },
+  "是": {
+    "z": "她是我的老师。",
+    "py": "Tā shì wǒ de lǎoshī.",
+    "v": "Cô ấy là giáo viên của tôi."
+  },
+  "不是": {
+    "z": "我不是老师，我是学生。",
+    "py": "Wǒ bú shì lǎoshī, wǒ shì xuéshēng.",
+    "v": "Tôi không phải giáo viên, tôi là học sinh."
+  },
+  "对": {
+    "z": "对，我是新生。",
+    "py": "Duì, wǒ shì xīnshēng.",
+    "v": "Đúng rồi, tôi là học viên mới."
+  },
+  "不对": {
+    "z": "不对，今天是星期三。",
+    "py": "Bú duì, jīntiān shì xīngqīsān.",
+    "v": "Không đúng, hôm nay là thứ Tư."
+  },
+  "一样": {
+    "z": "我们的书包一样。",
+    "py": "Wǒmen de shūbāo yíyàng.",
+    "v": "Ba lô của chúng tôi giống nhau."
+  },
+  "有": {
+    "z": "我有一个书包。",
+    "py": "Wǒ yǒu yí gè shūbāo.",
+    "v": "Tôi có một chiếc ba lô."
+  },
+  "没有": {
+    "z": "没有米饭了。",
+    "py": "Méiyǒu mǐfàn le.",
+    "v": "Hết cơm rồi."
+  },
+  "在": {
+    "z": "她在学校看书。",
+    "py": "Tā zài xuéxiào kàn shū.",
+    "v": "Cô ấy đọc sách ở trường."
+  },
+  "给": {
+    "z": "这个给你。",
+    "py": "Zhè gè gěi nǐ.",
+    "v": "Cái này tặng bạn."
+  },
+  "和": {
+    "z": "我姐姐和我哥哥都喜欢音乐。",
+    "py": "Wǒ jiějie hé wǒ gēge dōu xǐhuan yīnyuè.",
+    "v": "Chị và anh tôi đều thích âm nhạc."
+  },
+  "跟": {
+    "z": "我跟妈妈去散步。",
+    "py": "Wǒ gēn māma qù sànbù.",
+    "v": "Tôi đi dạo với mẹ."
+  },
+  "一起": {
+    "z": "我们一起学汉语吧！",
+    "py": "Wǒmen yìqǐ xué Hànyǔ ba!",
+    "v": "Mình cùng học tiếng Trung nhé!"
+  },
+  "一个人": {
+    "z": "我一个人去学校。",
+    "py": "Wǒ yí gè rén qù xuéxiào.",
+    "v": "Tôi đi đến trường một mình."
+  },
+  "还是": {
+    "z": "你喝果汁还是牛奶？",
+    "py": "Nǐ hē guǒzhī háishi niúnǎi?",
+    "v": "Bạn uống nước ép hay sữa?"
+  },
+  "或者": {
+    "z": "我一般喝茶或者咖啡。",
+    "py": "Wǒ yìbān hē chá huòzhě kāfēi.",
+    "v": "Tôi thường uống trà hoặc cà phê."
+  },
+  "不": {
+    "z": "我不喜欢喝酒。",
+    "py": "Wǒ bù xǐhuan hē jiǔ.",
+    "v": "Tôi không thích uống rượu."
+  },
+  "没": {
+    "z": "我还没吃饭。",
+    "py": "Wǒ hái méi chīfàn.",
+    "v": "Tôi vẫn chưa ăn cơm."
+  },
+  "不用": {
+    "z": "不用谢！",
+    "py": "Bú yòng xiè!",
+    "v": "Không cần cảm ơn!"
+  },
+  "很": {
+    "z": "我很高兴。",
+    "py": "Wǒ hěn gāoxìng.",
+    "v": "Tôi rất vui."
+  },
+  "也": {
+    "z": "我也喜欢看书。",
+    "py": "Wǒ yě xǐhuan kàn shū.",
+    "v": "Tôi cũng thích đọc sách."
+  },
+  "都": {
+    "z": "他们都是学生。",
+    "py": "Tāmen dōu shì xuéshēng.",
+    "v": "Họ đều là học sinh."
+  },
+  "还": {
+    "z": "你还要什么？",
+    "py": "Nǐ hái yào shénme?",
+    "v": "Bạn còn muốn mua gì?"
+  },
+  "再": {
+    "z": "再要一斤香蕉。",
+    "py": "Zài yào yì jīn xiāngjiāo.",
+    "v": "Cho tôi thêm nửa ký chuối."
+  },
+  "再吃": {
+    "z": "再吃一个包子吧！",
+    "py": "Zài chī yí gè bāozi ba!",
+    "v": "Ăn thêm một cái bánh bao nhé!"
+  },
+  "再买": {
+    "z": "我想再买一件衣服。",
+    "py": "Wǒ xiǎng zài mǎi yí jiàn yīfu.",
+    "v": "Tôi muốn mua thêm một chiếc áo."
+  },
+  "太": {
+    "z": "这件衣服太漂亮了！",
+    "py": "Zhè jiàn yīfu tài piàoliang le!",
+    "v": "Chiếc áo này đẹp quá!"
+  },
+  "的": {
+    "z": "这是我的书包。",
+    "py": "Zhè shì wǒ de shūbāo.",
+    "v": "Đây là ba lô của tôi."
+  },
+  "吗": {
+    "z": "你是新生吗？",
+    "py": "Nǐ shì xīnshēng ma?",
+    "v": "Bạn là học viên mới à?"
+  },
+  "呢": {
+    "z": "我很好，你呢？",
+    "py": "Wǒ hěn hǎo, nǐ ne?",
+    "v": "Tôi khỏe, còn bạn?"
+  },
+  "吧": {
+    "z": "我们去打羽毛球吧！",
+    "py": "Wǒmen qù dǎ yǔmáoqiú ba!",
+    "v": "Mình đi đánh cầu lông nhé!"
+  },
+  "了": {
+    "z": "下课了！",
+    "py": "Xiàkè le!",
+    "v": "Tan học rồi!"
+  },
+  "万事如意": {
+    "z": "祝您万事如意！",
+    "py": "Zhù nín wàn shì rú yì!",
+    "v": "Chúc bác vạn sự như ý!"
+  },
+  "相亲相爱": {
+    "z": "我们一家人相亲相爱。",
+    "py": "Wǒmen yì jiā rén xiāng qīn xiāng ài.",
+    "v": "Gia đình chúng tôi yêu thương nhau."
+  },
+  "心领神会": {
+    "z": "他没说，我也心领神会了。",
+    "py": "Tā méi shuō, wǒ yě xīn lǐng shén huì le.",
+    "v": "Anh ấy không nói, tôi cũng đã hiểu ý."
+  },
+  "相敬如宾": {
+    "z": "爸爸妈妈相敬如宾。",
+    "py": "Bàba māma xiāng jìng rú bīn.",
+    "v": "Bố mẹ luôn kính trọng nhau."
+  },
+  "亡羊补牢": {
+    "z": "现在亡羊补牢，还不晚。",
+    "py": "Xiànzài wáng yáng bǔ láo, hái bù wǎn.",
+    "v": "Bây giờ sửa sai vẫn chưa muộn."
+  },
+  "心想事成": {
+    "z": "祝你心想事成！",
+    "py": "Zhù nǐ xīn xiǎng shì chéng!",
+    "v": "Chúc bạn cầu được ước thấy!"
+  },
+  "画蛇添足": {
+    "z": "再画就画蛇添足了。",
+    "py": "Zài huà jiù huà shé tiān zú le.",
+    "v": "Vẽ thêm nữa là vẽ rắn thêm chân đấy."
+  },
+  "迫不及待": {
+    "z": "我迫不及待地想吃蛋糕。",
+    "py": "Wǒ pò bù jí dài de xiǎng chī dàngāo.",
+    "v": "Tôi nóng lòng muốn ăn bánh kem."
+  },
+  "一举两得": {
+    "z": "跑步的时候学汉语，一举两得。",
+    "py": "Pǎobù de shíhou xué Hànyǔ, yì jǔ liǎng dé.",
+    "v": "Học tiếng Trung khi chạy bộ, một công đôi việc."
+  },
+  "百闻不如一见": {
+    "z": "百闻不如一见，我们去看看吧！",
+    "py": "Bǎi wén bù rú yí jiàn, wǒmen qù kànkan ba!",
+    "v": "Trăm nghe không bằng một thấy, mình đi xem nhé!"
+  },
+  "李": {
+    "z": "我姓李，叫美玲。",
+    "py": "Wǒ xìng Lǐ, jiào Měilíng.",
+    "v": "Tôi họ Lý, tên là Mỹ Linh."
+  },
+  "王": {
+    "z": "您姓王吗？",
+    "py": "Nín xìng Wáng ma?",
+    "v": "Bác họ Vương phải không ạ?"
+  },
+  "美玲": {
+    "z": "美玲是我的汉语老师。",
+    "py": "Měilíng shì wǒ de Hànyǔ lǎoshī.",
+    "v": "Mỹ Linh là giáo viên tiếng Trung của tôi."
+  },
+  "马克": {
+    "z": "马克是我的同学。",
+    "py": "Mǎkè shì wǒ de tóngxué.",
+    "v": "Mark là bạn học của tôi."
+  },
+  "杰希": {
+    "z": "她叫杰希。",
+    "py": "Tā jiào Jiéxī.",
+    "v": "Cô ấy tên là Jessie."
+  },
+  "阿里": {
+    "z": "你认识阿里吗？",
+    "py": "Nǐ rènshi Ālǐ ma?",
+    "v": "Bạn có quen Ali không?"
+  },
+  "莉莉": {
+    "z": "莉莉喜欢穿连衣裙。",
+    "py": "Lìli xǐhuan chuān liányīqún.",
+    "v": "Lily thích mặc váy liền."
+  },
+  "马丁": {
+    "z": "马丁来自美国。",
+    "py": "Mǎdīng láizì Měiguó.",
+    "v": "Martin đến từ Mỹ."
+  },
+  "宋丽丽": {
+    "z": "宋丽丽在做作业。",
+    "py": "Sòng Lìli zài zuò zuòyè.",
+    "v": "Tống Lệ Lệ đang làm bài tập."
+  },
+  "改革": {
+    "z": "我们学习中国的经济改革。",
+    "py": "Wǒmen xuéxí Zhōngguó de jīngjì gǎigé.",
+    "v": "Chúng tôi học về cải cách kinh tế của Trung Quốc."
+  },
+  "开口": {
+    "z": "他开口说汉语了。",
+    "py": "Tā kāikǒu shuō Hànyǔ le.",
+    "v": "Cậu ấy đã bắt đầu nói tiếng Trung."
+  },
+  "喉咙": {
+    "z": "我的喉咙有点儿疼。",
+    "py": "Wǒ de hóulóng yǒudiǎnr téng.",
+    "v": "Tôi hơi đau họng."
+  },
+  "普通": {
+    "z": "这是一件很普通的T恤。",
+    "py": "Zhè shì yí jiàn hěn pǔtōng de T-xù.",
+    "v": "Đây là một chiếc áo thun rất bình thường."
+  },
+  "感冒": {
+    "z": "我感冒了。",
+    "py": "Wǒ gǎnmào le.",
+    "v": "Tôi bị cảm rồi."
+  },
+  "很好": {
+    "z": "我身体很好。",
+    "py": "Wǒ shēntǐ hěn hǎo.",
+    "v": "Sức khỏe của tôi rất tốt."
+  },
+  "小心": {
+    "z": "过马路要小心。",
+    "py": "Guò mǎlù yào xiǎoxīn.",
+    "v": "Qua đường phải cẩn thận."
+  },
+  "友谊": {
+    "z": "我们的友谊很珍贵。",
+    "py": "Wǒmen de yǒuyì hěn zhēnguì.",
+    "v": "Tình bạn của chúng tôi rất quý giá."
+  },
+  "月亮": {
+    "z": "今天的月亮很漂亮。",
+    "py": "Jīntiān de yuèliang hěn piàoliang.",
+    "v": "Trăng hôm nay rất đẹp."
+  },
+  "愿意": {
+    "z": "你愿意跟我打羽毛球吗？",
+    "py": "Nǐ yuànyì gēn wǒ dǎ yǔmáoqiú ma?",
+    "v": "Bạn có muốn chơi cầu lông cùng tôi không?"
+  },
+  "衣服": {
+    "z": "你喜欢穿什么衣服？",
+    "py": "Nǐ xǐhuan chuān shénme yīfu?",
+    "v": "Bạn thích mặc quần áo gì?"
+  },
+  "穿": {
+    "z": "你今天穿什么？",
+    "py": "Nǐ jīntiān chuān shénme?",
+    "v": "Hôm nay bạn mặc gì?"
+  },
+  "毛衣": {
+    "z": "我喜欢穿毛衣。",
+    "py": "Wǒ xǐhuan chuān máoyī.",
+    "v": "Tôi thích mặc áo len."
+  },
+  "T恤": {
+    "z": "我买了一件橙色的T恤。",
+    "py": "Wǒ mǎi le yí jiàn chéngsè de T-xù.",
+    "v": "Tôi đã mua một chiếc áo thun màu cam."
+  },
+  "衬衫": {
+    "z": "这件衬衫多少钱？",
+    "py": "Zhè jiàn chènshān duōshao qián?",
+    "v": "Chiếc áo sơ mi này giá bao nhiêu?"
+  },
+  "大衣": {
+    "z": "他喜欢这件棕色的大衣。",
+    "py": "Tā xǐhuan zhè jiàn zōngsè de dàyī.",
+    "v": "Anh ấy thích chiếc áo khoác dài màu nâu này."
+  },
+  "裙子": {
+    "z": "她穿了一条黑色的裙子。",
+    "py": "Tā chuān le yì tiáo hēisè de qúnzi.",
+    "v": "Cô ấy mặc một chiếc chân váy đen."
+  },
+  "连衣裙": {
+    "z": "这件粉色的连衣裙很漂亮。",
+    "py": "Zhè jiàn fěnsè de liányīqún hěn piàoliang.",
+    "v": "Chiếc váy liền màu hồng này rất đẹp."
+  },
+  "裤子": {
+    "z": "这条裤子有点儿大。",
+    "py": "Zhè tiáo kùzi yǒudiǎnr dà.",
+    "v": "Chiếc quần này hơi rộng."
+  },
+  "牛仔裤": {
+    "z": "我喜欢穿牛仔裤。",
+    "py": "Wǒ xǐhuan chuān niúzǎikù.",
+    "v": "Tôi thích mặc quần jean."
+  },
+  "颜色": {
+    "z": "你喜欢什么颜色？",
+    "py": "Nǐ xǐhuan shénme yánsè?",
+    "v": "Bạn thích màu gì?"
+  },
+  "白色": {
+    "z": "我喜欢白色。",
+    "py": "Wǒ xǐhuan báisè.",
+    "v": "Tôi thích màu trắng."
+  },
+  "黑色": {
+    "z": "我的猫是黑色的。",
+    "py": "Wǒ de māo shì hēisè de.",
+    "v": "Mèo của tôi màu đen."
+  },
+  "粉色": {
+    "z": "她喜欢粉色。",
+    "py": "Tā xǐhuan fěnsè.",
+    "v": "Cô ấy thích màu hồng."
+  },
+  "红色": {
+    "z": "我喜欢红色的东西。",
+    "py": "Wǒ xǐhuan hóngsè de dōngxi.",
+    "v": "Tôi thích những thứ màu đỏ."
+  },
+  "绿色": {
+    "z": "你喜欢绿色吗？",
+    "py": "Nǐ xǐhuan lǜsè ma?",
+    "v": "Bạn có thích màu xanh lá không?"
+  },
+  "蓝色": {
+    "z": "他喜欢蓝色。",
+    "py": "Tā xǐhuan lánsè.",
+    "v": "Anh ấy thích màu xanh dương."
+  },
+  "灰色": {
+    "z": "我喜欢灰色。",
+    "py": "Wǒ xǐhuan huīsè.",
+    "v": "Tôi thích màu xám."
+  },
+  "橙色": {
+    "z": "橙子是橙色的。",
+    "py": "Chéngzi shì chéngsè de.",
+    "v": "Quả cam có màu cam."
+  },
+  "棕色": {
+    "z": "这个书包是棕色的。",
+    "py": "Zhè gè shūbāo shì zōngsè de.",
+    "v": "Chiếc cặp này màu nâu."
+  },
+  "黄色": {
+    "z": "我喜欢黄色。",
+    "py": "Wǒ xǐhuan huángsè.",
+    "v": "Tôi thích màu vàng."
+  },
+  "A 和 B": {
+    "z": "我家有爸爸、妈妈、哥哥和我。",
+    "py": "Wǒ jiā yǒu bàba, māma, gēge hé wǒ.",
+    "v": "Nhà tôi có bố, mẹ, anh trai và tôi.",
+    "l": [
+      "A 和 B"
+    ],
+    "m": [
+      "和"
+    ]
+  },
+  "A 还是 B？": {
+    "z": "你喜欢早上吃蛋糕还是晚上吃蛋糕？",
+    "py": "Nǐ xǐhuan zǎoshang chī dàngāo háishi wǎnshang chī dàngāo?",
+    "v": "Bạn thích ăn bánh kem vào buổi sáng hay buổi tối?",
+    "l": [
+      "A 还是 B？"
+    ],
+    "m": [
+      "还是"
+    ]
+  },
+  "A 或者 B": {
+    "z": "我一般下午或者晚上做作业。",
+    "py": "Wǒ yìbān xiàwǔ huòzhě wǎnshang zuò zuòyè.",
+    "v": "Tôi thường làm bài tập vào buổi chiều hoặc buổi tối.",
+    "l": [
+      "A 或者 B"
+    ],
+    "m": [
+      "或者"
+    ]
+  },
+  "A 也……": {
+    "z": "她很聪明，也很可爱。",
+    "py": "Tā hěn cōngming, yě hěn kě'ài.",
+    "v": "Cô ấy rất thông minh và cũng rất dễ thương.",
+    "l": [
+      "A 也……"
+    ],
+    "m": [
+      "也"
+    ]
+  },
+  "A 都……": {
+    "z": "我们都是越南人。",
+    "py": "Wǒmen dōu shì Yuènánrén.",
+    "v": "Chúng tôi đều là người Việt Nam.",
+    "l": [
+      "A 都……"
+    ],
+    "m": [
+      "都"
+    ]
+  },
+  "A 还……": {
+    "z": "你还要别的吗？",
+    "py": "Nǐ hái yào biéde ma?",
+    "v": "Bạn còn muốn mua gì khác không?",
+    "l": [
+      "A 还……"
+    ],
+    "m": [
+      "还"
+    ]
+  },
+  "A 再……": {
+    "z": "我再要两个苹果。",
+    "py": "Wǒ zài yào liǎng gè píngguǒ.",
+    "v": "Tôi lấy thêm hai quả táo.",
+    "l": [
+      "A 再……"
+    ],
+    "m": [
+      "再"
+    ]
+  },
+  "A 跟 B 一起……": {
+    "z": "我跟家人一起过生日。",
+    "py": "Wǒ gēn jiārén yìqǐ guò shēngrì.",
+    "v": "Tôi đón sinh nhật cùng gia đình.",
+    "l": [
+      "A 跟 B",
+      "一起……"
+    ],
+    "m": [
+      "跟",
+      "一起"
+    ]
+  },
+  "A 呢？": {
+    "z": "我很好。你呢？",
+    "py": "Wǒ hěn hǎo. Nǐ ne?",
+    "v": "Tôi rất khỏe. Còn bạn thì sao?",
+    "l": [
+      "A 呢？"
+    ],
+    "m": [
+      "呢"
+    ]
+  },
+  "A 的时候，B": {
+    "z": "周末早上的时候，你常常做什么？",
+    "py": "Zhōumò zǎoshang de shíhou, nǐ chángcháng zuò shénme?",
+    "v": "Vào buổi sáng cuối tuần, bạn thường làm gì?",
+    "l": [
+      "A 的时候，",
+      "B"
+    ],
+    "m": [
+      "的时候"
+    ]
+  },
+  "常常 A，有时候 B": {
+    "z": "我常常跑步，有时候游泳。",
+    "py": "Wǒ chángcháng pǎobù, yǒushíhou yóuyǒng.",
+    "v": "Tôi thường chạy bộ, đôi khi đi bơi.",
+    "l": [
+      "常常 A，",
+      "有时候 B"
+    ],
+    "m": [
+      "常常",
+      "有时候"
+    ]
+  }
+}

@@ -1,0 +1,932 @@
+[
+  {
+    "file": "hoi-thoai-hsk1-ba-chiec-ao-mau-cam.txt",
+    "title": "Ba chiếc áo màu cam",
+    "scenes": [
+      {
+        "id": "ao-cam-1",
+        "on": "Ôn hội thoại 1–6, 12–15 và 29",
+        "vai": {
+          "N": "Lan",
+          "H": "Tuấn",
+          "L": "Emma"
+        },
+        "hinh": {
+          "N": "kbN",
+          "H": "kbH",
+          "L": "kbL"
+        }
+      },
+      {
+        "id": "ao-cam-2",
+        "on": "Ôn hội thoại 8–13, 16–19, 21 và 29",
+        "vai": {
+          "N": "Lan",
+          "L": "Emma",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "N": "kbN",
+          "L": "kbL",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "ao-cam-3",
+        "on": "Ôn hội thoại 7, 14, 20, 22–23 và 29",
+        "vai": {
+          "N": "Lan",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "N": "kbN",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "ao-cam-4",
+        "on": "Ôn hội thoại 2, 24–25 và 28–29",
+        "vai": {
+          "D": "Chị Vương",
+          "N": "Lan",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "D": "kbD",
+          "N": "kbN",
+          "H": "kbH"
+        },
+        "aliases": {
+          "Người bán": {
+            "r": "D"
+          }
+        }
+      },
+      {
+        "id": "ao-cam-5",
+        "on": "Ôn hội thoại 23 và 25–29",
+        "vai": {
+          "N": "Lan",
+          "H": "Tuấn",
+          "D": "Chị Vương"
+        },
+        "hinh": {
+          "N": "kbN",
+          "H": "kbH",
+          "D": "kbD"
+        }
+      },
+      {
+        "id": "ao-cam-6",
+        "on": "Ôn hội thoại 24–27",
+        "vai": {
+          "H": "Tuấn",
+          "N": "Lan",
+          "B": "Người bán"
+        },
+        "hinh": {
+          "H": "kbH",
+          "N": "kbN",
+          "B": "kbB"
+        }
+      },
+      {
+        "id": "ao-cam-7",
+        "on": "Ôn hội thoại 5–6, 9, 11, 19, 21 và 29",
+        "vai": {
+          "N": "Lan",
+          "L": "Emma",
+          "H": "Tuấn",
+          "M": "Mẹ Emma"
+        },
+        "hinh": {
+          "N": "kbN7_0",
+          "L": "kbL",
+          "H": "kbH7_0",
+          "M": "kbM"
+        },
+        "ket": {
+          "ten": "Luyện đổi vai",
+          "bai": [
+            "Che giá ở cảnh 4 và 5. Người bán tự báo giá. Người mua có 600.000 đồng và muốn dành 100.000 đồng mua trái cây, đồ uống. Hãy mặc cả cho cả ba chiếc áo và một chân váy.",
+            "Đổi áo thun cam thành áo sơ mi xanh dương, chân váy đen thành quần jean xám. Hỏi lại giá từng món, chú ý dùng 件 (jiàn) và 条 (tiáo).",
+            "Nếu mua thêm một hộp sữa cho cô Mỹ Linh, nhóm cần bớt thêm bao nhiêu tiền quần áo để không vượt ngân sách?"
+          ],
+          "nhan": "Đáp án câu cuối",
+          "them": "Theo giá trong bài, bốn hộp sữa hết 60.000 đồng. Cộng thêm 50.000 đồng tiền cam, nhóm còn 490.000 đồng mua quần áo, nên cần thương lượng giảm thêm 10.000 đồng."
+        },
+        "aliases": {
+          "Lan và Tuấn": {
+            "r": "NH"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-luyen-noi-cung-lan.txt",
+    "title": "Ai có thể luyện nói cùng Lan?",
+    "scenes": [
+      {
+        "id": "luyen-noi-1",
+        "on": "Ôn bài 1–7, 13–15, 20, 22–23",
+        "vai": {
+          "N": "Lan",
+          "Y": "Cô Mỹ Linh",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "N": "kbN",
+          "Y": "kbY",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "luyen-noi-2",
+        "on": "Ôn bài 1–7, 13–15, 20, 22–23",
+        "vai": {
+          "L": "Emma",
+          "H": "Tuấn",
+          "N": "Lan"
+        },
+        "hinh": {
+          "L": "kbL",
+          "H": "kbH",
+          "N": "kbN"
+        }
+      },
+      {
+        "id": "luyen-noi-3",
+        "on": "Ôn bài 1–7, 13–15, 20, 22–23",
+        "vai": {
+          "N": "Lan",
+          "L": "Emma",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "N": "kbN",
+          "L": "kbL",
+          "H": "kbH"
+        },
+        "ket": {
+          "ten": "Luyện đổi vai",
+          "bai": [
+            "Hãy thử hẹn vào Chủ nhật. Một bạn chỉ rảnh buổi chiều, hai bạn còn lại phải tìm giờ gặp phù hợp."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-sinh-nhat-emma.txt",
+    "title": "Sinh nhật năm nay có ai?",
+    "scenes": [
+      {
+        "id": "sn-emma-1",
+        "on": "Ôn bài 5–6, 8–14, 16–21",
+        "vai": {
+          "N": "Lan",
+          "H": "Tuấn",
+          "L": "Emma"
+        },
+        "hinh": {
+          "N": "kbN",
+          "H": "kbH",
+          "L": "kbL"
+        }
+      },
+      {
+        "id": "sn-emma-2",
+        "on": "Ôn bài 5–6, 8–14, 16–21",
+        "vai": {
+          "H": "Tuấn",
+          "L": "Emma",
+          "N": "Lan"
+        },
+        "hinh": {
+          "H": "kbH",
+          "L": "kbL",
+          "N": "kbN"
+        }
+      },
+      {
+        "id": "sn-emma-3",
+        "on": "Ôn bài 5–6, 8–14, 16–21",
+        "vai": {
+          "H": "Tuấn",
+          "L": "Emma",
+          "N": "Lan"
+        },
+        "hinh": {
+          "H": "kbH",
+          "L": "kbL",
+          "N": "kbN"
+        },
+        "ket": {
+          "ten": "Luyện đổi vai",
+          "bai": [
+            "Giả sử bạn sinh ngày 20/12/1998. Hãy hỏi nhau xem sinh nhật năm 2026 rơi vào thứ mấy và hôm đó bạn tròn bao nhiêu tuổi."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-mua-trai-cay.txt",
+    "title": "25 tệ có đủ mua trái cây không?",
+    "scenes": [
+      {
+        "id": "trai-cay-1",
+        "on": "Ôn bài 2, 6, 9–11, 14, 16–17, 19–21, 23–25",
+        "vai": {
+          "Y": "Cô Mỹ Linh",
+          "N": "Lan",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "Y": "kbY",
+          "N": "kbN",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "trai-cay-2",
+        "on": "Ôn bài 2, 6, 9–11, 14, 16–17, 19–21, 23–25",
+        "vai": {
+          "Y": "Cô Mỹ Linh",
+          "N": "Lan",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "Y": "kbY",
+          "N": "kbN",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "trai-cay-3",
+        "on": "Ôn bài 2, 6, 9–11, 14, 16–17, 19–21, 23–25",
+        "vai": {
+          "N": "Lan",
+          "H": "Tuấn",
+          "L": "Emma",
+          "A": "Na Na"
+        },
+        "hinh": {
+          "N": "kbN",
+          "H": "kbH",
+          "L": "kbL",
+          "A": "kbA"
+        },
+        "ket": {
+          "ten": "Luyện đổi vai",
+          "bai": [
+            "Bạn vẫn mua một ký táo và một ký rưỡi dưa. Nếu người bán đồng ý bán dưa với giá ba tệ nửa ký, bạn đưa 50 tệ thì được trả lại bao nhiêu?"
+          ],
+          "nhan": "Gợi ý",
+          "them": "一斤 (yì jīn) là nửa ký. 六块五 (liù kuài wǔ) là 6,5 tệ. 两斤 (liǎng jīn) bằng 一公斤 (yì gōngjīn), tức một ký."
+        },
+        "aliases": {
+          "Lan và Tuấn": {
+            "r": "NH"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-ngay-nha-giao.txt",
+    "title": "Chuẩn bị thiệp Ngày Nhà giáo",
+    "scenes": [
+      {
+        "id": "nha-giao-1",
+        "on": "",
+        "vai": {
+          "H": "Tuấn",
+          "N": "Lan",
+          "L": "Emma"
+        },
+        "hinh": {
+          "H": "kbH",
+          "N": "kbN",
+          "L": "kbL"
+        }
+      },
+      {
+        "id": "nha-giao-2",
+        "on": "",
+        "vai": {
+          "N": "Lan",
+          "H": "Tuấn",
+          "L": "Emma"
+        },
+        "hinh": {
+          "N": "kbN",
+          "H": "kbH",
+          "L": "kbL"
+        }
+      },
+      {
+        "id": "nha-giao-3",
+        "on": "",
+        "vai": {
+          "L": "Emma",
+          "N": "Lan",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "L": "kbL",
+          "N": "kbN",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "nha-giao-4",
+        "on": "",
+        "vai": {
+          "N": "Lan",
+          "Y": "Cô Mỹ Linh",
+          "L": "Emma",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "N": "kbN",
+          "Y": "kbY",
+          "L": "kbL",
+          "H": "kbH"
+        },
+        "ket": {
+          "ten": "Từ và cụm từ ôn tập",
+          "tu": 1,
+          "bai": [
+            "后天 (hòutiān) — ngày kia",
+            "一支笔 (yì zhī bǐ) — một cây bút",
+            "祝您万事如意 (zhù nín wàn shì rú yì) — kính chúc cô vạn sự như ý"
+          ]
+        },
+        "aliases": {
+          "Lan và Emma": {
+            "r": "NL"
+          },
+          "Cả nhóm": {
+            "r": "HNL",
+            "n": "Cả nhóm"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-tim-chu-ba-lo.txt",
+    "title": "Tìm chủ của chiếc ba lô",
+    "scenes": [
+      {
+        "id": "ba-lo-1",
+        "on": "",
+        "vai": {
+          "N": "Lan",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "N": "kbN",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "ba-lo-2",
+        "on": "",
+        "vai": {
+          "N": "Lan",
+          "Y": "Cô Mỹ Linh",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "N": "kbN",
+          "Y": "kbY",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "ba-lo-3",
+        "on": "",
+        "vai": {
+          "E": "Sara",
+          "Y": "Cô Mỹ Linh",
+          "N": "Lan"
+        },
+        "hinh": {
+          "E": "kbE",
+          "Y": "kbY",
+          "N": "kbN"
+        },
+        "ket": {
+          "ten": "Từ và cụm từ ôn tập",
+          "tu": 1,
+          "bai": [
+            "书包 (shūbāo) — ba lô, cặp sách",
+            "同桌 (tóngzhuō) — bạn cùng bàn",
+            "给她打电话 (gěi tā dǎ diànhuà) — gọi điện cho cô ấy",
+            "大的还是小的 (dà de háishi xiǎo de) — cái to hay cái nhỏ"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-trung-thu.txt",
+    "title": "Đặt bàn ăn Trung thu với lớp",
+    "scenes": [
+      {
+        "id": "trung-thu-1",
+        "on": "",
+        "vai": {
+          "H": "Tuấn",
+          "N": "Lan",
+          "L": "Emma"
+        },
+        "hinh": {
+          "H": "kbH",
+          "N": "kbN",
+          "L": "kbL"
+        }
+      },
+      {
+        "id": "trung-thu-2",
+        "on": "",
+        "vai": {
+          "V": "Nhân viên",
+          "N": "Lan",
+          "L": "Emma",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "V": "kbV",
+          "N": "kbN",
+          "L": "kbL",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "trung-thu-3",
+        "on": "",
+        "vai": {
+          "N": "Lan",
+          "Y": "Cô Mỹ Linh",
+          "A": "Na Na",
+          "L": "Emma",
+          "H": "Tuấn",
+          "V": "Nhân viên"
+        },
+        "hinh": {
+          "N": "kbN",
+          "Y": "kbY",
+          "A": "kbA",
+          "L": "kbL",
+          "H": "kbH",
+          "V": "kbV"
+        },
+        "ket": {
+          "ten": "Từ và cụm từ ôn tập",
+          "tu": 1,
+          "bai": [
+            "一共 (yígòng) — tổng cộng",
+            "行吗 (xíng ma) — được không?",
+            "一杯茶 (yì bēi chá) — một ly trà",
+            "一举两得 (yì jǔ liǎng dé) — một công đôi việc"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-giang-sinh.txt",
+    "title": "Đổi quà Giáng sinh ở SHZ",
+    "scenes": [
+      {
+        "id": "giang-sinh-1",
+        "on": "",
+        "vai": {
+          "Y": "Cô Mỹ Linh",
+          "N": "Lan",
+          "H": "Tuấn",
+          "L": "Emma"
+        },
+        "hinh": {
+          "Y": "kbY",
+          "N": "kbN",
+          "H": "kbH",
+          "L": "kbL"
+        }
+      },
+      {
+        "id": "giang-sinh-2",
+        "on": "",
+        "vai": {
+          "Y": "Cô Mỹ Linh",
+          "N": "Lan",
+          "V": "Nhân viên"
+        },
+        "hinh": {
+          "Y": "kbY",
+          "N": "kbN",
+          "V": "kbV"
+        }
+      },
+      {
+        "id": "giang-sinh-3",
+        "on": "",
+        "vai": {
+          "L": "Emma",
+          "N": "Lan",
+          "H": "Tuấn",
+          "Y": "Cô Mỹ Linh"
+        },
+        "hinh": {
+          "L": "kbL",
+          "N": "kbN",
+          "H": "kbH",
+          "Y": "kbY"
+        },
+        "ket": {
+          "ten": "Từ và cụm từ ôn tập",
+          "tu": 1,
+          "bai": [
+            "给 (gěi) — cho, tặng",
+            "一本书 (yì běn shū) — một cuốn sách",
+            "一支笔 (yì zhī bǐ) — một cây bút",
+            "一个本子 (yí gè běnzi) — một cuốn sổ",
+            "巧克力蛋糕 (qiǎokèlì dàngāo) — bánh sô-cô-la"
+          ]
+        },
+        "aliases": {
+          "Cả lớp": {
+            "r": "HNL",
+            "n": "Cả lớp"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-bua-trua-o-quan.txt",
+    "title": "Ly trà sữa của ai?",
+    "scenes": [
+      {
+        "id": "tra-sua-1",
+        "on": "Trọng tâm: chủ đề 17, 19 và 21–26",
+        "vai": {
+          "V": "Nhân viên",
+          "N": "Lan",
+          "L": "Emma"
+        },
+        "hinh": {
+          "V": "kbV",
+          "N": "kbN",
+          "L": "kbL"
+        }
+      },
+      {
+        "id": "tra-sua-2",
+        "on": "Trọng tâm: chủ đề 17, 19 và 21–26",
+        "vai": {
+          "N": "Lan",
+          "V": "Nhân viên",
+          "L": "Emma"
+        },
+        "hinh": {
+          "N": "kbN",
+          "V": "kbV",
+          "L": "kbL"
+        }
+      },
+      {
+        "id": "tra-sua-3",
+        "on": "Trọng tâm: chủ đề 17, 19 và 21–26",
+        "vai": {
+          "L": "Emma",
+          "V": "Nhân viên",
+          "N": "Lan"
+        },
+        "hinh": {
+          "L": "kbL",
+          "V": "kbV",
+          "N": "kbN"
+        },
+        "ket": {
+          "ten": "Luyện đổi vai",
+          "bai": [
+            "Lần này cả hai bạn đều gọi trà sữa, không gọi nước khoáng. Giữ nguyên món ăn và giá tiền. Nếu đưa 50 tệ thì được trả lại bao nhiêu?"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-cho-do-cu.txt",
+    "title": "600 tệ mua được những gì?",
+    "scenes": [
+      {
+        "id": "cho-do-cu-1",
+        "on": "Trọng tâm: chủ đề 18, 22–26 và 28",
+        "vai": {
+          "T": "Martin",
+          "N": "Lan",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "T": "kbT",
+          "N": "kbN",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "cho-do-cu-2",
+        "on": "Trọng tâm: chủ đề 18, 22–26 và 28",
+        "vai": {
+          "N": "Lan",
+          "T": "Martin"
+        },
+        "hinh": {
+          "N": "kbN",
+          "T": "kbT"
+        }
+      },
+      {
+        "id": "cho-do-cu-3",
+        "on": "Trọng tâm: chủ đề 18, 22–26 và 28",
+        "vai": {
+          "N": "Lan",
+          "H": "Tuấn",
+          "T": "Martin"
+        },
+        "hinh": {
+          "N": "kbN",
+          "H": "kbH",
+          "T": "kbT"
+        },
+        "ket": {
+          "ten": "Luyện đổi vai",
+          "bai": [
+            "Người bán đồng ý bán máy tính với giá 540 tệ. Bạn vẫn mua cuốn sách và hai cây bút. Với 600 tệ, bạn mua được tổng cộng mấy quyển vở?"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-hen-danh-cau-long.txt",
+    "title": "Sáu giờ sáng hay sáu giờ tối?",
+    "scenes": [
+      {
+        "id": "cau-long-1",
+        "on": "Trọng tâm: chủ đề 17–19, 26 và 28",
+        "vai": {
+          "H": "Tuấn",
+          "N": "Lan",
+          "K": "Mark"
+        },
+        "hinh": {
+          "H": "kbH",
+          "N": "kbN",
+          "K": "kbK"
+        }
+      },
+      {
+        "id": "cau-long-2",
+        "on": "Trọng tâm: chủ đề 17–19, 26 và 28",
+        "vai": {
+          "N": "Lan",
+          "K": "Mark",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "N": "kbN",
+          "K": "kbK",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "cau-long-3",
+        "on": "Trọng tâm: chủ đề 17–19, 26 và 28",
+        "vai": {
+          "N": "Lan",
+          "K": "Mark",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "N": "kbN",
+          "K": "kbK",
+          "H": "kbH"
+        },
+        "ket": {
+          "ten": "Luyện đổi vai",
+          "bai": [
+            "Một bạn chỉ rảnh buổi sáng, một bạn phải đi học lúc 10 giờ. Hãy chọn giờ chơi, địa điểm và giờ gọi điện cho nhau."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-sinh-nhat-qua-dien-thoai.txt",
+    "title": "Sinh nhật qua điện thoại",
+    "scenes": [
+      {
+        "id": "sn-lily-1",
+        "on": "Trọng tâm: chủ đề 17–21, 24 và 26–29",
+        "vai": {
+          "N": "Lan",
+          "I": "Lily"
+        },
+        "hinh": {
+          "N": "kbN",
+          "I": "kbI"
+        }
+      },
+      {
+        "id": "sn-lily-2",
+        "on": "Trọng tâm: chủ đề 17–21, 24 và 26–29",
+        "vai": {
+          "N": "Lan",
+          "I": "Lily",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "N": "kbN",
+          "I": "kbI",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "sn-lily-3",
+        "on": "Trọng tâm: chủ đề 17–21, 24 và 26–29",
+        "vai": {
+          "I": "Lily",
+          "N": "Lan",
+          "Y": "Cô Mỹ Linh",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "I": "kbI",
+          "N": "kbN",
+          "Y": "kbY",
+          "H": "kbH"
+        },
+        "ket": {
+          "ten": "Luyện đổi vai",
+          "bai": [
+            "Đổi trái cây thành xoài và cam. Một bạn thích xoài, người thân thích cam. Hỏi xem nên mua loại nào, mua bao nhiêu và mấy giờ sẽ gọi lại."
+          ]
+        },
+        "aliases": {
+          "Tuấn và các bạn": {
+            "r": "H",
+            "n": "Tuấn và các bạn"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-mua-hai-ao-thun.txt",
+    "title": "Hai chiếc áo thun giá bao nhiêu?",
+    "scenes": [
+      {
+        "id": "ao-thun-1",
+        "on": "Trọng tâm: chủ đề 22–24, 30 và 31",
+        "vai": {
+          "B": "Người bán",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "B": "kbB_mom",
+          "H": "kbH"
+        }
+      },
+      {
+        "id": "ao-thun-2",
+        "on": "Trọng tâm: chủ đề 22–24, 30 và 31",
+        "vai": {
+          "B": "Người bán",
+          "H": "Tuấn"
+        },
+        "hinh": {
+          "B": "kbB_mom",
+          "H": "kbH"
+        },
+        "ket": {
+          "ten": "Luyện đổi vai",
+          "bai": [
+            "Đổi sang một chiếc màu đỏ và một chiếc màu trắng. Người bán báo giá 45 tệ một chiếc. Hãy trả giá cho cả hai và tính tiền thừa nếu khách đưa 100 tệ."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-chon-vay-di-sinh-nhat.txt",
+    "title": "Váy liền hay áo sơ mi và chân váy?",
+    "scenes": [
+      {
+        "id": "vay-lien-1",
+        "on": "Trọng tâm: chủ đề 22–24, 26, 30 và 31",
+        "vai": {
+          "L": "Emma",
+          "N": "Lan",
+          "B": "Người bán"
+        },
+        "hinh": {
+          "L": "kbL",
+          "N": "kbN",
+          "B": "kbB_mom"
+        }
+      },
+      {
+        "id": "vay-lien-2",
+        "on": "Trọng tâm: chủ đề 22–24, 26, 30 và 31",
+        "vai": {
+          "L": "Emma",
+          "N": "Lan",
+          "B": "Người bán"
+        },
+        "hinh": {
+          "L": "kbL",
+          "N": "kbN",
+          "B": "kbB_mom"
+        }
+      },
+      {
+        "id": "vay-lien-3",
+        "on": "Trọng tâm: chủ đề 22–24, 26, 30 và 31",
+        "vai": {
+          "N": "Lan",
+          "B": "Người bán"
+        },
+        "hinh": {
+          "N": "kbN",
+          "B": "kbB_mom"
+        },
+        "ket": {
+          "ten": "Luyện đổi vai",
+          "bai": [
+            "Lần này người bán đồng ý bán váy liền với giá 420.000 đồng nhưng giữ nguyên giá áo và chân váy. Hãy hỏi lại giá, chọn đồ và nói cách thanh toán."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "file": "hoi-thoai-hsk1-mua-do-di-bac-kinh.txt",
+    "title": "300 tệ có đủ mua cả ba món?",
+    "scenes": [
+      {
+        "id": "bac-kinh-1",
+        "on": "Trọng tâm: chủ đề 22–24, 26, 30 và 31",
+        "vai": {
+          "N": "Lan",
+          "K": "Mark",
+          "Y": "Cô Mỹ Linh"
+        },
+        "hinh": {
+          "N": "kbN",
+          "K": "kbK",
+          "Y": "kbY"
+        }
+      },
+      {
+        "id": "bac-kinh-2",
+        "on": "Trọng tâm: chủ đề 22–24, 26, 30 và 31",
+        "vai": {
+          "N": "Lan",
+          "Y": "Cô Mỹ Linh",
+          "K": "Mark"
+        },
+        "hinh": {
+          "N": "kbN",
+          "Y": "kbY",
+          "K": "kbK"
+        }
+      },
+      {
+        "id": "bac-kinh-3",
+        "on": "Trọng tâm: chủ đề 22–24, 26, 30 và 31",
+        "vai": {
+          "N": "Lan",
+          "K": "Mark",
+          "Y": "Cô Mỹ Linh"
+        },
+        "hinh": {
+          "N": "kbN",
+          "K": "kbK",
+          "Y": "kbY"
+        },
+        "ket": {
+          "ten": "Luyện đổi vai",
+          "bai": [
+            "Mark có 350 tệ và vẫn thích áo khoác nâu. Giữ nguyên giá áo len và quần jean. Hãy mặc cả riêng chiếc áo khoác để mua đủ cả ba món."
+          ]
+        }
+      }
+    ]
+  }
+]

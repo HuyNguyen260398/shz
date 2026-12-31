@@ -19,7 +19,11 @@ Thẻ từ vựng và âm tiết trong phần Pinyin dùng giọng ghi âm ngư�
 
 | Đường dẫn | Nội dung |
 | --- | --- |
-| `hsk1/index.html` | Trang luyện từ vựng, hội thoại, pinyin và bài nghe, mở được cả khi không có mạng (giữ cùng chỗ với thư mục `am/`, `nghe/` và `tu/`) |
+| `hsk1/index.html` | Trang luyện từ vựng, hội thoại, pinyin và bài nghe, mở được cả khi không có mạng nếu giữ nguyên thư mục `hsk1/` |
+| `hsk1/css/`, `hsk1/js/` | Giao diện, khởi tạo trang và mã cho từng phần học |
+| `hsk1/images/` | SVG của từng thẻ, nhân vật hội thoại và cảnh bài nghe |
+| `source/hsk1/` | Ví dụ, cách phát âm, tên vai, thứ tự kịch bản và bài tập cuối cảnh |
+| `hsk1/data/` | Dữ liệu dùng khi mở trang web hoặc học ngoại tuyến |
 | `hsk1/am/` | File âm thanh cho phần Pinyin |
 | `hsk1/nghe/` | 39 file âm thanh cho phần Bài nghe, tên file là số bài học và thứ tự |
 | `hsk1/tu/` | File âm thanh cho thẻ từ vựng, nguồn ghi trong `NGUON.md` |
@@ -34,12 +38,31 @@ Thẻ từ vựng và âm tiết trong phần Pinyin dùng giọng ghi âm ngư�
 
 Mỗi câu trong các file hội thoại có ba dòng: chữ Hán, pinyin và nghĩa tiếng Việt.
 
-## Cập nhật bản trên máy
+## Cập nhật bài học
 
-Repo này là bản chính. Trong thư mục `shz` trên máy:
+1. Sửa `hsk1/tu-vung.txt` theo mẫu `chữ Hán - pinyin - từ loại - nghĩa`. Mỗi chủ đề có một dòng tiêu đề đánh số liên tiếp. Chữ Hán là khóa nối với hình, ví dụ và bản thu.
+2. Sửa `hsk1/hoi-thoai.txt` theo các mục `Hội thoại 1`, `Hội thoại 2`… Mỗi lượt gồm ba dòng (vai và chữ Hán, pinyin, bản dịch), cách lượt kế tiếp một dòng trống. Dùng `／` giữa các cách nói và ` / ` giữa các bản phiên âm, bản dịch tương ứng.
+3. Với kịch bản tự tạo, sửa lời thoại trong 15 tệp được liệt kê ở `source/hsk1/kich-ban.json`. Khi thêm cảnh hoặc vai, bổ sung cấu hình tương ứng trong tệp này. Giữ nguyên mã cảnh và thứ tự khi có thể để bảo toàn tiến độ học.
+4. Đẩy thay đổi lên `main`. [GitHub Actions](https://github.com/HuyNguyen260398/shz/actions/workflows/pages.yml) tạo lại dữ liệu, chạy kiểm thử rồi xuất bản lên GitHub Pages. Pull request chỉ chạy kiểm tra. Nếu bản dựng lỗi, trang đang hoạt động vẫn giữ phiên bản trước.
 
-- Lấy bản mới nhất: `git pull`
-- Đưa file bạn vừa sửa lên: `git add -A`, `git commit -m "Nội dung vừa sửa"`, rồi `git push`
+### Hình, ví dụ và giọng đọc
+
+Ví dụ với từ 跑步, bạn sửa hình ở `hsk1/images/tu-vung/跑步.svg` và câu mẫu trong `source/hsk1/vi-du.json` dưới khóa `跑步`. Các trường `z`, `py`, `v` lần lượt chứa câu tiếng Trung, pinyin và nghĩa. Từ mới chưa có tranh sẽ hiện chữ Hán thay hình. Câu ví dụ cần được bổ sung riêng. Trang chỉ hiện nút nghe trên thẻ khi có bản thu trong `hsk1/tu/`.
+
+Tên bài và vai của hội thoại gốc nằm trong `source/hsk1/vai.json`. Các cách đọc đặc biệt của số điện thoại, số tiền và một số cách ghi pinyin nằm trong `source/hsk1/phat-am.json`. Dữ liệu gốc cho hai tab còn lại nằm ở `hsk1/data/pinyin.json` và `hsk1/data/bai-nghe.json`.
+
+### Xem trước trên máy
+
+Chạy từ thư mục gốc với Python 3.9 trở lên. Không cần cài thêm thư viện.
+
+```sh
+python3 scripts/build.py
+python3 -B -m unittest discover -s scripts
+```
+
+Mở `hsk1/index.html` trực tiếp để học ngoại tuyến. Để thử như trên Pages, chạy `python3 -m http.server 8000 --bind 127.0.0.1` và mở [trang trên máy](http://127.0.0.1:8000/hsk1/).
+
+Các tệp `hsk1/data/tu-vung.json`, `hoi-thoai.json`, `hinh.js` và `offline.js` do lệnh build tạo ra. Trang trên web tải JSON, còn khi mở từ ổ đĩa trang dùng `offline.js`. Cả hai dùng chung `hinh.js` để giữ đúng phông chữ trong tranh SVG. Khi chỉnh TXT hoặc SVG, chạy lại lệnh build để cập nhật bản trên máy. Có thể dùng `python3 scripts/build.py --check` để kiểm tra bản đã tạo còn khớp với nguồn hay không.
 
 Repo công khai, nên đừng thêm tên thật, số điện thoại hay thông tin riêng vào file.
 

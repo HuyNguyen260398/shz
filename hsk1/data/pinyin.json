@@ -1,0 +1,1541 @@
+{
+  "TM": [
+    [
+      "Môi",
+      [
+        [
+          "b",
+          "bo",
+          "Gần như “p” trong “đèn pin”. Không bật hơi."
+        ],
+        [
+          "p",
+          "po",
+          "Giống b nhưng bật hơi mạnh. Đặt tay trước miệng sẽ thấy luồng hơi."
+        ],
+        [
+          "m",
+          "mo",
+          "Như “m” tiếng Việt."
+        ],
+        [
+          "f",
+          "fo",
+          "Như “ph” tiếng Việt."
+        ]
+      ]
+    ],
+    [
+      "Đầu lưỡi",
+      [
+        [
+          "d",
+          "de",
+          "Gần như “t” tiếng Việt. Không bật hơi, không đọc thành “đ”."
+        ],
+        [
+          "t",
+          "te",
+          "Gần như “th” tiếng Việt, bật hơi mạnh."
+        ],
+        [
+          "n",
+          "ne",
+          "Như “n” tiếng Việt."
+        ],
+        [
+          "l",
+          "le",
+          "Như “l” tiếng Việt."
+        ]
+      ]
+    ],
+    [
+      "Cuống lưỡi",
+      [
+        [
+          "g",
+          "ge",
+          "Như “c” trong “cô”. Không bật hơi."
+        ],
+        [
+          "k",
+          "ke",
+          "Giống g nhưng bật hơi mạnh. Không đọc thành “kh”."
+        ],
+        [
+          "h",
+          "he",
+          "Nằm giữa “h” và “kh”, hơi cọ nhẹ ở cuống lưỡi."
+        ]
+      ]
+    ],
+    [
+      "Mặt lưỡi",
+      [
+        [
+          "j",
+          "ji",
+          "Gần như “ch” trong “chi”, môi dẹt. Không bật hơi."
+        ],
+        [
+          "q",
+          "qi",
+          "Giống j nhưng bật hơi mạnh."
+        ],
+        [
+          "x",
+          "xi",
+          "Gần như “x” trong “xi”, mặt lưỡi nâng lên, môi dẹt."
+        ]
+      ]
+    ],
+    [
+      "Uốn lưỡi",
+      [
+        [
+          "zh",
+          "zhi",
+          "Gần như “tr” đọc uốn lưỡi. Không bật hơi."
+        ],
+        [
+          "ch",
+          "chi",
+          "Giống zh nhưng bật hơi mạnh."
+        ],
+        [
+          "sh",
+          "shi",
+          "Như “s” đọc uốn lưỡi, trong “sa”."
+        ],
+        [
+          "r",
+          "ri",
+          "Uốn lưỡi như sh nhưng rung dây thanh. Không rung đầu lưỡi."
+        ]
+      ]
+    ],
+    [
+      "Đầu lưỡi thẳng",
+      [
+        [
+          "z",
+          "zi",
+          "Đầu lưỡi chạm sau răng trên rồi bật ra, gần như “ch” rất thẳng lưỡi. Không bật hơi."
+        ],
+        [
+          "c",
+          "ci",
+          "Giống z nhưng bật hơi mạnh. Không đọc thành “c”."
+        ],
+        [
+          "s",
+          "si",
+          "Như “x” trong “xa”, đầu lưỡi thẳng."
+        ]
+      ]
+    ]
+  ],
+  "CAP": [
+    [
+      "b",
+      "p"
+    ],
+    [
+      "d",
+      "t"
+    ],
+    [
+      "g",
+      "k"
+    ],
+    [
+      "j",
+      "q"
+    ],
+    [
+      "zh",
+      "ch"
+    ],
+    [
+      "z",
+      "c"
+    ]
+  ],
+  "VM": [
+    [
+      "Vận mẫu đơn",
+      [
+        [
+          "a",
+          "a",
+          "a",
+          "Như “a”, mở rộng miệng."
+        ],
+        [
+          "o",
+          "o",
+          "o",
+          "Gần như “ô”, môi tròn."
+        ],
+        [
+          "e",
+          "e",
+          "e",
+          "Gần như “ơ” hoặc “ưa”, môi không tròn. Không đọc thành “e”."
+        ],
+        [
+          "i",
+          "yi",
+          "yi",
+          "Như “i”. Sau zh, ch, sh, r, z, c, s thì đọc gần như “ư”."
+        ],
+        [
+          "u",
+          "wu",
+          "wu",
+          "Như “u”, môi tròn và chụm."
+        ],
+        [
+          "ü",
+          "yu",
+          "yu",
+          "Giữ lưỡi như đọc “i”, môi chụm tròn như đọc “u”. Gần như “uy” đọc liền một hơi."
+        ],
+        [
+          "er",
+          "er",
+          "er",
+          "Đọc “ơ” rồi cong đầu lưỡi lên."
+        ]
+      ]
+    ],
+    [
+      "Vận mẫu kép",
+      [
+        [
+          "ai",
+          "ai",
+          "ai",
+          "Như “ai”."
+        ],
+        [
+          "ei",
+          "ei",
+          "ei",
+          "Như “ây”."
+        ],
+        [
+          "ao",
+          "ao",
+          "ao",
+          "Như “ao”."
+        ],
+        [
+          "ou",
+          "ou",
+          "ou",
+          "Như “âu”."
+        ],
+        [
+          "ia",
+          "ya",
+          "ya",
+          "Như “i-a” đọc liền."
+        ],
+        [
+          "ie",
+          "ye",
+          "ye",
+          "Như “i-ê” đọc liền."
+        ],
+        [
+          "ua",
+          "wa",
+          "wa",
+          "Như “oa”."
+        ],
+        [
+          "uo",
+          "wo",
+          "wo",
+          "Như “ua” trong “mua”, kết thúc gần “ô”."
+        ],
+        [
+          "üe",
+          "yue",
+          "yue",
+          "Đọc ü rồi chuyển nhanh sang “ê”."
+        ],
+        [
+          "iao",
+          "yao",
+          "yao",
+          "Như “i-ao” đọc liền."
+        ],
+        [
+          "iou",
+          "you",
+          "you",
+          "Như “i-âu” đọc liền. Sau thanh mẫu viết gọn là iu."
+        ],
+        [
+          "uai",
+          "wai",
+          "wai",
+          "Như “oai”."
+        ],
+        [
+          "uei",
+          "wei",
+          "wei",
+          "Như “uây”. Sau thanh mẫu viết gọn là ui."
+        ]
+      ]
+    ],
+    [
+      "Vận mẫu mũi, kết thúc bằng n",
+      [
+        [
+          "an",
+          "an",
+          "an",
+          "Như “an”."
+        ],
+        [
+          "en",
+          "en",
+          "en",
+          "Như “ân”."
+        ],
+        [
+          "in",
+          "yin",
+          "yin",
+          "Như “in”."
+        ],
+        [
+          "ün",
+          "yun",
+          "yun",
+          "Đọc ü rồi khép lại bằng “n”."
+        ],
+        [
+          "ian",
+          "yan",
+          "yan",
+          "Như “i-en” đọc liền. Chữ a ở đây đọc gần như “e”."
+        ],
+        [
+          "uan",
+          "wan",
+          "wan",
+          "Như “oan”."
+        ],
+        [
+          "üan",
+          "yuan",
+          "yuan",
+          "Đọc ü rồi chuyển sang “en”."
+        ],
+        [
+          "uen",
+          "wen",
+          "wen",
+          "Như “uân”. Sau thanh mẫu viết gọn là un."
+        ]
+      ]
+    ],
+    [
+      "Vận mẫu mũi, kết thúc bằng ng",
+      [
+        [
+          "ang",
+          "ang",
+          "ang",
+          "Như “ang”."
+        ],
+        [
+          "eng",
+          "eng",
+          "eng",
+          "Như “âng”."
+        ],
+        [
+          "ing",
+          "ying",
+          "ying",
+          "Như “inh”, nhưng kết thúc ở cuống lưỡi."
+        ],
+        [
+          "ong",
+          "dong",
+          "",
+          "Như “ung”. Luôn đi cùng thanh mẫu, ở đây nghe trong dōng."
+        ],
+        [
+          "iang",
+          "yang",
+          "yang",
+          "Như “i-ang” đọc liền."
+        ],
+        [
+          "iong",
+          "yong",
+          "yong",
+          "Như “i-ung” đọc liền."
+        ],
+        [
+          "uang",
+          "wang",
+          "wang",
+          "Như “oang”."
+        ],
+        [
+          "ueng",
+          "weng",
+          "weng",
+          "Như “u-âng” đọc liền. Chỉ dùng khi đứng một mình."
+        ]
+      ]
+    ]
+  ],
+  "TT": [
+    [
+      "Thanh 1",
+      "Cao và đều",
+      "Giữ giọng cao, ngang và kéo dài. Cao hơn thanh ngang tiếng Việt.",
+      "55",
+      "妈",
+      "mẹ"
+    ],
+    [
+      "Thanh 2",
+      "Đi lên",
+      "Từ giữa đi lên cao như khi hỏi lại “Hả?”. Gần với thanh sắc.",
+      "35",
+      "麻",
+      "cây gai, tê"
+    ],
+    [
+      "Thanh 3",
+      "Xuống thấp rồi lên",
+      "Hạ thật thấp rồi hơi nhấc lên. Gần với thanh hỏi.",
+      "214",
+      "马",
+      "ngựa"
+    ],
+    [
+      "Thanh 4",
+      "Đi xuống mạnh",
+      "Từ cao rơi nhanh xuống thấp, dứt khoát như ra lệnh. Không giống hẳn thanh nào của tiếng Việt.",
+      "51",
+      "骂",
+      "mắng"
+    ]
+  ],
+  "TU": [
+    "ma",
+    "ba",
+    "da",
+    "tang",
+    "shi",
+    "yu",
+    "mai",
+    "jiao",
+    "wen",
+    "qing"
+  ],
+  "QT": [
+    [
+      "Biến điệu",
+      [
+        [
+          "Hai thanh 3 đi liền nhau",
+          "Âm trước đọc thành thanh 2. Khi viết pinyin vẫn ghi thanh 3.",
+          [
+            [
+              "你好",
+              "nǐ hǎo",
+              "ní hǎo",
+              "xin chào"
+            ],
+            [
+              "很好",
+              "hěn hǎo",
+              "hén hǎo",
+              "rất tốt"
+            ],
+            [
+              "可以",
+              "kěyǐ",
+              "kéyǐ",
+              "có thể"
+            ]
+          ]
+        ],
+        [
+          "Thanh 3 đứng trước thanh 1, 2, 4",
+          "Chỉ đọc nửa đầu: hạ xuống thấp, không nhấc lên.",
+          [
+            [
+              "老师",
+              "lǎoshī",
+              "",
+              "giáo viên"
+            ],
+            [
+              "旅游",
+              "lǚyóu",
+              "",
+              "du lịch"
+            ],
+            [
+              "可爱",
+              "kě’ài",
+              "",
+              "đáng yêu"
+            ]
+          ]
+        ],
+        [
+          "一 (yī)",
+          "Đứng một mình hoặc trong dãy số đọc yī. Trước thanh 4 đọc yí. Trước thanh 1, 2, 3 đọc yì.",
+          [
+            [
+              "一样",
+              "yīyàng",
+              "yíyàng",
+              "giống nhau"
+            ],
+            [
+              "一般",
+              "yībān",
+              "yìbān",
+              "bình thường"
+            ],
+            [
+              "一起",
+              "yīqǐ",
+              "yìqǐ",
+              "cùng nhau"
+            ]
+          ]
+        ],
+        [
+          "不 (bù)",
+          "Bình thường đọc bù. Trước một thanh 4 khác thì đọc bú.",
+          [
+            [
+              "不是",
+              "bù shì",
+              "bú shì",
+              "không phải"
+            ],
+            [
+              "不对",
+              "bù duì",
+              "bú duì",
+              "không đúng"
+            ],
+            [
+              "不用",
+              "bù yòng",
+              "bú yòng",
+              "không cần"
+            ]
+          ]
+        ],
+        [
+          "Thanh nhẹ",
+          "Đọc ngắn và nhẹ, không ghi dấu. Thường gặp ở âm tiết thứ hai của từ.",
+          [
+            [
+              "妈妈",
+              "māma",
+              "",
+              "mẹ"
+            ],
+            [
+              "朋友",
+              "péngyou",
+              "",
+              "bạn bè"
+            ],
+            [
+              "谢谢",
+              "xièxie",
+              "",
+              "cảm ơn"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Cách viết",
+      [
+        [
+          "i, u, ü khi không có thanh mẫu",
+          "Đổi thành y, w, yu: i → yi, ia → ya, u → wu, uo → wo, ü → yu, üe → yue.",
+          [
+            [
+              "衣服",
+              "yīfu",
+              "",
+              "quần áo"
+            ],
+            [
+              "五",
+              "wǔ",
+              "",
+              "số năm"
+            ],
+            [
+              "月亮",
+              "yuèliang",
+              "",
+              "mặt trăng"
+            ]
+          ]
+        ],
+        [
+          "ü sau j, q, x, y",
+          "Bỏ hai chấm, nhưng vẫn đọc là ü. Sau n và l thì giữ nguyên hai chấm.",
+          [
+            [
+              "去",
+              "qù",
+              "qǜ",
+              "đi"
+            ],
+            [
+              "学习",
+              "xuéxí",
+              "",
+              "học tập"
+            ],
+            [
+              "绿",
+              "lǜ",
+              "",
+              "xanh lá"
+            ]
+          ]
+        ],
+        [
+          "iou, uei, uen viết gọn",
+          "Sau thanh mẫu viết thành iu, ui, un.",
+          [
+            [
+              "六",
+              "liù",
+              "l + iòu",
+              "số sáu"
+            ],
+            [
+              "对",
+              "duì",
+              "d + uèi",
+              "đúng"
+            ],
+            [
+              "春天",
+              "chūntiān",
+              "ch + uēn",
+              "mùa xuân"
+            ]
+          ]
+        ],
+        [
+          "Dấu cách âm (’)",
+          "Âm tiết sau bắt đầu bằng a, o, e thì thêm dấu ’ để khỏi đọc nhầm.",
+          [
+            [
+              "女儿",
+              "nǚ’ér",
+              "",
+              "con gái"
+            ],
+            [
+              "可爱",
+              "kě’ài",
+              "",
+              "đáng yêu"
+            ],
+            [
+              "西安",
+              "Xī’ān",
+              "",
+              "Tây An (xiān là một âm khác)"
+            ]
+          ]
+        ],
+        [
+          "Vần cuốn lưỡi (儿)",
+          "Thêm r vào cuối âm tiết và cuốn lưỡi lên, không đọc thành một âm riêng.",
+          [
+            [
+              "哪儿",
+              "nǎr",
+              "",
+              "ở đâu"
+            ],
+            [
+              "玩儿",
+              "wánr",
+              "",
+              "chơi"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Đặt dấu thanh",
+      [
+        [
+          "Thứ tự ưu tiên",
+          "Có a thì đặt trên a. Không có a thì đặt trên o hoặc e.",
+          [
+            [
+              "好",
+              "hǎo",
+              "",
+              "tốt"
+            ],
+            [
+              "谢谢",
+              "xièxie",
+              "",
+              "cảm ơn"
+            ],
+            [
+              "朋友",
+              "péngyou",
+              "",
+              "bạn bè"
+            ]
+          ]
+        ],
+        [
+          "iu và ui",
+          "Đặt dấu trên chữ đứng sau.",
+          [
+            [
+              "六",
+              "liù",
+              "",
+              "số sáu"
+            ],
+            [
+              "水",
+              "shuǐ",
+              "",
+              "nước"
+            ],
+            [
+              "酒",
+              "jiǔ",
+              "",
+              "rượu"
+            ]
+          ]
+        ],
+        [
+          "Dấu trên chữ i",
+          "Khi có dấu thanh thì bỏ dấu chấm của i.",
+          [
+            [
+              "你",
+              "nǐ",
+              "",
+              "bạn"
+            ],
+            [
+              "十",
+              "shí",
+              "",
+              "số mười"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "TMTT": [
+    [
+      "b",
+      "p"
+    ],
+    [
+      "d",
+      "t"
+    ],
+    [
+      "g",
+      "k"
+    ],
+    [
+      "j",
+      "q"
+    ],
+    [
+      "zh",
+      "z"
+    ],
+    [
+      "ch",
+      "c"
+    ],
+    [
+      "sh",
+      "s"
+    ],
+    [
+      "zh",
+      "ch"
+    ],
+    [
+      "q",
+      "ch"
+    ],
+    [
+      "x",
+      "sh"
+    ]
+  ],
+  "audio": {
+    "syllables": [
+      "a",
+      "ai",
+      "an",
+      "ang",
+      "ao",
+      "ba",
+      "bai",
+      "ban",
+      "bang",
+      "bao",
+      "bei",
+      "ben",
+      "beng",
+      "bi",
+      "bian",
+      "biao",
+      "bie",
+      "bin",
+      "bing",
+      "bo",
+      "bu",
+      "ca",
+      "cai",
+      "can",
+      "cang",
+      "cao",
+      "ce",
+      "cen",
+      "ceng",
+      "cha",
+      "chai",
+      "chan",
+      "chang",
+      "chao",
+      "che",
+      "chen",
+      "cheng",
+      "chi",
+      "chong",
+      "chou",
+      "chu",
+      "chuai",
+      "chuan",
+      "chuang",
+      "chui",
+      "chun",
+      "chuo",
+      "ci",
+      "cong",
+      "cou",
+      "cu",
+      "cuan",
+      "cui",
+      "cun",
+      "cuo",
+      "da",
+      "dai",
+      "dan",
+      "dang",
+      "dao",
+      "de",
+      "dei",
+      "den",
+      "deng",
+      "di",
+      "dia",
+      "dian",
+      "diao",
+      "die",
+      "ding",
+      "diu",
+      "dong",
+      "dou",
+      "du",
+      "duan",
+      "dui",
+      "dun",
+      "duo",
+      "e",
+      "ei",
+      "en",
+      "eng",
+      "er",
+      "fa",
+      "fan",
+      "fang",
+      "fei",
+      "fen",
+      "feng",
+      "fo",
+      "fou",
+      "fu",
+      "ga",
+      "gai",
+      "gan",
+      "gang",
+      "gao",
+      "ge",
+      "gei",
+      "gen",
+      "geng",
+      "gong",
+      "gou",
+      "gu",
+      "gua",
+      "guai",
+      "guan",
+      "guang",
+      "gui",
+      "gun",
+      "guo",
+      "ha",
+      "hai",
+      "han",
+      "hang",
+      "hao",
+      "he",
+      "hei",
+      "hen",
+      "heng",
+      "hong",
+      "hou",
+      "hu",
+      "hua",
+      "huai",
+      "huan",
+      "huang",
+      "hui",
+      "hun",
+      "huo",
+      "ji",
+      "jia",
+      "jian",
+      "jiang",
+      "jiao",
+      "jie",
+      "jin",
+      "jing",
+      "jiong",
+      "jiu",
+      "ju",
+      "juan",
+      "jue",
+      "jun",
+      "ka",
+      "kai",
+      "kan",
+      "kang",
+      "kao",
+      "ke",
+      "kei",
+      "ken",
+      "keng",
+      "kong",
+      "kou",
+      "ku",
+      "kua",
+      "kuai",
+      "kuan",
+      "kuang",
+      "kui",
+      "kun",
+      "kuo",
+      "la",
+      "lai",
+      "lan",
+      "lang",
+      "lao",
+      "le",
+      "lei",
+      "leng",
+      "li",
+      "lia",
+      "lian",
+      "liang",
+      "liao",
+      "lie",
+      "lin",
+      "ling",
+      "liu",
+      "long",
+      "lou",
+      "lu",
+      "luan",
+      "lun",
+      "luo",
+      "lv",
+      "lve",
+      "ma",
+      "mai",
+      "man",
+      "mang",
+      "mao",
+      "me",
+      "mei",
+      "men",
+      "meng",
+      "mi",
+      "mian",
+      "miao",
+      "mie",
+      "min",
+      "ming",
+      "miu",
+      "mo",
+      "mou",
+      "mu",
+      "na",
+      "nai",
+      "nan",
+      "nang",
+      "nao",
+      "ne",
+      "nei",
+      "nen",
+      "neng",
+      "ni",
+      "nian",
+      "niang",
+      "niao",
+      "nie",
+      "nin",
+      "ning",
+      "niu",
+      "nong",
+      "nou",
+      "nu",
+      "nuan",
+      "nuo",
+      "nv",
+      "nve",
+      "o",
+      "ou",
+      "pa",
+      "pai",
+      "pan",
+      "pang",
+      "pao",
+      "pei",
+      "pen",
+      "peng",
+      "pi",
+      "pian",
+      "piao",
+      "pie",
+      "pin",
+      "ping",
+      "po",
+      "pou",
+      "pu",
+      "qi",
+      "qia",
+      "qian",
+      "qiang",
+      "qiao",
+      "qie",
+      "qin",
+      "qing",
+      "qiong",
+      "qiu",
+      "qu",
+      "quan",
+      "que",
+      "qun",
+      "ran",
+      "rang",
+      "rao",
+      "re",
+      "ren",
+      "reng",
+      "ri",
+      "rong",
+      "rou",
+      "ru",
+      "ruan",
+      "rui",
+      "run",
+      "ruo",
+      "sa",
+      "sai",
+      "san",
+      "sang",
+      "sao",
+      "se",
+      "sen",
+      "seng",
+      "sha",
+      "shai",
+      "shan",
+      "shang",
+      "shao",
+      "she",
+      "shei",
+      "shen",
+      "sheng",
+      "shi",
+      "shou",
+      "shu",
+      "shua",
+      "shuai",
+      "shuan",
+      "shuang",
+      "shui",
+      "shun",
+      "shuo",
+      "si",
+      "song",
+      "sou",
+      "su",
+      "suan",
+      "sui",
+      "sun",
+      "suo",
+      "ta",
+      "tai",
+      "tan",
+      "tang",
+      "tao",
+      "te",
+      "teng",
+      "ti",
+      "tian",
+      "tiao",
+      "tie",
+      "ting",
+      "tong",
+      "tou",
+      "tu",
+      "tuan",
+      "tui",
+      "tun",
+      "tuo",
+      "wa",
+      "wai",
+      "wan",
+      "wang",
+      "wei",
+      "wen",
+      "weng",
+      "wo",
+      "wu",
+      "xi",
+      "xia",
+      "xian",
+      "xiang",
+      "xiao",
+      "xie",
+      "xin",
+      "xing",
+      "xiong",
+      "xiu",
+      "xu",
+      "xuan",
+      "xue",
+      "xun",
+      "ya",
+      "yai",
+      "yan",
+      "yang",
+      "yao",
+      "ye",
+      "yi",
+      "yin",
+      "ying",
+      "yong",
+      "you",
+      "yu",
+      "yuan",
+      "yue",
+      "yun",
+      "za",
+      "zai",
+      "zan",
+      "zang",
+      "zao",
+      "ze",
+      "zei",
+      "zen",
+      "zeng",
+      "zha",
+      "zhai",
+      "zhan",
+      "zhang",
+      "zhao",
+      "zhe",
+      "zhei",
+      "zhen",
+      "zheng",
+      "zhi",
+      "zhong",
+      "zhou",
+      "zhu",
+      "zhua",
+      "zhuai",
+      "zhuan",
+      "zhuang",
+      "zhui",
+      "zhun",
+      "zhuo",
+      "zi",
+      "zong",
+      "zou",
+      "zu",
+      "zuan",
+      "zui",
+      "zun",
+      "zuo"
+    ],
+    "words": [
+      "一",
+      "一共",
+      "一样",
+      "一般",
+      "一起",
+      "七",
+      "万",
+      "三",
+      "上午",
+      "上学",
+      "上班",
+      "上课",
+      "下午",
+      "下课",
+      "不",
+      "不对",
+      "不是",
+      "不用",
+      "专业",
+      "东西",
+      "两",
+      "个",
+      "中午",
+      "九",
+      "也",
+      "书",
+      "书包",
+      "买",
+      "了",
+      "二",
+      "五",
+      "人",
+      "人员",
+      "什么",
+      "今天",
+      "今年",
+      "他",
+      "他们",
+      "付",
+      "们",
+      "件",
+      "会计",
+      "作业",
+      "你",
+      "你们",
+      "便宜",
+      "做",
+      "儿子",
+      "元",
+      "兄弟",
+      "八",
+      "公司",
+      "公斤",
+      "六",
+      "再",
+      "几",
+      "出生",
+      "分",
+      "别的",
+      "刻",
+      "前天",
+      "包子",
+      "医学",
+      "医生",
+      "医院",
+      "十",
+      "千",
+      "午饭",
+      "半",
+      "卖",
+      "历史",
+      "厨师",
+      "去",
+      "去年",
+      "友谊",
+      "口",
+      "叫",
+      "可以",
+      "可爱",
+      "台",
+      "号",
+      "号码",
+      "吃",
+      "同事",
+      "同学",
+      "同屋",
+      "同年",
+      "名字",
+      "后天",
+      "吗",
+      "吧",
+      "听",
+      "呢",
+      "周",
+      "周末",
+      "和",
+      "咖啡",
+      "哥哥",
+      "哪",
+      "哪个",
+      "哪里",
+      "商人",
+      "啤酒",
+      "喉咙",
+      "喜欢",
+      "喝",
+      "四",
+      "回",
+      "国",
+      "在",
+      "地方",
+      "坏",
+      "块",
+      "外国",
+      "外婆",
+      "多少",
+      "大",
+      "大衣",
+      "天",
+      "太",
+      "女",
+      "女儿",
+      "奶奶",
+      "她",
+      "她们",
+      "好",
+      "好吃",
+      "妈妈",
+      "妹妹",
+      "姐姐",
+      "姓",
+      "学",
+      "学习",
+      "学期",
+      "学校",
+      "学生",
+      "孩子",
+      "家",
+      "对",
+      "小",
+      "小心",
+      "属",
+      "岁",
+      "工人",
+      "工作",
+      "工厂",
+      "差",
+      "帅",
+      "常常",
+      "年",
+      "年纪",
+      "建筑",
+      "开口",
+      "弟弟",
+      "很",
+      "律师",
+      "快乐",
+      "怎么",
+      "总是",
+      "您",
+      "想",
+      "感冒",
+      "愿意",
+      "我",
+      "我们",
+      "或者",
+      "打",
+      "找",
+      "支",
+      "支付",
+      "改革",
+      "散步",
+      "斤",
+      "新生",
+      "新鲜",
+      "旅游",
+      "日",
+      "早饭",
+      "时候",
+      "明天",
+      "明年",
+      "星期",
+      "春天",
+      "昨天",
+      "是",
+      "晚上",
+      "晚饭",
+      "普通",
+      "月",
+      "月亮",
+      "有",
+      "朋友",
+      "本",
+      "本子",
+      "条",
+      "来自",
+      "杯",
+      "梨",
+      "棕色",
+      "橘子",
+      "毛",
+      "水",
+      "水果",
+      "汉语",
+      "汽水",
+      "没",
+      "没有",
+      "洗澡",
+      "游泳",
+      "漂亮",
+      "点",
+      "爷爷",
+      "爸爸",
+      "牛",
+      "牛奶",
+      "狗",
+      "猪",
+      "猫",
+      "王",
+      "玩儿",
+      "现在",
+      "现金",
+      "班",
+      "瓶",
+      "甜",
+      "生日",
+      "电脑",
+      "电视",
+      "电话",
+      "男",
+      "瘦",
+      "百",
+      "的",
+      "盒",
+      "盘",
+      "看",
+      "睡觉",
+      "矮",
+      "碗",
+      "祝",
+      "秘书",
+      "空调",
+      "穿",
+      "笔",
+      "第",
+      "米饭",
+      "累",
+      "经济",
+      "经理",
+      "给",
+      "绿",
+      "羊",
+      "美国",
+      "老婆",
+      "老师",
+      "老板",
+      "职员",
+      "聪明",
+      "胖",
+      "英语",
+      "苹果",
+      "茶",
+      "荔枝",
+      "葡萄",
+      "蛇",
+      "蛋糕",
+      "行",
+      "衣服",
+      "衬衫",
+      "袋",
+      "裙子",
+      "裤子",
+      "西瓜",
+      "要",
+      "角",
+      "认识",
+      "语言",
+      "请问",
+      "课",
+      "课文",
+      "谁",
+      "谢谢",
+      "贵",
+      "贵姓",
+      "起床",
+      "足球",
+      "跑步",
+      "跟",
+      "踢",
+      "身体",
+      "过",
+      "还",
+      "还是",
+      "这",
+      "这个",
+      "这里",
+      "那",
+      "那个",
+      "那里",
+      "都",
+      "酒",
+      "钱",
+      "银行",
+      "零",
+      "零钱",
+      "面包",
+      "音乐",
+      "颜色",
+      "食物",
+      "饭馆",
+      "饮料",
+      "饺子",
+      "香蕉",
+      "马",
+      "马克",
+      "高",
+      "高兴",
+      "鸡",
+      "黄色",
+      "龙"
+    ]
+  }
+}
