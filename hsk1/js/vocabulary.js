@@ -149,6 +149,70 @@ function initVocabulary({ topics, cards }) {
     c.id = i;
     c.search = normal([c.w, c.p, c.vi].join('|'));
   });
+  const phone = matchMedia('(max-width: 615px)');
+  function enableSwipe(gallery) {
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    let swipe = null;
+
+    function cancel() {
+      if (swipe) swipe.card.style.transform = '';
+      swipe = null;
+    }
+
+    gallery.addEventListener(
+      'touchstart',
+      (e) => {
+        cancel();
+        if (!phone.matches || e.touches.length !== 1 || e.target.closest('button')) return;
+        const card = e.target.closest('article');
+        if (!card) return;
+        const { clientX, clientY } = e.touches[0];
+        swipe = { card, x: clientX, y: clientY };
+      },
+      { passive: true },
+    );
+
+    gallery.addEventListener(
+      'touchmove',
+      (e) => {
+        if (!swipe) return;
+        if (e.touches.length !== 1) return cancel();
+        const dx = e.touches[0].clientX - swipe.x;
+        const dy = e.touches[0].clientY - swipe.y;
+        if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) return cancel();
+        if (reducedMotion.matches) return;
+        const atEdge = $(dx < 0 ? 'next' : 'prev').disabled;
+        const offset = Math.max(-48, Math.min(48, dx * (atEdge ? 0.1 : 0.45)));
+        swipe.card.style.transform = `translateX(${offset}px)`;
+      },
+      { passive: true },
+    );
+
+    gallery.addEventListener('touchcancel', cancel);
+    gallery.addEventListener('touchend', (e) => {
+      if (!swipe) return;
+      const { card, x, y } = swipe;
+      cancel();
+      if (!phone.matches || !card.isConnected || e.touches.length) return;
+      const dx = e.changedTouches[0].clientX - x;
+      const dy = e.changedTouches[0].clientY - y;
+      if (Math.abs(dx) < 42 || Math.abs(dx) < 1.5 * Math.abs(dy)) return;
+      // Không để cú vuốt kích hoạt thao tác chạm xem đáp án.
+      if (e.cancelable) e.preventDefault();
+      const button = $(dx < 0 ? 'next' : 'prev');
+      if (button.disabled) return;
+      button.click();
+      if (!reducedMotion.matches) {
+        gallery.firstElementChild.animate(
+          [
+            { transform: `translateX(${dx < 0 ? 36 : -36}px)`, opacity: 0.7 },
+            { transform: 'none', opacity: 1 },
+          ],
+          { duration: 160, easing: 'ease-out' },
+        );
+      }
+    });
+  }
   function study() {
     const gallery = $('gallery'),
       topic = $('topic'),
@@ -156,8 +220,7 @@ function initVocabulary({ topics, cards }) {
       num = $('num');
     topics.forEach((name, i) => topic.add(new Option(name, i)));
     $('total').textContent = cards.length + ' thẻ · ' + (topics.length - 1) + ' chủ đề';
-    const room = () =>
-      matchMedia('(max-width:615px)').matches ? 1 : matchMedia('(max-width:900px)').matches ? 2 : 3;
+    const room = () => (phone.matches ? 1 : matchMedia('(max-width:900px)').matches ? 2 : 3);
     let want = 3;
     try {
       want = Number(localStorage.getItem('hsk1N')) || 3;
@@ -220,6 +283,17 @@ function initVocabulary({ topics, cards }) {
         }
       draw();
     }
+    function updateHelp() {
+      if (phone.matches && pageCount > 1) {
+        $('help').textContent =
+          'Vuốt trái hoặc phải để đổi thẻ.' + (quiz ? ' Chạm để xem đáp án.' : '');
+      } else {
+        $('help').textContent = quiz
+          ? 'Đọc chữ Hán rồi chạm vào từng thẻ để kiểm tra.'
+          : 'Bật “Tự kiểm tra” để ẩn nghĩa, pinyin và câu ví dụ.';
+      }
+    }
+    phone.addEventListener('change', updateHelp);
     function draw() {
       am.pause();
       het();
@@ -242,9 +316,7 @@ function initVocabulary({ topics, cards }) {
       num.disabled = !pageCount;
       $('pages').textContent = '/ ' + pageCount;
       $('empty').hidden = !!page.length;
-      $('help').textContent = quiz
-        ? 'Đọc chữ Hán rồi chạm vào từng thẻ để kiểm tra.'
-        : 'Bật “Tự kiểm tra” để ẩn nghĩa, pinyin và câu ví dụ.';
+      updateHelp();
       gallery.classList.toggle('quiz', quiz);
       gallery.innerHTML = page.map(card).join('');
       fit(gallery);
@@ -287,6 +359,7 @@ function initVocabulary({ topics, cards }) {
       start += n;
       draw();
     };
+    enableSwipe(gallery);
     num.onchange = () => {
       start = (Math.trunc(Number(num.value) || 1) - 1) * n;
       draw();

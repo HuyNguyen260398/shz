@@ -490,6 +490,13 @@ mark {
   footer {
     max-width: 380px;
   }
+  #gallery {
+    overflow-x: clip;
+    overflow-clip-margin: 14px;
+  }
+  #gallery article {
+    touch-action: pan-y pinch-zoom;
+  }
   article {
     width: min(100%, max(278px, calc((100svh - 250px) / 1.94)));
   }
