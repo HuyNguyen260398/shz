@@ -22,10 +22,6 @@ header {
   align-items: center;
   gap: 12px;
 }
-#cards-tools {
-  justify-self: end;
-  white-space: nowrap;
-}
 nav,
 .brand,
 .tools {
@@ -98,9 +94,18 @@ article:focus-visible {
 }
 .filter {
   display: grid;
-  grid-template-columns: 1fr 1.2fr auto 140px auto;
-  gap: 14px;
+  grid-template-columns: 1fr 1fr auto auto 134px auto;
+  gap: 10px;
   white-space: nowrap;
+}
+#cards-tools {
+  gap: 6px;
+  color: #102e27;
+}
+#cards-tools button {
+  height: 40px;
+  padding: 0 10px;
+  font-size: 14px;
 }
 .filter select,
 .word-search input {
@@ -110,6 +115,7 @@ article:focus-visible {
   font-size: 14px;
 }
 .filter select {
+  padding: 0 7px;
   text-overflow: ellipsis;
 }
 .word-search {
@@ -450,24 +456,42 @@ mark {
   margin: 60px auto;
   text-align: center;
 }
+@media (min-width: 616px) and (max-width: 1040px) {
+  .count > span {
+    display: none;
+  }
+  .filter {
+    gap: 6px;
+  }
+  nav .count button {
+    min-width: 32px;
+  }
+  .word-search input {
+    padding-right: 5px;
+  }
+  #cards-tools button {
+    padding: 0 7px;
+  }
+  .page {
+    gap: 4px;
+  }
+  #num {
+    width: 34px;
+  }
+  #pages {
+    min-width: 4.25ch;
+  }
+}
 @media (max-width: 900px) {
   .bar {
     grid-template-columns: 1fr auto;
   }
-  .brand {
-    grid-column: 1 / -1;
-  }
   .filter {
-    grid-template-columns: 1fr 1fr auto auto;
-    gap: 10px;
-  }
-  .filter select {
-    padding: 0 7px;
+    grid-template-columns: 1fr 1fr auto auto auto;
   }
   .count button:disabled {
     display: none;
   }
-  .count > span,
   #status {
     position: absolute;
     width: 1px;
@@ -482,6 +506,16 @@ mark {
   main,
   footer {
     max-width: 720px;
+  }
+}
+@media (min-width: 616px) and (max-width: 751px) {
+  .filter {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .filter select,
+  .word-search {
+    flex: 1 1 45%;
   }
 }
 @media (max-width: 615px) {
@@ -504,7 +538,6 @@ mark {
     padding: 13px 0;
   }
   .brand {
-    grid-column: auto;
     gap: 9px;
   }
   .brand svg {
@@ -514,19 +547,15 @@ mark {
   h1 {
     font-size: 18px;
   }
-  .bar {
-    gap: 12px 4px;
-  }
   small {
     font-size: 12px;
   }
-  .tools {
-    gap: 5px;
+  #cards-tools {
+    grid-column: 1 / -1;
+    gap: 8px;
   }
-  .tools button {
-    font-size: 13px;
-    padding: 0 9px;
-    height: 36px;
+  #cards-tools button {
+    flex: 1;
   }
   .count {
     display: none;
@@ -662,7 +691,6 @@ mark {
   color: #075444;
   box-shadow: 0 1px 3px #14362b2e;
 }
-body.talk #cards-tools,
 body.talk > main,
 body.talk > footer {
   display: none;
@@ -1354,7 +1382,6 @@ body.pin #pin {
 .print #pin {
   display: none !important;
 }
-body.pin #cards-tools,
 body.pin > main,
 body.pin > footer {
   display: none;
@@ -2041,7 +2068,6 @@ body.nghe #nghe {
 .print #nghe {
   display: none !important;
 }
-body.nghe #cards-tools,
 body.nghe > main,
 body.nghe > footer {
   display: none;

@@ -104,17 +104,13 @@
           <button role="tab" aria-selected="false">Pinyin</button>
           <button role="tab" aria-selected="false">Bài nghe</button>
         </div>
-        <div class="tools" id="cards-tools">
-          <button id="shuffle" aria-pressed="false">Trộn thẻ</button>
-          <button id="quiz" aria-pressed="false">Tự kiểm tra</button>
-        </div>
       </div>
     </header>
     <section id="talk" aria-label="Luyện hội thoại"></section>
     <section id="pin" aria-label="Luyện pinyin"></section>
     <section id="nghe" aria-label="Bài nghe"></section>
     <main>
-      <nav class="filter" aria-label="Lọc và chuyển trang từ vựng">
+      <nav class="filter" aria-label="Công cụ học từ vựng">
         <select id="topic" aria-label="Chọn chủ đề"></select>
         <label class="word-search">
           <svg
@@ -137,6 +133,10 @@
             autocomplete="off"
           />
         </label>
+        <div class="tools" id="cards-tools">
+          <button id="shuffle" aria-pressed="false">Trộn thẻ</button>
+          <button id="quiz" aria-pressed="false">Tự kiểm tra</button>
+        </div>
         <div class="count" role="group" aria-label="Số thẻ hiển thị">
           <span>Số thẻ</span>
           <div>
