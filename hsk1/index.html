@@ -98,34 +98,45 @@
             <small id="total"></small>
           </div>
         </div>
+        <div class="tabs" role="tablist">
+          <button role="tab" aria-selected="true">Từ vựng</button>
+          <button role="tab" aria-selected="false">Hội thoại</button>
+          <button role="tab" aria-selected="false">Pinyin</button>
+          <button role="tab" aria-selected="false">Bài nghe</button>
+        </div>
         <div class="tools" id="cards-tools">
           <button id="shuffle" aria-pressed="false">Trộn thẻ</button>
           <button id="quiz" aria-pressed="false">Tự kiểm tra</button>
         </div>
-      </div>
-      <div class="tabs" role="tablist">
-        <button role="tab" aria-selected="true">Từ vựng</button>
-        <button role="tab" aria-selected="false">Hội thoại</button>
-        <button role="tab" aria-selected="false">Pinyin</button>
-        <button role="tab" aria-selected="false">Bài nghe</button>
-      </div>
-      <div class="filter">
-        <select id="topic" aria-label="Chọn chủ đề"></select>
-        <input
-          id="query"
-          type="search"
-          placeholder="Tìm chữ Hán, pinyin hoặc nghĩa tiếng Việt"
-          aria-label="Tìm từ"
-          autocomplete="off"
-        />
       </div>
     </header>
     <section id="talk" aria-label="Luyện hội thoại"></section>
     <section id="pin" aria-label="Luyện pinyin"></section>
     <section id="nghe" aria-label="Bài nghe"></section>
     <main>
-      <nav>
-        <span id="status" aria-live="polite"></span>
+      <nav class="filter" aria-label="Lọc và chuyển trang từ vựng">
+        <select id="topic" aria-label="Chọn chủ đề"></select>
+        <label class="word-search">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <circle cx="10.5" cy="10.5" r="7" />
+            <path d="m16 16 5 5" />
+          </svg>
+          <input
+            id="query"
+            type="search"
+            placeholder="Tìm từ vựng"
+            aria-label="Tìm chữ Hán, pinyin hoặc nghĩa tiếng Việt"
+            title="Tìm chữ Hán, pinyin hoặc nghĩa tiếng Việt"
+            autocomplete="off"
+          />
+        </label>
         <div class="count" role="group" aria-label="Số thẻ hiển thị">
           <span>Số thẻ</span>
           <div>
@@ -134,12 +145,10 @@
             <button data-n="3" aria-label="Hiển thị 3 thẻ">3</button>
           </div>
         </div>
+        <span id="status" aria-live="polite"></span>
         <div class="tools page">
           <button id="prev" aria-label="Trang trước">←</button>
-          <label>
-            Trang
-            <input type="number" id="num" min="1" value="1" />
-          </label>
+          <input type="number" id="num" min="1" value="1" aria-label="Trang" />
           <span id="pages"></span>
           <button id="next" aria-label="Trang sau">→</button>
         </div>
