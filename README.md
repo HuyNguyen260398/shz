@@ -7,7 +7,7 @@ Tài liệu tự học tiếng Trung HSK 1 cho người Việt: thẻ từ vựn
 ## Trang luyện có gì
 
 - **Từ vựng:** 587 thẻ, chia thành 32 chủ đề. Mỗi thẻ có hình, pinyin, từ loại, nghĩa và câu ví dụ, và nút loa để nghe phát âm. Bạn có thể lọc theo chủ đề, tìm kiếm và chọn xem 1, 2 hoặc 3 thẻ một lần.
-- **Hội thoại:** 29 đoạn trong bài học và 15 kịch bản tự tạo. Bạn chọn một vai, trang đọc vai còn lại, và đánh dấu những đoạn đã luyện. Nút "Tự đọc" bật hoặc tắt việc đọc tự động; khi tắt, bạn vẫn nghe từng câu bằng nút loa.
+- **Hội thoại:** 29 đoạn trong bài học và 15 kịch bản tự tạo. Bạn chọn một vai, trang đọc vai còn lại, và đánh dấu những đoạn đã luyện. Nút "Tự đọc" bật hoặc tắt việc đọc tự động; khi tắt, bạn vẫn nghe từng câu bằng nút loa. Nút "Nghe cả đoạn" đọc liền mạch mọi vai, có tạm dừng, lặp lại và ẩn lời để luyện nghe.
 - **Pinyin:** 21 thanh mẫu, 36 vận mẫu, 4 thanh điệu và thanh nhẹ, bảng ghép âm, quy tắc đọc và viết, và phần luyện nghe 10 câu mỗi lượt.
 - **Bài nghe:** 39 bài nghe của giáo trình Tiếng Trung Ứng Dụng 1, chia theo 4 bài học, mỗi bài là một video có hình nền, phụ đề chữ Hán và pinyin bật tắt riêng, lặp câu và chỉnh tốc độ. Có ô ghi lại điều nghe được.
 

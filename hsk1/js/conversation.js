@@ -9,6 +9,9 @@ function initConversation({ topics, cards }, T) {
     l: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
     r: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>',
     re: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v5h5"/></svg>',
+    on: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3M4 14h3v6H5.5A1.5 1.5 0 0 1 4 18.5zM20 14h-3v6h1.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>',
+    tam: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg>',
+    chay: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>',
     ok: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4.5 4.5L19 7"/></svg>',
   };
   const S = {
@@ -24,17 +27,21 @@ function initConversation({ topics, cards }, T) {
     i: 0,
     alt: {},
     run: 0,
+    an: false,
+    lap: false,
   };
+  // đang nghe cả đoạn: k = câu hiện tại, on = đang phát, mo = các câu đã mở khi ẩn lời
+  let N = null;
   try {
     Object.assign(S, JSON.parse(localStorage.getItem('hsk1HT') || '{}'));
   } catch {}
   if (!T.out[S.d]) S.d = 0;
   const save = () => {
     try {
-      const { d, role, py, vi, rate, doc, done, last, fav } = S;
+      const { d, role, py, vi, rate, doc, done, last, fav, an, lap } = S;
       localStorage.setItem(
         'hsk1HT',
-        JSON.stringify({ d, role, py, vi, rate, doc, done, last, fav }),
+        JSON.stringify({ d, role, py, vi, rate, doc, done, last, fav, an, lap }),
       );
     } catch {}
   };
@@ -67,10 +74,18 @@ function initConversation({ topics, cards }, T) {
     syn.addEventListener?.('voiceschanged', load);
   }
   const tua = new Audio();
-  function stop() {
+  function halt() {
     S.run++;
     syn?.cancel();
     tua.pause();
+  }
+  // dừng mọi tiếng; đang nghe cả đoạn thì chuyển sang tạm dừng
+  function stop() {
+    halt();
+    if (N?.on) {
+      N.on = false;
+      dockN();
+    }
   }
   // thẻ có bản thu người thật thì phát bản thu, không có mới dùng giọng máy
   function docThe(c) {
@@ -81,19 +96,31 @@ function initConversation({ topics, cards }, T) {
       if (e.name !== 'AbortError') speak(c.w);
     });
   }
+  let loi; // giữ tham chiếu để trình duyệt không bỏ mất sự kiện onend
   function speak(t, r = 'A') {
-    stop();
+    halt();
     const my = S.run;
     return new Promise((ok) => {
-      const done = () => ok(my === S.run);
+      let canh;
+      const done = () => {
+        clearInterval(canh);
+        ok(my === S.run);
+      };
       if (!syn || !voices.length) return setTimeout(done, 500 + (t.length * 230) / S.rate);
-      const u = new SpeechSynthesisUtterance(t);
+      const u = (loi = new SpeechSynthesisUtterance(t));
       u.lang = 'zh-CN';
       u.voice = voices.find((v) => /ting|xiaoxiao|google/i.test(v.name)) || voices[0];
       u.rate = S.rate;
       u.pitch = { B: 0.78, H: 0.78, L: 1.2, D: 0.95, M: 0.9 }[r] || 1.08;
       u.onend = u.onerror = done;
       syn.speak(u);
+      // phòng khi trình duyệt không báo đã đọc xong
+      const t0 = Date.now(),
+        max = 8000 + (t.length * 900) / S.rate;
+      canh = setInterval(() => {
+        const q = Date.now() - t0;
+        if (my !== S.run || q > max || (q > 3000 && !syn.speaking && !syn.pending)) done();
+      }, 500);
     });
   }
   // --- tách câu thành từ theo bộ thẻ
@@ -155,6 +182,78 @@ function initConversation({ topics, cards }, T) {
     ic.play +
     '</button>';
   const read = (i) => speak(cur(i).s || cur(i).z, L[i].r);
+  // --- nghe cả đoạn
+  const dt = () => (D.kb == null ? 'đoạn' : 'cảnh');
+  async function phat(k) {
+    const n = N;
+    n.k = k;
+    n.on = true;
+    n.het = false;
+    dockN();
+    danhDau();
+    for (;;) {
+      if (!(await read(n.k)) || N !== n) return;
+      const my = S.run,
+        cuoi = n.k === L.length - 1;
+      if (cuoi && !S.lap) {
+        n.on = false;
+        n.het = true;
+        dockN();
+        return;
+      }
+      await new Promise((ok) => setTimeout(ok, cuoi ? 1500 : 600));
+      if (N !== n || my !== S.run) return;
+      n.k = cuoi ? 0 : n.k + 1;
+      dockN();
+      danhDau();
+    }
+  }
+  function danhDau(nhay) {
+    const g = $('body').querySelector('.log');
+    g.querySelectorAll('.msg').forEach((m, k) => m.classList.toggle('dang', k === N.k));
+    const m = g.querySelector('.dang'),
+      y = m.getBoundingClientRect().top - g.getBoundingClientRect().top;
+    g.scrollTo({
+      top: N.k ? g.scrollTop + y - Math.max(12, (g.clientHeight - m.offsetHeight) / 2) : 0,
+      behavior: nhay || matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+    });
+  }
+  const nutN = (k, t) =>
+    '<button class="sec" data-do="nt" data-k="' + k + '" aria-pressed="' + S[k] + '">' + t + '</button>';
+  function dockN() {
+    const d = $('body').querySelector('.dock'),
+      a = d.contains(document.activeElement) ? document.activeElement.dataset : null,
+      nx = ke(1),
+      n = L.length;
+    d.innerHTML =
+      '<p class="ask">' +
+      (N.het
+        ? 'Đã nghe hết ' + n + ' câu'
+        : (N.on ? 'Đang nghe' : 'Tạm dừng ở') + ' câu ' + (N.k + 1) + '/' + n) +
+      '</p><div class="may"><button class="ib" data-do="nk" data-q="-1" aria-label="Câu trước"' +
+      (N.k ? '' : ' disabled') +
+      '>' +
+      ic.l +
+      '</button><button class="pri" data-do="np">' +
+      (N.on ? ic.tam + 'Tạm dừng' : N.het ? ic.re + 'Nghe lại' : ic.chay + 'Nghe tiếp') +
+      '</button><button class="ib" data-do="nk" data-q="1" aria-label="Câu sau"' +
+      (N.k < n - 1 ? '' : ' disabled') +
+      '>' +
+      ic.r +
+      '</button></div><div class="row">' +
+      nutN('an', 'Ẩn lời') +
+      nutN('lap', 'Lặp lại') +
+      (N.het && nx >= 0
+        ? '<button class="sec" data-do="nsau">Nghe ' + dt() + ' sau</button>'
+        : '<button class="sec" data-do="nghe">Thoát</button>') +
+      '</div>';
+    if (a)
+      (
+        [...d.querySelectorAll('button:not(:disabled)')].find(
+          (b) => b.dataset.do === a.do && b.dataset.k === a.k && b.dataset.q === a.q,
+        ) || d.querySelector('.pri')
+      ).focus({ preventScroll: true });
+  }
   // --- thẻ từ
   let pop;
   function closePop() {
@@ -163,6 +262,7 @@ function initConversation({ topics, cards }, T) {
   }
   function showPop(b) {
     closePop();
+    if (N?.on) stop();
     const c = byW.get(b.dataset.w),
       r = b.getBoundingClientRect();
     pop = document.createElement('div');
@@ -249,7 +349,6 @@ function initConversation({ topics, cards }, T) {
     const g = nh(D),
       ds = trong(g),
       vs = Object.keys(D.vai),
-      dt = g ? 'cảnh' : 'đoạn',
       dx = ds.filter(([d]) => xong(d)).length;
     S.last[g] = S.d;
     const f = S.fav[g] ?? S.role;
@@ -348,7 +447,13 @@ function initConversation({ topics, cards }, T) {
         .join('') +
       '<option value=""' +
       (S.role ? '' : ' selected') +
-      '>Chỉ xem và nghe</option></select>' +
+      '>Chỉ xem và nghe</option></select><button class="ng" data-do="nghe" aria-pressed="' +
+      !!N +
+      '">' +
+      ic.on +
+      'Nghe cả ' +
+      dt() +
+      '</button>' +
       tg('py', 'Pinyin') +
       tg('vi', 'Nghĩa') +
       tg('doc', 'Tự đọc', ' title="Tự động đọc mỗi câu khi câu hiện ra"') +
@@ -375,7 +480,8 @@ function initConversation({ topics, cards }, T) {
   }
   function chat() {
     const n = L.length,
-      end = S.i >= n,
+      den = N ? n : S.i,
+      end = !N && S.i >= n,
       me = !end && mine(S.i),
       vs = Object.keys(D.vai),
       right = S.role || vs[0],
@@ -392,11 +498,11 @@ function initConversation({ topics, cards }, T) {
       .filter((g) => g.i == null)
       .map(sys)
       .join('');
-    for (let k = 0; k < S.i; k++)
+    for (let k = 0; k < den; k++)
       h +=
         '<div class="msg' +
         (L[k].r.includes(right) ? ' me' : '') +
-        (k === S.i - 1 ? ' new' : '') +
+        (!N && k === S.i - 1 ? ' new' : '') +
         '">' +
         av(L[k].r) +
         '<div class="bb">' +
@@ -405,8 +511,13 @@ function initConversation({ topics, cards }, T) {
             (L[k].n || [...L[k].r].map((x) => D.vai[x]).join(' và ')) +
             '</small>'
           : '') +
-        three(cur(k)) +
-        altBtn(k) +
+        (N && S.an && !N.mo.has(k)
+          ? '<button class="alt mo" data-do="mo" data-i="' +
+            k +
+            '">Hiện câu ' +
+            (k + 1) +
+            '</button>'
+          : three(cur(k)) + altBtn(k)) +
         '</div>' +
         say(k) +
         '</div>' +
@@ -424,7 +535,7 @@ function initConversation({ topics, cards }, T) {
           ? '<details><summary>' + D.ket.nhan + '</summary>' + esc(D.ket.them) + '</details>'
           : '') +
         '</div>';
-    if (!S.i)
+    if (!N && !S.i)
       h +=
         '<p class="note" style="text-align:center;margin:auto">' +
         (me
@@ -435,7 +546,8 @@ function initConversation({ topics, cards }, T) {
       kt = D.kb != null && nx < 0,
       last = nx < 0 && (!kt || D.kb === T.kb.length - 1);
     let d;
-    if (end)
+    if (N) d = '';
+    else if (end)
       d =
         '<p class="ask">' +
         (D.kb == null ? 'Hết đoạn hội thoại' : kt ? 'Hết kịch bản' : 'Hết cảnh ' + D.so) +
@@ -464,18 +576,30 @@ function initConversation({ topics, cards }, T) {
         (S.i ? (S.doc ? 'Nghe câu tiếp' : 'Câu tiếp theo') : 'Câu đầu tiên') +
         '</button></div>';
     $('body').innerHTML =
-      '<div class="chat"><div class="log" aria-live="polite">' +
+      '<div class="chat"><div class="log"' +
+      (N ? '' : ' aria-live="polite"') +
+      '>' +
       h +
       '</div><div class="dock">' +
       d +
       '</div></div>';
     const g = $('body').querySelector('.log');
-    g.scrollTop = S.i ? g.scrollHeight : 0;
+    if (N) {
+      dockN();
+      danhDau(true);
+    } else g.scrollTop = S.i ? g.scrollHeight : 0;
+  }
+  // vẽ lại lời thoại mà giữ nguyên chỗ đang cuộn
+  function chatN() {
+    const y = $('body').querySelector('.log').scrollTop;
+    chat();
+    $('body').querySelector('.log').scrollTo({ top: y, behavior: 'instant' });
   }
   const reset = () => {
       S.i = 0;
       S.alt = {};
-      stop();
+      N = null;
+      halt();
     },
     focus = () => $('body').querySelector('.dock .pri,.dock .sec')?.focus({ preventScroll: true });
   const act = {
@@ -509,7 +633,7 @@ function initConversation({ topics, cards }, T) {
     tg(b) {
       const k = b.dataset.k;
       S[k] = !S[k];
-      if (k === 'doc' && !S.doc) stop();
+      if (k === 'doc' && !S.doc && !N) stop();
       save();
       frame();
       root.querySelector('.opts [data-k=' + k + ']').focus({ preventScroll: true });
@@ -520,7 +644,46 @@ function initConversation({ topics, cards }, T) {
       frame();
     },
     say(b) {
-      read(+b.dataset.i);
+      if (N) phat(+b.dataset.i);
+      else read(+b.dataset.i);
+    },
+    nghe() {
+      halt();
+      N = N ? null : { k: 0, on: false, het: false, mo: new Set() };
+      frame();
+      root.querySelector('.ng').focus({ preventScroll: true });
+      if (N) phat(0);
+    },
+    np() {
+      if (N.on) stop();
+      else phat(N.het ? 0 : N.k);
+    },
+    nk(b) {
+      const k = N.k + +b.dataset.q;
+      if (L[k]) phat(k);
+    },
+    nt(b) {
+      const k = b.dataset.k;
+      S[k] = !S[k];
+      save();
+      if (k === 'an') {
+        N.mo.clear();
+        chat();
+      }
+      dockN();
+      $('body')
+        .querySelector('.dock [data-k=' + k + ']')
+        .focus({ preventScroll: true });
+    },
+    nsau() {
+      S.d = ke(1);
+      reset();
+      save();
+      act.nghe();
+    },
+    mo(b) {
+      N.mo.add(+b.dataset.i);
+      chatN();
     },
     alt(b) {
       const i = +b.dataset.i;
@@ -529,7 +692,8 @@ function initConversation({ topics, cards }, T) {
       chat();
       $('body').querySelector('.log').scrollTop = y;
       $('body').querySelector('.new')?.classList.remove('new');
-      if (S.doc) read(i);
+      if (N) phat(i);
+      else if (S.doc) read(i);
     },
     next() {
       const i = S.i++;

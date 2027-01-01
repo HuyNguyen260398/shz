@@ -1364,6 +1364,52 @@ body.talk {
     flex: 1 1 40%;
   }
 }
+/* nghe cả đoạn */
+.opts .ng {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+.msg .bb {
+  transition: box-shadow 0.2s;
+}
+.msg.dang .bb {
+  box-shadow: 0 0 0 3px #0a6b57;
+}
+#talk .alt.mo {
+  margin: 0;
+  height: 40px;
+  border-radius: 20px;
+}
+.may {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0 10px;
+}
+#talk .may .pri {
+  flex: 1;
+  padding: 0 10px;
+  white-space: nowrap;
+}
+#talk .may .ib {
+  width: 46px;
+  height: 46px;
+}
+.may + .row .sec {
+  height: 40px;
+  font-size: 14px;
+  padding: 0 10px;
+}
+@media (max-width: 615px) {
+  #talk .opts select {
+    flex: 1 1 calc(100% - 156px);
+  }
+  #talk .opts .ng {
+    flex: 0 0 148px;
+  }
+}
 #pin {
   display: none;
   width: min(100% - 32px, 1020px);
