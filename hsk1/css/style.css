@@ -2602,3 +2602,31 @@ body.nghe > footer {
     width: 46px;
   }
 }
+
+/* New version notice (js/pwa.js) */
+#update {
+  position: fixed;
+  z-index: 50;
+  left: 50%;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 10px 10px 18px;
+  border-radius: 16px;
+  background: #102e27;
+  color: #fff;
+  font-size: 15px;
+  white-space: nowrap;
+  box-shadow: 0 6px 24px #102e2740;
+}
+#update button {
+  color: #102e27;
+  border: 0;
+}
+@media print {
+  #update {
+    display: none;
+  }
+}

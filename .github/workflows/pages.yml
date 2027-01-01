@@ -20,11 +20,11 @@ jobs:
         run: |
           python3 scripts/build.py
           python3 -m unittest discover -s scripts
-          for script in hsk1/js/*.js hsk1/data/*.js; do node --check "$script"; done
+          for script in hsk1/js/*.js hsk1/data/*.js sw.js; do node --check "$script"; done
       - name: Prepare public files
         run: |
           mkdir _site
-          cp -R index.html manifest.webmanifest logo hsk1 CNAME .nojekyll _site/
+          cp -R index.html manifest.webmanifest sw.js logo hsk1 CNAME .nojekyll _site/
           cp -R hanzii-dict 'hội thoại' README.md _site/
       - uses: actions/upload-pages-artifact@v4
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'

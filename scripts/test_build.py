@@ -1,9 +1,12 @@
+import base64
+import hashlib
 import io
 import json
+import re
 from contextlib import redirect_stderr
 import unittest
 
-from build import SITE, build, conversations, load, vocabulary
+from build import ROOT, SITE, build, conversations, load, vocabulary
 
 
 class LessonTests(unittest.TestCase):
@@ -28,6 +31,21 @@ class LessonTests(unittest.TestCase):
         self.assertEqual(lesson["lines"][0]["c"][1]["v"], "Chào anh/chị!")
         with self.assertRaises(ValueError):
             conversations(text.splitlines()[0] + "\n\nA: 你好！\nNǐ hǎo!", {}, {})
+
+    def test_service_worker_covers_every_page_file(self):
+        generated = build()
+        worker = generated[ROOT / "sw.js"]
+        shell = json.loads(re.search(r"const SHELL = (\{.*?\});", worker, re.S)[1])
+        for name, expected in shell.items():
+            path = ROOT / name
+            content = generated[path].encode() if path in generated else path.read_bytes()
+            self.assertEqual(expected, base64.b64encode(hashlib.sha256(content).digest()).decode())
+        page = (SITE / "index.html").read_text(encoding="utf-8")
+        for link in re.findall(r'(?:<script[^>]* src|<link[^>]* href)="([^"]+)"', page):
+            self.assertIn((SITE / link).resolve().relative_to(ROOT).as_posix(), shell)
+        manifest = load(ROOT / "manifest.webmanifest")
+        for icon in manifest["icons"]:
+            self.assertIn(icon["src"], shell)
 
     def test_site_references(self):
         generated = build()

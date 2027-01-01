@@ -1,9 +1,12 @@
 {
+ "id": "/hsk1/",
  "name": "Luyện HSK 1",
  "short_name": "HSK 1",
+ "description": "Từ vựng, hội thoại, pinyin và bài nghe tiếng Trung HSK 1",
  "lang": "vi",
  "start_url": "hsk1/",
- "display": "browser",
+ "scope": "./",
+ "display": "standalone",
  "background_color": "#f4f6f0",
  "theme_color": "#f4f6f0",
  "icons": [
@@ -16,6 +19,12 @@
    "src": "logo/icon-512.png",
    "sizes": "512x512",
    "type": "image/png"
+  },
+  {
+   "src": "logo/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
   }
  ]
 }

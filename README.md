@@ -13,6 +13,14 @@ Tài liệu tự học tiếng Trung HSK 1 cho người Việt: thẻ từ vựn
 
 Trang chạy ngay trên trình duyệt của máy tính hoặc điện thoại, không cần đăng nhập. Tiến độ luyện chỉ được lưu trên máy của bạn.
 
+### Cài như ứng dụng
+
+- **iPhone, iPad:** mở trang bằng Safari, bấm Chia sẻ, chọn "Thêm vào MH chính".
+- **Android:** mở bằng Chrome, bấm menu ba chấm, chọn "Cài đặt ứng dụng" hoặc "Thêm vào màn hình chính".
+- **Máy tính:** mở bằng Chrome hoặc Edge, bấm biểu tượng cài đặt ở cuối thanh địa chỉ. Trên Safari của máy Mac, chọn Tệp > Thêm vào Dock.
+
+Sau lần mở đầu tiên, trang mở được khi không có mạng. Bản thu âm nghe được khi mất mạng nếu bạn đã phát nó ít nhất một lần lúc có mạng. Khi có bản mới, trang hiện nút "Tải lại". Ứng dụng trên iPhone lưu tiến độ riêng, không dùng chung với Safari.
+
 Thẻ từ vựng và âm tiết trong phần Pinyin dùng giọng ghi âm người thật. Câu trong phần Hội thoại dùng giọng tiếng Trung có sẵn trên thiết bị. Nếu không nghe thấy tiếng, hãy cài thêm giọng tiếng Trung (zh-CN) trong phần cài đặt của máy.
 
 ## Các thư mục và file
@@ -30,6 +38,7 @@ Thẻ từ vựng và âm tiết trong phần Pinyin dùng giọng ghi âm ngư�
 | `hsk1/tu-vung.pdf` | Bộ thẻ từ vựng để in |
 | `hsk1/tu-vung.txt` | Danh sách 587 mục: chữ Hán, pinyin, từ loại, nghĩa |
 | `hsk1/hoi-thoai.txt` | 29 đoạn hội thoại trong bài học |
+| `sw.js`, `manifest.webmanifest` | Phần giúp cài trang như ứng dụng và mở khi không có mạng. `sw.js` do lệnh build tạo từ `source/sw.js` |
 | `logo/` | Logo và biểu tượng của trang |
 | `hội thoại/` | Các kịch bản hội thoại tự tạo để luyện nói |
 | `hanzii-dict/notes-by-topic/` | Từ vựng theo 12 chủ đề đầu, dạng CSV |
@@ -62,7 +71,9 @@ python3 -B -m unittest discover -s scripts
 
 Mở `hsk1/index.html` trực tiếp để học ngoại tuyến. Để thử như trên Pages, chạy `python3 -m http.server 8000 --bind 127.0.0.1` và mở [trang trên máy](http://127.0.0.1:8000/hsk1/).
 
-Các tệp `hsk1/data/tu-vung.json`, `hoi-thoai.json`, `hinh.js` và `offline.js` do lệnh build tạo ra. Trang trên web tải JSON, còn khi mở từ ổ đĩa trang dùng `offline.js`. Cả hai dùng chung `hinh.js` để giữ đúng phông chữ trong tranh SVG. Khi chỉnh TXT hoặc SVG, chạy lại lệnh build để cập nhật bản trên máy. Có thể dùng `python3 scripts/build.py --check` để kiểm tra bản đã tạo còn khớp với nguồn hay không.
+Ở địa chỉ `127.0.0.1`, trang không lưu bản ngoại tuyến nên luôn hiện đúng file vừa sửa. Để thử phần ứng dụng, mở `http://localhost:8000/hsk1/`.
+
+Các tệp `sw.js`, `hsk1/data/tu-vung.json`, `hoi-thoai.json`, `hinh.js` và `offline.js` do lệnh build tạo ra. Trang trên web tải JSON, còn khi mở từ ổ đĩa trang dùng `offline.js`. Cả hai dùng chung `hinh.js` để giữ đúng phông chữ trong tranh SVG. Khi chỉnh TXT hoặc SVG, chạy lại lệnh build để cập nhật bản trên máy. Có thể dùng `python3 scripts/build.py --check` để kiểm tra bản đã tạo còn khớp với nguồn hay không.
 
 Repo công khai, nên đừng thêm tên thật, số điện thoại hay thông tin riêng vào file.
 
